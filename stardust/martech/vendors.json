@@ -1,0 +1,73 @@
+{
+ "pages": 1,
+ "vendors": [
+  {
+   "host": "web.cmp.usercentrics.eu",
+   "pages": 1,
+   "firstParty": false,
+   "role": "consent: Usercentrics",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "chatbot-hybrid.bsicrm.arvato-scm.net",
+   "pages": 1,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "www.birkenstock.com",
+   "pages": 1,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "cdn.optimizely.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": "experimentation: A/B / personalisation",
+   "class": "A",
+   "inCsp": false
+  },
+  {
+   "host": "cdn-widgetsrepository.yotpo.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": "social proof: reviews widget",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "dxp-global.birkenstock.com",
+   "pages": 1,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "unpkg.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": "library CDN (not dynamic by itself)",
+   "class": "-",
+   "inCsp": false
+  },
+  {
+   "host": "cdn.cquotient.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {
+  "dataLayer": 1
+ },
+ "cspHosts": []
+}

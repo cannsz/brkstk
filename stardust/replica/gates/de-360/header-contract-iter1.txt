@@ -1,0 +1,1 @@
+header contract: NOT RECORDED — node stardust/scripts/diff/chrome-explore.mjs "https://www.birkenstock.com/de" stardust/chrome/header-contract.json

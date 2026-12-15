@@ -1,0 +1,425 @@
+/* product-rail — source product carousels; values from stardust/prototypes/de-proposed.css
+   (product rails; image + product slider) */
+
+/* rail */
+.product-rail .rail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 24px;
+}
+
+.product-rail .rail-title {
+  margin-inline-end: 24px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 27.6px;
+}
+
+.product-rail :is(.rail-title, .spot-title) :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+
+.product-rail .rail-ctrls {
+  display: flex;
+  gap: 4px;
+}
+
+.product-rail .rail-ctrl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: var(--color-text);
+}
+
+.product-rail .rail-ctrl:disabled {
+  color: var(--color-disabled);
+  cursor: default;
+}
+
+/* a scroll container (swipeable, scrollbar hidden) like the source carousel */
+.product-rail :is(.rail-track, .spot-track) {
+  overflow: auto hidden;
+  scrollbar-width: none;
+}
+
+.product-rail .rail-track {
+  display: flex;
+  gap: 8px;
+  margin-inline-end: -16px;
+}
+
+.product-rail .tile {
+  position: relative;
+  display: flex;
+  flex: 0 0 78vw;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.product-rail .tile-image {
+  display: block;
+}
+
+.product-rail :is(.tile-image, .pcard-figure, .spot-media) picture {
+  display: block;
+}
+
+.product-rail .tile-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.product-rail .tile-title {
+  margin-top: 12px;
+  margin-bottom: 8px;
+  padding: 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 18.4px;
+}
+
+.product-rail .tile-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.product-rail .tile-title a {
+  display: block;
+}
+
+.product-rail .tile:hover .tile-title {
+  color: var(--color-accent);
+}
+
+.product-rail .tile-aux {
+  margin-bottom: 8px;
+  padding: 0 8px;
+  font-size: 14px;
+  line-height: 19.04px;
+  letter-spacing: var(--ls);
+}
+
+.product-rail .tile-price {
+  margin-bottom: 5px;
+  padding: 0 8px;
+  font-size: 14px;
+  line-height: 19.04px;
+  letter-spacing: var(--ls);
+}
+
+.product-rail .tile-price p {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-rail .tile-price :is(strong, del, s) {
+  white-space: nowrap;
+}
+
+.product-rail .tile-price strong {
+  font-weight: 600;
+}
+
+.product-rail .tile-price :is(del, s) {
+  color: var(--color-muted);
+  text-decoration: line-through;
+}
+
+.product-rail .tile-price em {
+  padding: 4px 6px;
+  border: 1px solid var(--color-accent);
+  border-radius: 4px;
+  color: var(--color-accent);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 12px;
+  letter-spacing: var(--ls);
+  overflow-wrap: anywhere;
+}
+
+.product-rail .tile-wish {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 44px;
+}
+
+.product-rail .tile-badges {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+}
+
+.product-rail .tile-badges :is(ul, ol) {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-rail .tile-badges li {
+  padding: 3px 6px;
+  border: 1px solid var(--color-badge-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--color-accent);
+  font-size: 12px;
+  line-height: 16.32px;
+  letter-spacing: var(--ls);
+}
+
+/* spot: image + product slider */
+main > .section > div.product-rail-wrapper:has(.product-rail.spot) {
+  padding: 0;
+}
+
+.product-rail.spot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 32px;
+  padding: 0;
+}
+
+.product-rail .spot-media {
+  flex: none;
+}
+
+.product-rail .spot-media img {
+  width: 360px;
+  height: 360px;
+  object-fit: cover;
+}
+
+.product-rail .spot-media.has-mobile .spot-pic {
+  display: none;
+}
+
+.product-rail .spot-side {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 16px 0 0 16px;
+}
+
+.product-rail .spot-heading {
+  position: relative;
+  padding-right: 16px;
+}
+
+.product-rail .spot-title {
+  width: calc(100% - 96px);
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36.8px;
+  letter-spacing: -0.02em;
+}
+
+/* the source link is an inline-block on the heading's line box (strut included) */
+.product-rail .spot-cta p {
+  display: inline-block;
+  margin-top: 19px;
+  border: 1px solid transparent;
+  line-height: 30.4px;
+}
+
+.product-rail .spot-cta a.button.secondary {
+  display: inline;
+  padding: 0 0 0.15em;
+  border: 0;
+  font-weight: 400;
+  line-height: 30.4px;
+  text-decoration: none;
+  background-image: linear-gradient(currentcolor, currentcolor);
+  background-position: 50% 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 0.0625em;
+  transition: background-size 0.15s ease;
+}
+
+.product-rail .spot-cta a.button.secondary:hover {
+  background-color: transparent;
+  background-size: 0 0.0625em;
+}
+
+.product-rail .spot-ctrls {
+  position: absolute;
+  top: 122px;
+  right: 16px;
+  display: flex;
+  gap: 10px;
+}
+
+.product-rail .spot-ctrl {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+}
+
+.product-rail .spot-ctrl-prev {
+  transform: scaleX(-1);
+}
+
+.product-rail .spot-ctrl:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.product-rail .spot-track {
+  margin-top: 33px;
+  margin-bottom: 4px;
+}
+
+.product-rail .spot-list {
+  display: flex;
+}
+
+.product-rail .spot-slide {
+  flex: 0 0 230px;
+  padding-right: 8px;
+}
+
+.product-rail .pcard {
+  display: block;
+}
+
+.product-rail .pcard-figure img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: fill;
+}
+
+.product-rail .pcard-details {
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 19.04px;
+  letter-spacing: var(--ls);
+}
+
+.product-rail .pcard-headline {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20.8px;
+  letter-spacing: 0;
+}
+
+.product-rail .pcard-price {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.product-rail .pcard-price strong {
+  font-weight: inherit;
+}
+
+@media (width >= 768px) {
+  .product-rail .rail-header {
+    padding: 0 0 32px;
+  }
+
+  .product-rail .rail-title {
+    font-size: 40px;
+    line-height: 46px;
+  }
+
+  .product-rail .rail-track {
+    margin-inline-end: calc(-1 * var(--gutter));
+  }
+
+  .product-rail .tile {
+    flex-basis: 22vw;
+  }
+
+  .product-rail :is(.tile-title, .tile-aux, .tile-price) {
+    padding: 0;
+  }
+
+  .product-rail .tile-price {
+    margin-bottom: 4.5px;
+    line-height: 23px;
+  }
+
+  .product-rail .tile-wish {
+    height: 24px;
+  }
+
+  .product-rail.spot {
+    flex-direction: row;
+    gap: 16px;
+    margin-top: 52px;
+    padding-left: var(--gutter);
+  }
+
+  .product-rail .spot-media {
+    flex: 0 0 692px;
+  }
+
+  .product-rail .spot-media img {
+    width: 692px;
+    height: 518px;
+  }
+
+  .product-rail .spot-media.has-mobile .spot-pic {
+    display: block;
+  }
+
+  .product-rail .spot-media .spot-pic-mobile {
+    display: none;
+  }
+
+  .product-rail .spot-side {
+    padding: 24px 0 0 16px;
+  }
+
+  .product-rail .spot-heading {
+    padding-right: 40px;
+  }
+
+  .product-rail .spot-title {
+    font-size: 40px;
+    line-height: 46px;
+  }
+
+  .product-rail .spot-cta p {
+    margin-top: 20px;
+  }
+
+  .product-rail .spot-ctrls {
+    top: 94px;
+    right: 40px;
+  }
+
+  .product-rail .spot-track {
+    margin-top: 32px;
+  }
+
+  .product-rail .spot-slide {
+    flex-basis: 271px;
+  }
+}

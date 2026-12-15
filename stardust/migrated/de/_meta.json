@@ -1,0 +1,1892 @@
+{
+  "slug": "de",
+  "type": "home",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "product-rail",
+    "cards",
+    "seo-text"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "flyin",
+    "flyin"
+  ],
+  "canonShas": {
+    "header": "01c1381999eb",
+    "footer": "a0ce62e1373e",
+    "css": "1e53f8b29af3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Sandalen, Schuhe &amp; Clogs | BIRKENSTOCK Deutschland",
+    "description": "Entdecke BIRKENSTOCK Sandalen, Schuhe &amp; Clogs in Deutschland. Zeitloses Design, unvergleichlicher Komfort und höchste Qualität. Jetzt im offiziellen Online-Shop einkaufen.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Sandalen, Schuhe &amp; Clogs | BIRKENSTOCK Deutschland",
+    "description": "Entdecke BIRKENSTOCK Sandalen, Schuhe &amp; Clogs in Deutschland. Zeitloses Design, unvergleichlicher Komfort und höchste Qualität. Jetzt im offiziellen Online-Shop einkaufen.",
+    "url": "https://www.birkenstock.com/de"
+  },
+  "migratedAt": "2026-12-15T11:10:02Z",
+  "designSha": "532c573165b0",
+  "migrationJsonSha": null,
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8cf019d25f01",
+  "sourceProposedSha": "49e2b978fa25",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 97,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.birkenstock.com/de/datenschutz/legal-privacy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/storelocator/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/login/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/login/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/login/?register=true",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/wishlist/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/warenkorb/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geschenkideen/fuer-sie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geschenkideen/fuer-sie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geschenkideen/fuer-sie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geschenkideen/fuer-ihn/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geschenkideen/fuer-ihn/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/geschenkideen/fuer-ihn/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/set/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/set/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/set/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/gutschein-kaufen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/gutschein-kaufen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/gutschein-kaufen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/neue-kollektion/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/neue-kollektion/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/neue-kollektion/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/neue-kollektion/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/damen/neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/herren/neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/neue-kollektion/lookbook/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/neue-kollektion/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/membership/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/membership/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/membership/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/member-exclusive/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/membership/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/boston/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/naples/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/maria/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/utti/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/bend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/zermatt/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/arizona/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/madrid/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/gizeh/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/animal-print/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/beige/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/schwarz/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/braun/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/gruen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/metallic/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/pink/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/lila/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/rot/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/weiss/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/campaign/trendfarben/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/schlafen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/schlafen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/storelocator-sleepsystems/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/schlafen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/boston/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/naples/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/utti/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/bend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/zermatt/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/arizona/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/madrid/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/gizeh/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/tokio/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/kyoto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/zuerich/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/highwood/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/milano/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/london/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/lutry/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/material/lammfell/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/jetzt-im-trend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/jetzt-im-trend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/kollektion/zeitlose-klassiker/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/shop-the-look/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/member-exclusive/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kollektion/papillio/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kollektion/rivets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kollektion/braided/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/kollektion/klett/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/kollektion/weichbettung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/kollektion/vegan/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/jetzt-im-trend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/einriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/zweiriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/mehrriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/fersenriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/zehentrenner/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/badesandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/schuhe/clogs/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/schuhe/stiefel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/schuhe/sneaker/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/schuhe/ballerinas/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/schuhe/loafer-mokassins/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/damen/zubehoer/socken-fuer-damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/schuheinlagen/einlegesohlen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/schuheinlagen/ersatzfussbetten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/schuhpflege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/last-seasons/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/last-seasons/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/last-seasons/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/jetzt-im-trend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/jetzt-im-trend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/kollektion/zeitlose-klassiker/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/neuheiten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/shop-the-look/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/kollektion/outdoor/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/jetzt-im-trend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/sandalen/einriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/sandalen/zweiriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/sandalen/fersenriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/sandalen/zehentrenner/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/sandalen/badesandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/schuhe/clogs/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/schuhe/stiefel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/schuhe/sneaker/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/schuhe/loafer-mokassins/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herren/zubehoer/socken-fuer-herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/schuheinlagen/einlegesohlen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/schuheinlagen/ersatzfussbetten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/schuhpflege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/accessoires/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/last-seasons/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/last-seasons/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/last-seasons/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/sandalen/badesandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/sandalen/riemensandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/sandalen/zehentrenner/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/sandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/schuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kinder/hausschuhe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/last-seasons/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/last-seasons/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/last-seasons/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/last-seasons/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/last-seasons/damen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/last-seasons/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/last-seasons/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/last-seasons/herren/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/professional/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/professional/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/alle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/berufe/medizin-pflegeberufe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/berufe/kueche-gastronomie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/berufe/industrie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/berufe/garten/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/professional/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/eigenschaften/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/eigenschaften/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/berufe/esd/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/berufe/rutschhemmend/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/berufe/stahlkappe/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/eigenschaften/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/professional/alle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/professional/alle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/super-birki/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/arizona-pro/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/boston-pro/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/tokio-pro/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/qo-700/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/kay/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/professional/alle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/partner-werden/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/partner-werden/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/professional/partner-werden/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/professional/alle/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/super-birki/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/arizona-pro/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/boston-pro/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/tokio-pro/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/kay/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/qo-700/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/qo-series/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/modelle/qs-series/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/alle-produkte/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/alle-produkte/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/alle-produkte/fusspflege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/alle-produkte/naegel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/all-products/body-care/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/alle-produkte/sets/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/all-products/seasonal-essentials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/alle-produkte/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/ueber-uns/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/faq-care-essentials/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/unser-versprechen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/unser-versprechen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unser-versprechen/ueber-unsere-nagellackkollektion/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/cosmos-zertifizierung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/verpackung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/inhaltsstoff-glossar/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/unsere-philosophie/unser-versprechen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/care-journal/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/care-journal/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/care-essentials/care-journal/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/collections/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/camdens-clubs/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/pont-des-arts/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/holiday/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/thibo-denis/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/northeast-providence/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/romanticismo/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/matterandshape/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/berlin-celebration/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/collaborations/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/kith/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/cole-bennett/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/etro/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/ader-error/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/repetto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/sacai/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/song-for-the-mute/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/danielle-frankel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/maharishi/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/shop/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/shop/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/shop/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/about/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/about/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/1774/about/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/blog/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/blog/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/blog/sind-barfussschuhe-gut-fuer-deine-fuesse/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/blog/weihnachtsgeschenkideen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/blog/so-stylt-man-den-boston/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/blog/wie-man-birkenstocks-mit-socken-stylt/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/blog/guide-fuer-schuhe-mit-breiter-weite/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/blog/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/function/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/wissenswertes/fussbett/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/funktion/naturgewolltes-gehen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/function/childrens-feet/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/quality/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/qualitaet/vom-kork-zur-sandale/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/qualitaet/50-haende/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wissenswertes/materialien/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/heritage/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/journal/heritage/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/news/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/birkenstock-x-nyc/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/people/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/grounded/seb-redgrove/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/grounded/keith-brymer-jones/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/journal/menschen/lael-wilcox/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/magazine/birkenstories/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/magazine/birkenstories/cole-bennett/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/birkenstories/pat-tenore/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/birkenstories/jean-victor-mackie/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/birkenstories/shelly-glasgow/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/birkenstories/leonardo-padura/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/birkenstories/apollonia-poilane/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/birkenstories/melinda-gabriel/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/birkenstories/kruger-brothers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/sandalen/einriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/sandalen/zweiriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/damen/sandalen/mehrriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/sandalen/fersenriemer/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/sandalen/zehentrenner/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/schuhe/clogs/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/kollektion/papillio/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/sandalen/badesandalen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/schuhe/sneakers/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/login/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/wishlist/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/storelocator/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/order-status.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/service-contact/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/member-sale/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/service-returns.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/login/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-XMAS20",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-women-XMAS20",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-men-XMAS20",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=women",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=women",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=men",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=men",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-sandals",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-sandals",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_27.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_27.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/replacement-footbed-shearling-wool/bsfb-feltwool-wool-0-latex-w_10865.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/replacement-footbed-shearling-wool/bsfb-feltwool-wool-0-latex-w_10865.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-birko-flor-nubuck/arizona-core-birkoflornubuck-0-eva-u_650.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-birko-flor-nubuck/arizona-core-birkoflornubuck-0-eva-u_650.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_90.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_90.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tokio-shearling-suede-leather/tokio-265619-suedeleatherfur-0-eva-u_27.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/tokio-shearling-suede-leather/tokio-265619-suedeleatherfur-0-eva-u_27.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_12168.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_12168.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-synthetik/arizonabs-birkoflorptint-0-S004930-eva-w_12287.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-synthetik/arizonabs-birkoflorptint-0-S004930-eva-w_12287.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_1547.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_1547.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-natural-leather-oiled/boston-core-oiledleather-0-eva-u_5326.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-natural-leather-oiled/boston-core-oiledleather-0-eva-u_5326.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zermatt-premium-suede-leather/zermattsuede-premiumhome-suedeleather-0-rubber-u_1702.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/zermatt-premium-suede-leather/zermattsuede-premiumhome-suedeleather-0-rubber-u_1702.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_491.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_491.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_11795.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_11795.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/bostonbs-suede-suedeleather-softfootbed-S001265-u_1547.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/bostonbs-suede-suedeleather-softfootbed-S001265-u_1547.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_46.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_46.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=gift-ideas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=gift-ideas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes-collection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes-collection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-slippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-slippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=themes-new-collection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=themes-new-collection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=member-exclusive",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=zermattpremium-smu-suedeleather-0-rubber-u_12347",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=napleswrapped-suede-suedeleathernubuck-S005554-evarubber-w_7158",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=bendlow-cupsole-naturalleather-S004840-rubber-w_12423",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=londonshearling-heritage-suedeleather-0-eva-u_650",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=uttilace-snugglessuede-suedeleather-0-rubber-u_12347",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=bostonrivet-suederivets-suedeleather-S004786-eva-w_12281",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/product/?pid=blair-oiledleather-naturalleatheroiled-0-eva-w_1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/gizeh-birko-flor-nubuck/gizeh-core-birkoflornubuck-0-eva-u_650.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/gizeh-birko-flor-nubuck/gizeh-core-birkoflornubuck-0-eva-u_650.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/madrid-birko-flor/madrid-core-birkoflor-0-eva-u_10.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/madrid-birko-flor/madrid-core-birkoflor-0-eva-u_10.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/gizeh-birko-flor/gizeh-core-birkoflor-0-eva-u_79.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/gizeh-birko-flor/gizeh-core-birkoflor-0-eva-u_79.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=materials-shearling",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=materials-shearling",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/c/1774-camdens-clubs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/c/1774-camdens-clubs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=colour-trends-green",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/search/?cgid=colour-trends-green",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/privacy-policy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/privacy-policy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/privacy-policy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/storelocator/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/unternehmen/about-us-company/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/journal/heritage/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/marken/about-us-brands/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/verantwortung/about-us-responsibility/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/wissenswertes/materialien/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/things-to-know/fit-guide/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/wissenswertes/fussbett/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/wissenswertes/schuhpflege/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/wissenswertes/langlebigkeit/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/service-contact/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/zahlungsarten/customer-service-payment/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/versand/customer-service-shipping/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/service-returns.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/faq-main/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/accessibility-statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/impressum/legal-imprint.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/datenschutz/legal-privacy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/agb/legal-terms-and-conditions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/agb/legal-terms-and-conditions.html#revocation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/service-contact/?preselected=orderCancellation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/gutschein-kaufen/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.birkenstock.com/de/balancecheck/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "de/_meta.json",
+  "driverVersion": "1"
+}

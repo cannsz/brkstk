@@ -1,0 +1,181 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-15T12:56:00.703Z",
+    "stage": "published",
+    "breakpoint": 2560,
+    "wide": true,
+    "report": "not a delivery criterion — exit 0 whatever the rows say",
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": false
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance)",
+    "origin": "https://www.birkenstock.com",
+    "eds": "https://main--ed40dc10--aemcoder.aem.live",
+    "edsHostOverride": "https://main--ed40dc10--aemcoder.aem.live",
+    "only": null
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 1,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "overThreshold": 1,
+    "heightOff": 0,
+    "passWithOverrides": 0
+  },
+  "wide": {
+    "line": "wide 2560px: 1 page(s) over 10% or off in height — de 13.86% Δh 37px",
+    "pages": [
+      {
+        "slug": "de",
+        "pct": 13.86,
+        "heightDelta": 37,
+        "overThreshold": true,
+        "heightOff": false
+      }
+    ]
+  },
+  "rows": [
+    {
+      "slug": "de",
+      "path": "/de",
+      "template": "de",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 28.26,
+      "textPct": null,
+      "heightDelta": 37,
+      "originH": 8488,
+      "edsH": 8451,
+      "alignedPct": 13.86,
+      "alignedUsed": true,
+      "totalShift": 239,
+      "steps": [
+        {
+          "y": 807,
+          "shift": -138,
+          "cumulative": -138
+        },
+        {
+          "y": 2944,
+          "shift": 47,
+          "cumulative": -91
+        },
+        {
+          "y": 4017,
+          "shift": 1,
+          "cumulative": -90
+        },
+        {
+          "y": 4171,
+          "shift": 32,
+          "cumulative": -58
+        },
+        {
+          "y": 6735,
+          "shift": 2,
+          "cumulative": -56
+        },
+        {
+          "y": 8488,
+          "shift": 19,
+          "cumulative": -37
+        }
+      ],
+      "offsetBound": 85,
+      "offsetTolerance": 424,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": null,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 13.86% (unaligned 28.26%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run (7 repeated module(s) recorded for this page in stardust/eds-schema/de.json, 0 unit families declared in stardust/replica/units.json)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": null,
+      "unitsDeclared": 0,
+      "unitsRecorded": 7,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/wide-2560/de",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:55.2%",
+        "1000-1500:55.5%",
+        "1500-2000:26.2%",
+        "2500-3000:30.6%",
+        "3000-3500:44%",
+        "3500-4000:40.5%",
+        "4000-4500:22.8%",
+        "4500-5000:24.3%",
+        "5000-5500:21.3%",
+        "5500-6000:42.9%",
+        "6000-6500:39.1%",
+        "6500-7000:23.6%",
+        "7000-7500:19.4%"
+      ],
+      "error": null
+    }
+  ]
+}

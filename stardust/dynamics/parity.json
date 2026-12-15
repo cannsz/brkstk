@@ -1,0 +1,447 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics",
+  "writtenAt": "2026-12-15T13:00:57.774Z",
+  "phase": "rollout D2-dynamic",
+  "source": "stardust/dynamic-features.md (19 rows)",
+  "origin": "https://main--ed40dc10--aemcoder.aem.live"
+ },
+ "method": "hands-off replica: 19 curated rows of stardust/dynamic-features.md; header/footer rebuilt native, rails static-snapshot, commerce/API rows link-out, tags carried over disabled via the martech contract; flows probed headless at 1440/360, replayed with dynamics-check against main--ed40dc10--aemcoder.aem.live",
+ "features": [
+  {
+   "row": 1,
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-div-content-div-fo",
+   "feature": "header mega-menu, mobile nav drawer, search overlay",
+   "class": "M",
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "probe 2026-12-15 on /de: 10 menu items, 10 aria-haspopup leads, 10 flyouts / 290 flyout links; 1440 hover on \"Geschenkideen\" opens a 1440x146 flyout (13 links, aria-expanded=true); 360 burger (button.hdr-burger) opens the drawer (aria-expanded=true, 10 items visible); search button opens #hdr-search-panel (visibility hidden->visible, opacity 0->1) and Escape closes it, at 1440 and 360; 0 page errors. Replay limit: click-dialog cannot assert this overlay (its dialog detector also matches the CSS-hidden aria-modal panel, so \"Escape closes\" reads false) and the replay viewport is fixed at 1440, so the replayed checks are dom-counts of the wired controls",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".header .hdr-menu-item .hdr-menu-link[aria-haspopup=true][aria-expanded]",
+     "min": 10
+    },
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".header .hdr-menu-item > .hdr-flyout a[href]",
+     "min": 290
+    },
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".header button.hdr-burger[aria-controls=hdr-panel][aria-expanded]",
+     "min": 1
+    },
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".header #hdr-search-panel[role=dialog][aria-modal=true] input[name=q]",
+     "min": 1
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 2,
+   "id": "s-site-search-form-de-suche",
+   "feature": "site search form -> source results page",
+   "class": "S",
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "interim",
+   "verifiedBy": "overlay form GET action https://www.birkenstock.com/de/search with input name=q (1 form); source /de/search?q=arizona -> 301 /de/suche/?q=arizona -> 200; no results page on the new host, so no search-query check (the corpus is the commerce catalogue)",
+   "owner": "where search lives: keep submitting to the commerce search on www.birkenstock.com, or provide a search index/API on the new host",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".header form.hdr-search-form[action=\"https://www.birkenstock.com/de/search\"][method=get] input[name=q]",
+     "min": 1
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 3,
+   "id": "cr-client-framework-vue-product-rails",
+   "feature": "product recommendation rails (Nur für dich ausgewählt, Member Exclusives, Unsere Bestseller)",
+   "class": "CR",
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "3 product-rail blocks on / and /de: 24 + 11 + 10 images, 24 + 9 + 10 price nodes; settled-DOM snapshot, not personalised",
+   "owner": "unfreeze when a product feed is offered on the new host (catalogue/recommendations stay on the commerce platform)",
+   "snapshot": "2026-12-15",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": "main .product-rail",
+     "min": 3
+    },
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": "main .product-rail img",
+     "min": 45
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 4,
+   "id": "a-cms-app-settings-object-datalayer",
+   "feature": "dataLayer settings object",
+   "class": "A",
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "carried by the martech contract (dataLayers: dataLayer, GTM boot), disabled; no page copy",
+   "owner": "enable the GTM route in the martech contract",
+   "checks": [],
+   "pages": 1
+  },
+  {
+   "row": 5,
+   "id": "f-form-subscribe-form-footer",
+   "feature": "newsletter sign-up (footer)",
+   "class": "F",
+   "disposition": "rebuild-native",
+   "reproducibility": "needs-backend",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "footer form.fnews-form: 1 email input (required, novalidate + reportValidity), 0 submit buttons, no agreeToPrivacy field; Enter with a filled address issues 0 requests and shows no message; no \"no backend connected\" state is rendered; form-flow not replayable (no submit control to click)",
+   "owner": "name the production newsletter endpoint (source: SFCC Newsletter-Subscribe + Friendly Captcha)",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": "footer form.fnews-form input[type=email][name=email][required]",
+     "min": 1
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 6,
+   "id": "f-form-subscribe-form-flyout",
+   "feature": "newsletter flyout \"Erhalte €10 Rabatt\"",
+   "class": "F",
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-backend",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "not rendered on the new host (0 flyout nodes); the footer form carries the sign-up",
+   "owner": "keep or drop the load-time flyout; name the endpoint",
+   "checks": [],
+   "pages": 1
+  },
+  {
+   "row": 7,
+   "id": "a-first-party-api-consenttracking-setconsent",
+   "feature": "SFCC consent tracking POST",
+   "class": "A",
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "host-bound: 404 on target; not called",
+   "owner": "consent record sink on the new host (CMP decision, rows 12-13)",
+   "checks": [],
+   "pages": 1
+  },
+  {
+   "row": 8,
+   "id": "a-first-party-api-wishlist-getitems",
+   "feature": "wishlist state (product hearts)",
+   "class": "A",
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-backend",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "host-bound: 404 on target; 34 static heart controls in the rails, no state fetch",
+   "owner": "wishlist backend on the new host or link-out to the commerce platform",
+   "checks": [],
+   "pages": 1
+  },
+  {
+   "row": 9,
+   "id": "x-sign-in-account-links",
+   "feature": "sign-in / account / register links",
+   "class": "X",
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-backend",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "header links are site-relative (/de/login/ x3, /de/wishlist/ x2), resolving to the new host where they 404 — not to the source origin as the plan states",
+   "owner": "confirm account stays on www.birkenstock.com (links absolute) or name the new-host account backend",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".header a[href^=\"https://www.birkenstock.com/de/login\"]",
+     "min": 1
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 10,
+   "id": "x-commerce-signals-cart-true-prices-1",
+   "feature": "cart, prices",
+   "class": "X",
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-backend",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "prices shown as captured (43 price nodes); cart link is site-relative /de/warenkorb/ -> 404 on the new host",
+   "owner": "confirm cart/prices stay on the commerce platform (cart link absolute) or name the backend",
+   "snapshot": "2026-12-15",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".header a[href^=\"https://www.birkenstock.com/de/warenkorb\"]",
+     "min": 1
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 11,
+   "id": "i18n-locale-variants",
+   "feature": "country/language selector (57 locales)",
+   "class": "I18N",
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "run scope /de only; 0 hreflang alternates on the new host",
+   "owner": "scope of the other 56 country/language trees",
+   "checks": [],
+   "pages": 1
+  },
+  {
+   "row": 12,
+   "id": "t-consent-usercentrics",
+   "feature": "Usercentrics CMP",
+   "class": "T",
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "carried over disabled (scripts/martech.js, martech contract); gate: web.cmp.usercentrics.eu not requested on /de",
+   "owner": "enable consent.cmp (settings id captured) in the martech contract",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/de",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "web.cmp.usercentrics.eu"
+     ],
+     "productionHosts": [
+      "www.birkenstock.com"
+     ]
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 13,
+   "id": "t-tag-manager-google-tag-manager",
+   "feature": "Google Tag Manager GTM-KVJPJ9LF",
+   "class": "T",
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "carried over disabled (scripts/martech.js, martech contract); gate: googletagmanager.com not requested on /de nor any of the 7 tag hosts on /",
+   "owner": "owner enables the route in stardust/martech-contract.json (see stardust/martech-handoff.md); until then nothing loads",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/de",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "googletagmanager.com"
+     ],
+     "productionHosts": [
+      "www.birkenstock.com"
+     ]
+    },
+    {
+     "type": "martech",
+     "path": "/",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "cdn.optimizely.com",
+      "chatbot-hybrid.bsicrm.arvato-scm.net",
+      "cquotient.com",
+      "googletagmanager.com",
+      "js.monitor.azure.com",
+      "web.cmp.usercentrics.eu",
+      "yotpo.com"
+     ],
+     "productionHosts": [
+      "www.birkenstock.com"
+     ]
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 14,
+   "id": "a-experimentation-a-b-personalisation",
+   "feature": "Optimizely",
+   "class": "A",
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "carried over disabled (scripts/martech.js, martech contract); gate: cdn.optimizely.com not requested on /de",
+   "owner": "owner enables the route in stardust/martech-contract.json (see stardust/martech-handoff.md); until then nothing loads",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/de",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "cdn.optimizely.com"
+     ],
+     "productionHosts": [
+      "www.birkenstock.com"
+     ]
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 15,
+   "id": "t-social-proof-reviews-widget",
+   "feature": "Yotpo reviews",
+   "class": "T",
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "carried over disabled (scripts/martech.js, martech contract); gate: yotpo.com not requested on /de",
+   "owner": "owner enables the route in stardust/martech-contract.json (see stardust/martech-handoff.md); until then nothing loads",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/de",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "yotpo.com"
+     ],
+     "productionHosts": [
+      "www.birkenstock.com"
+     ]
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 16,
+   "id": "t-unknown-cquotient",
+   "feature": "Salesforce Einstein (cquotient) beacons",
+   "class": "T",
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "carried over disabled (scripts/martech.js, martech contract); gate: cquotient.com not requested on /de",
+   "owner": "owner enables the route in stardust/martech-contract.json (see stardust/martech-handoff.md); until then nothing loads",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/de",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "cquotient.com"
+     ],
+     "productionHosts": [
+      "www.birkenstock.com"
+     ]
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 17,
+   "id": "t-unknown-azure-app-insights",
+   "feature": "Azure Application Insights",
+   "class": "T",
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "carried over disabled (scripts/martech.js, martech contract); gate: js.monitor.azure.com not requested on /de",
+   "owner": "owner enables the route in stardust/martech-contract.json (see stardust/martech-handoff.md); until then nothing loads",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/de",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "js.monitor.azure.com"
+     ],
+     "productionHosts": [
+      "www.birkenstock.com"
+     ]
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 18,
+   "id": "a-unknown-arvato-chatbot",
+   "feature": "customer-service chatbot (arvato BSI)",
+   "class": "A",
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "carried over disabled (scripts/martech.js, martech contract); gate: chatbot-hybrid.bsicrm.arvato-scm.net not requested on /de",
+   "owner": "owner enables the route in stardust/martech-contract.json (see stardust/martech-handoff.md); until then nothing loads",
+   "checks": [
+    {
+     "type": "martech",
+     "path": "/de",
+     "mode": "gate",
+     "forbiddenHosts": [
+      "chatbot-hybrid.bsicrm.arvato-scm.net"
+     ],
+     "productionHosts": [
+      "www.birkenstock.com"
+     ]
+    }
+   ],
+   "pages": 1
+  },
+  {
+   "row": 19,
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "feature": "runtime-injected iframe (tag/beacon)",
+   "class": "V",
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-human-capture",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "0 iframes on / and /de of the new host",
+   "owner": "identify the injecting tag (likely one of rows 12-18) when tags are enabled",
+   "checks": [],
+   "pages": 1
+  },
+  {
+   "row": null,
+   "id": "page-errors",
+   "feature": "delivered page: no uncaught exceptions",
+   "class": "X",
+   "pages": 1,
+   "disposition": "n/a",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "0 page errors on / and /de (probe at 1440 and 360)",
+   "checks": [
+    {
+     "type": "no-page-errors",
+     "paths": [
+      "/",
+      "/de"
+     ]
+    }
+   ]
+  }
+ ]
+}

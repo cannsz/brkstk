@@ -1,0 +1,3786 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-12-15T10:04:47.906Z",
+    "urls": [
+      "https://www.birkenstock.com/de"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      ".l-header",
+      ".l-header-inner",
+      ".b-search_toggle",
+      ".b-logo svg",
+      ".b-menu_bar",
+      ".b-menu_bar-link",
+      ".b-header_actions-item.m-storelocator",
+      ".l-header-bottom_promo",
+      ".b-promo_line",
+      ".b-promo_line-inner",
+      ".b-promo_line-inner a",
+      ".component-hero",
+      ".component-hero__content",
+      ".component-heading__over-headline",
+      ".component-hero .component-heading__level--h2",
+      ".component-hero .component-heading__default-text p",
+      ".component-cta--outline",
+      ".component-distribution-block",
+      ".component-distribution-block__heading",
+      ".component-distribution-block__content",
+      ".component-card",
+      ".component-card__content",
+      ".component-card__media img",
+      ".component-card .component-heading__headline",
+      ".component-card .component-cta",
+      ".component-cta--link",
+      ".b-carousel",
+      ".b-carousel-header",
+      ".b-carousel-title",
+      ".b-carousel-ctrl",
+      ".b-carousel-track",
+      ".b-product_tile",
+      ".b-product_tile-image",
+      ".b-product_tile-title",
+      ".b-product_tile-aux_name",
+      ".b-product_tile-price",
+      ".b-badges-item",
+      ".b-wishlist_button",
+      ".b-price-badge",
+      ".component-slider-block",
+      ".component-slider-block__button",
+      ".l-hp h1",
+      ".b-footer",
+      ".b-footer_nav-link",
+      ".b-newsletter_flyin-button"
+    ],
+    "props": [
+      "display",
+      "position",
+      "boxSizing",
+      "width",
+      "height",
+      "maxWidth",
+      "margin",
+      "padding",
+      "gap",
+      "backgroundColor",
+      "backgroundImage",
+      "color",
+      "fontFamily",
+      "fontSize",
+      "fontWeight",
+      "lineHeight",
+      "letterSpacing",
+      "textTransform",
+      "textAlign",
+      "borderRadius",
+      "border",
+      "boxShadow",
+      "opacity",
+      "objectFit"
+    ],
+    "allMatches": false,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    ".l-header",
+    ".l-header-inner",
+    ".b-search_toggle",
+    ".b-logo svg",
+    ".b-menu_bar",
+    ".b-menu_bar-link",
+    ".b-header_actions-item.m-storelocator",
+    ".l-header-bottom_promo",
+    ".b-promo_line",
+    ".b-promo_line-inner",
+    ".b-promo_line-inner a",
+    ".component-hero",
+    ".component-hero__content",
+    ".component-heading__over-headline",
+    ".component-hero .component-heading__level--h2",
+    ".component-hero .component-heading__default-text p",
+    ".component-cta--outline",
+    ".component-distribution-block",
+    ".component-distribution-block__heading",
+    ".component-distribution-block__content",
+    ".component-card",
+    ".component-card__content",
+    ".component-card__media img",
+    ".component-card .component-heading__headline",
+    ".component-card .component-cta",
+    ".component-cta--link",
+    ".b-carousel",
+    ".b-carousel-header",
+    ".b-carousel-title",
+    ".b-carousel-ctrl",
+    ".b-carousel-track",
+    ".b-product_tile",
+    ".b-product_tile-image",
+    ".b-product_tile-title",
+    ".b-product_tile-aux_name",
+    ".b-product_tile-price",
+    ".b-badges-item",
+    ".b-wishlist_button",
+    ".b-price-badge",
+    ".component-slider-block",
+    ".component-slider-block__button",
+    ".l-hp h1",
+    ".b-footer",
+    ".b-footer_nav-link",
+    ".b-newsletter_flyin-button"
+  ],
+  "root": {
+    "https://www.birkenstock.com/de": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 9434,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 7309,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://www.birkenstock.com/de": {
+      "360": {
+        ".l-header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 60
+            },
+            "visible": true,
+            "text": "Suche Anmelden Warenkorb",
+            "props": {
+              "display": "flex",
+              "position": "sticky",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "60px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "1px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".l-header-inner": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 8,
+              "w": 360,
+              "h": 44
+            },
+            "visible": true,
+            "text": "Suche Anmelden Warenkorb",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "44px",
+              "maxWidth": "1920px",
+              "margin": "0px",
+              "padding": "0px 4px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-search_toggle": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 53,
+              "y": 12,
+              "w": 36,
+              "h": 36
+            },
+            "visible": true,
+            "text": "Suche",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "36px",
+              "height": "36px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "0px",
+              "fontWeight": "400",
+              "lineHeight": "40px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-logo svg": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 110,
+              "y": 18,
+              "w": 140,
+              "h": 23
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "140px",
+              "height": "22.75px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-menu_bar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": -360,
+              "y": 80,
+              "w": 360,
+              "h": 1360
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "1359.84px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 16px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-menu_bar-link": [
+          {
+            "index": 0,
+            "of": 10,
+            "rect": {
+              "x": -344,
+              "y": 80,
+              "w": 328,
+              "h": 55
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "328px",
+              "height": "55px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 20, 137)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "20px",
+              "fontWeight": "600",
+              "lineHeight": "27.2px",
+              "letterSpacing": "1.4px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "4px",
+              "border": "0px none rgb(0, 20, 137)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-header_actions-item.m-storelocator": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Stores Stores",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".l-header-bottom_promo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 60,
+              "w": 360,
+              "h": 62
+            },
+            "visible": true,
+            "text": "60-Tage-Rückgaberecht bis 14.12.",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "62.0625px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(40, 39, 39)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-promo_line": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": -360,
+              "y": 60,
+              "w": 360,
+              "h": 43
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "43.0312px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "12px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-promo_line-inner": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": -350,
+              "y": 72,
+              "w": 263,
+              "h": 19
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "262.797px",
+              "height": "19.0312px",
+              "maxWidth": "73%",
+              "margin": "0px 0px 0px 10px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-promo_line-inner a": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": -350,
+              "y": 72,
+              "w": 249,
+              "h": 19
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "inline-flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "249.25px",
+              "height": "19.0312px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "4px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-hero": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 122,
+              "w": 360,
+              "h": 634
+            },
+            "visible": true,
+            "text": "NUR FÜR MEMBER WEIHNACHTS-COUNTDOWN –20…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "633.594px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-hero__content": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 482,
+              "w": 360,
+              "h": 274
+            },
+            "visible": true,
+            "text": "NUR FÜR MEMBER WEIHNACHTS-COUNTDOWN –20…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "273.594px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "16px",
+              "gap": "24px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-heading__over-headline": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 16,
+              "y": 498,
+              "w": 184,
+              "h": 21
+            },
+            "visible": true,
+            "text": "NUR FÜR MEMBER",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "19.2px",
+              "letterSpacing": "3.2px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-hero .component-heading__level--h2": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 16,
+              "y": 530,
+              "w": 322,
+              "h": 37
+            },
+            "visible": true,
+            "text": "WEIHNACHTS-COUNTDOWN",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "322.031px",
+              "height": "36.7969px",
+              "maxWidth": "none",
+              "margin": "10px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "32px",
+              "fontWeight": "700",
+              "lineHeight": "36.8px",
+              "letterSpacing": "-0.64px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-hero .component-heading__default-text p": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 16,
+              "y": 591,
+              "w": 322,
+              "h": 27
+            },
+            "visible": true,
+            "text": "–20 % mit dem Code XMAS20 ²",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "322.031px",
+              "height": "27.2031px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "20px",
+              "fontWeight": "400",
+              "lineHeight": "27.2px",
+              "letterSpacing": "1.4px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-cta--outline": [
+          {
+            "index": 0,
+            "of": 11,
+            "rect": {
+              "x": 16,
+              "y": 642,
+              "w": 328,
+              "h": 44
+            },
+            "visible": true,
+            "text": "FÜR DAMEN",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "328px",
+              "height": "43.9219px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "12px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "700",
+              "lineHeight": "17.92px",
+              "letterSpacing": "1.12px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "3px",
+              "border": "1px solid rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-distribution-block": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 788,
+              "w": 360,
+              "h": 605
+            },
+            "visible": true,
+            "text": "NACH KATEGORIE SHOPPEN DAMEN HERREN SAN…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "604.641px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-distribution-block__heading": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 788,
+              "w": 360,
+              "h": 85
+            },
+            "visible": true,
+            "text": "NACH KATEGORIE SHOPPEN",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "84.7969px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "24px 16px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-distribution-block__content": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 872,
+              "w": 360,
+              "h": 520
+            },
+            "visible": true,
+            "text": "DAMEN HERREN SANDALEN SCHUHE",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "519.844px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-card": [
+          {
+            "index": 0,
+            "of": 13,
+            "rect": {
+              "x": 0,
+              "y": 872,
+              "w": 176,
+              "h": 252
+            },
+            "visible": true,
+            "text": "DAMEN",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "176px",
+              "height": "251.922px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-card__content": [
+          {
+            "index": 0,
+            "of": 13,
+            "rect": {
+              "x": 0,
+              "y": 872,
+              "w": 176,
+              "h": 252
+            },
+            "visible": true,
+            "text": "DAMEN",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "176px",
+              "height": "251.922px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-card__media img": [
+          {
+            "index": 0,
+            "of": 13,
+            "rect": {
+              "x": 0,
+              "y": 872,
+              "w": 176,
+              "h": 176
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "176px",
+              "height": "176px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "0px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 180,
+              "naturalHeight": 180,
+              "currentSrc": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-10-22-winter-collection/winter-women-1-1.jpg?format=webp&width=400&quality=80"
+            }
+          }
+        ],
+        ".component-card .component-heading__headline": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 16,
+              "y": 3027,
+              "w": 328,
+              "h": 20
+            },
+            "visible": true,
+            "text": "DIE ZEIT DES SCHENKENS IST DA",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "328px",
+              "height": "20.4062px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "20px",
+              "fontWeight": "700",
+              "lineHeight": "20.4px",
+              "letterSpacing": "-0.4px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-card .component-cta": [
+          {
+            "index": 0,
+            "of": 12,
+            "rect": {
+              "x": 16,
+              "y": 1064,
+              "w": 144,
+              "h": 44
+            },
+            "visible": true,
+            "text": "DAMEN",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "144px",
+              "height": "43.9219px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "12px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "700",
+              "lineHeight": "17.92px",
+              "letterSpacing": "1.12px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "3px",
+              "border": "1px solid rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-cta--link": [
+          {
+            "index": 0,
+            "of": 5,
+            "rect": {
+              "x": 16,
+              "y": 5263,
+              "w": 204,
+              "h": 32
+            },
+            "visible": true,
+            "text": "Alle Produkte entdecken",
+            "props": {
+              "display": "inline-block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "204.281px",
+              "height": "32.4062px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "30.4px",
+              "letterSpacing": "1.12px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "3px",
+              "border": "1px solid rgba(0, 0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Boston Naples Utti Bend Zermatt Arizona…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px 34px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel-header": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 1432,
+              "w": 360,
+              "h": 79
+            },
+            "visible": true,
+            "text": "NUR FÜR DICH AUSGEWÄHLT",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "79.1875px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 16px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel-title": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 16,
+              "y": 1432,
+              "w": 228,
+              "h": 55
+            },
+            "visible": true,
+            "text": "NUR FÜR DICH AUSGEWÄHLT",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "228px",
+              "height": "55.1875px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Birkentype, Arial, Helvetica, sans-serif",
+              "fontSize": "24px",
+              "fontWeight": "700",
+              "lineHeight": "27.6px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel-ctrl": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "24px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "-12px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(187, 187, 191)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(187, 187, 191)",
+              "boxShadow": "none",
+              "opacity": "0",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel-track": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Boston Naples Utti Bend Zermatt Arizona…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-product_tile": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 16,
+              "y": 1511,
+              "w": 281,
+              "h": 389
+            },
+            "visible": true,
+            "text": "Boston Lammfell Veloursleder Dark Tea P…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "280.797px",
+              "height": "389.281px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 8px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-product_tile-image": [
+          {
+            "index": 0,
+            "of": 102,
+            "rect": {
+              "x": 16,
+              "y": 1511,
+              "w": 281,
+              "h": 281
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "280.797px",
+              "height": "280.797px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 280.797px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 227,
+              "naturalHeight": 227,
+              "currentSrc": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw96afec3e/1032440/1032440.jpg?sw=227&sh=227&sm=fit&q=60"
+            }
+          }
+        ],
+        ".b-product_tile-title": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 24,
+              "y": 1804,
+              "w": 265,
+              "h": 18
+            },
+            "visible": true,
+            "text": "Boston Lammfell",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "264.797px",
+              "height": "18.3906px",
+              "maxWidth": "none",
+              "margin": "0px 0px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "18.4px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-product_tile-aux_name": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 24,
+              "y": 1831,
+              "w": 265,
+              "h": 38
+            },
+            "visible": true,
+            "text": "Veloursleder Dark Tea",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "264.797px",
+              "height": "38.0625px",
+              "maxWidth": "none",
+              "margin": "0px 0px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-product_tile-price": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 24,
+              "y": 1877,
+              "w": 265,
+              "h": 19
+            },
+            "visible": true,
+            "text": "Price: 195,00 €",
+            "props": {
+              "display": "grid",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "264.797px",
+              "height": "19.0312px",
+              "maxWidth": "none",
+              "margin": "0px 0px 5px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-badges-item": [
+          {
+            "index": 0,
+            "of": 126,
+            "rect": {
+              "x": 24,
+              "y": 1519,
+              "w": 39,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Neu",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "38.5781px",
+              "height": "24.3125px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "3px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 20, 137)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "lineHeight": "16.32px",
+              "letterSpacing": "0.84px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "4px",
+              "border": "1px solid rgb(208, 208, 208)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-wishlist_button": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 265,
+              "y": 1519,
+              "w": 24,
+              "h": 44
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "24px",
+              "height": "44px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "700",
+              "lineHeight": "21.76px",
+              "letterSpacing": "0.576px",
+              "textTransform": "uppercase",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-price-badge": [
+          {
+            "index": 0,
+            "of": 15,
+            "rect": {
+              "x": 2476,
+              "y": 1877,
+              "w": 47,
+              "h": 22
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "46.625px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "4px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 20, 137)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "lineHeight": "12px",
+              "letterSpacing": "0.84px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "4px",
+              "border": "1px solid rgb(0, 20, 137)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-slider-block": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 5328,
+              "w": 360,
+              "h": 328
+            },
+            "visible": true,
+            "text": "Boston Lammfell Veloursleder Velvet Gra…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "327.938px",
+              "maxWidth": "none",
+              "margin": "32px 0px 4.031px",
+              "padding": "0px 0px 0px 16px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "0px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-slider-block__button": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 286,
+              "y": 5276,
+              "w": 24,
+              "h": 24
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "24px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "0px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "4px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "0.5",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".l-hp h1": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 32,
+              "y": 6971,
+              "w": 295,
+              "h": 73
+            },
+            "visible": true,
+            "text": "BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE K…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "295.188px",
+              "height": "73.4062px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "700",
+              "lineHeight": "24.48px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "-webkit-center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-footer": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 7426,
+              "w": 360,
+              "h": 2008
+            },
+            "visible": true,
+            "text": "Footer NEWSLETTER Jetzt BIRKENSTOCK New…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "2007.97px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-footer_nav-link": [
+          {
+            "index": 0,
+            "of": 25,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Unternehmen",
+            "props": {
+              "display": "inline-flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "4px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(96, 96, 106)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "1.12px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "4px",
+              "border": "0px none rgb(96, 96, 106)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-newsletter_flyin-button": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "NEWSLETTER ANMELDUNG",
+            "props": {
+              "display": "flex",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "40px",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "6px",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "8px 0px 0px 8px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      },
+      "1440": {
+        ".l-header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 122
+            },
+            "visible": true,
+            "text": "Suche Stores Stores Anmelden Anmelden W…",
+            "props": {
+              "display": "block",
+              "position": "sticky",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "122.031px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "1px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".l-header-inner": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 21,
+              "w": 1440,
+              "h": 40
+            },
+            "visible": true,
+            "text": "Suche Stores Stores Anmelden Anmelden W…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "40px",
+              "maxWidth": "1920px",
+              "margin": "20px 0px 0px",
+              "padding": "0px 40px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-search_toggle": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 40,
+              "y": 21,
+              "w": 240,
+              "h": 40
+            },
+            "visible": true,
+            "text": "Suche",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "240px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "40px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-logo svg": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 640,
+              "y": 28,
+              "w": 160,
+              "h": 26
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "160px",
+              "height": "26px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-menu_bar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 61,
+              "w": 1440,
+              "h": 59
+            },
+            "visible": true,
+            "text": "Geschenkideen Neu Damen Herren Kinder L…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "59.0312px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-menu_bar-link": [
+          {
+            "index": 0,
+            "of": 10,
+            "rect": {
+              "x": 257,
+              "y": 61,
+              "w": 140,
+              "h": 59
+            },
+            "visible": true,
+            "text": "Geschenkideen",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "140.422px",
+              "height": "59.0312px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "20px 12px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 20, 137)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 20, 137)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-header_actions-item.m-storelocator": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1146,
+              "y": 20,
+              "w": 40,
+              "h": 35
+            },
+            "visible": true,
+            "text": "Stores Stores",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "40px",
+              "height": "35px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 15px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".l-header-bottom_promo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 122,
+              "w": 1440,
+              "h": 40
+            },
+            "visible": true,
+            "text": "60-Tage-Rückgaberecht bis 14.12.",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(40, 39, 39)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-promo_line": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": -1440,
+              "y": 122,
+              "w": 1440,
+              "h": 40
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "9.5px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-promo_line-inner": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": -1440,
+              "y": 132,
+              "w": 1440,
+              "h": 21
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "21px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-promo_line-inner a": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": -1440,
+              "y": 132,
+              "w": 249,
+              "h": 21
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "inline-flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "249.25px",
+              "height": "21px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "21px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "4px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-hero": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 162,
+              "w": 1440,
+              "h": 613
+            },
+            "visible": true,
+            "text": "NUR FÜR MEMBER WEIHNACHTS-COUNTDOWN –20…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "612.891px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-hero__content": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 32,
+              "y": 338,
+              "w": 444,
+              "h": 261
+            },
+            "visible": true,
+            "text": "NUR FÜR MEMBER WEIHNACHTS-COUNTDOWN –20…",
+            "props": {
+              "display": "flex",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "443.719px",
+              "height": "260.875px",
+              "maxWidth": "50%",
+              "margin": "0px",
+              "padding": "32px",
+              "gap": "24px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-heading__over-headline": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 64,
+              "y": 370,
+              "w": 184,
+              "h": 21
+            },
+            "visible": true,
+            "text": "NUR FÜR MEMBER",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "19.2px",
+              "letterSpacing": "3.2px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-hero .component-heading__level--h2": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 64,
+              "y": 402,
+              "w": 380,
+              "h": 46
+            },
+            "visible": true,
+            "text": "WEIHNACHTS-COUNTDOWN",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "379.719px",
+              "height": "46px",
+              "maxWidth": "none",
+              "margin": "10px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "40px",
+              "fontWeight": "700",
+              "lineHeight": "46px",
+              "letterSpacing": "-0.8px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-hero .component-heading__default-text p": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 64,
+              "y": 472,
+              "w": 380,
+              "h": 27
+            },
+            "visible": true,
+            "text": "–20 % mit dem Code XMAS20 ²",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "379.719px",
+              "height": "27.2031px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "20px",
+              "fontWeight": "400",
+              "lineHeight": "27.2px",
+              "letterSpacing": "1.4px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-cta--outline": [
+          {
+            "index": 0,
+            "of": 11,
+            "rect": {
+              "x": 64,
+              "y": 523,
+              "w": 153,
+              "h": 44
+            },
+            "visible": true,
+            "text": "FÜR DAMEN",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "153.406px",
+              "height": "43.9219px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "12px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "700",
+              "lineHeight": "17.92px",
+              "letterSpacing": "1.12px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "3px",
+              "border": "1px solid rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-distribution-block": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 827,
+              "w": 1440,
+              "h": 520
+            },
+            "visible": true,
+            "text": "NACH KATEGORIE SHOPPEN DAMEN HERREN SAN…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "519.922px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "32px 40px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-distribution-block__heading": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 40,
+              "y": 859,
+              "w": 1360,
+              "h": 46
+            },
+            "visible": true,
+            "text": "NACH KATEGORIE SHOPPEN",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1360px",
+              "height": "46px",
+              "maxWidth": "none",
+              "margin": "0px 0px 32px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-distribution-block__content": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 40,
+              "y": 937,
+              "w": 1360,
+              "h": 410
+            },
+            "visible": true,
+            "text": "DAMEN HERREN SANDALEN SCHUHE",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1360px",
+              "height": "409.922px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-card": [
+          {
+            "index": 0,
+            "of": 13,
+            "rect": {
+              "x": 40,
+              "y": 937,
+              "w": 334,
+              "h": 410
+            },
+            "visible": true,
+            "text": "DAMEN",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "334px",
+              "height": "409.922px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-card__content": [
+          {
+            "index": 0,
+            "of": 13,
+            "rect": {
+              "x": 40,
+              "y": 937,
+              "w": 334,
+              "h": 410
+            },
+            "visible": true,
+            "text": "DAMEN",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "334px",
+              "height": "409.922px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-card__media img": [
+          {
+            "index": 0,
+            "of": 13,
+            "rect": {
+              "x": 40,
+              "y": 937,
+              "w": 334,
+              "h": 334
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "334px",
+              "height": "334px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "0px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 360,
+              "naturalHeight": 360,
+              "currentSrc": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-10-22-winter-collection/winter-women-1-1.jpg?format=webp&width=400&quality=80"
+            }
+          }
+        ],
+        ".component-card .component-heading__headline": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 40,
+              "y": 3304,
+              "w": 676,
+              "h": 20
+            },
+            "visible": true,
+            "text": "DIE ZEIT DES SCHENKENS IST DA",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "676px",
+              "height": "20.4062px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "20px",
+              "fontWeight": "700",
+              "lineHeight": "20.4px",
+              "letterSpacing": "-0.4px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-card .component-cta": [
+          {
+            "index": 0,
+            "of": 12,
+            "rect": {
+              "x": 40,
+              "y": 1287,
+              "w": 113,
+              "h": 44
+            },
+            "visible": true,
+            "text": "DAMEN",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "113.094px",
+              "height": "43.9219px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "12px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "700",
+              "lineHeight": "17.92px",
+              "letterSpacing": "1.12px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "3px",
+              "border": "1px solid rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-cta--link": [
+          {
+            "index": 0,
+            "of": 5,
+            "rect": {
+              "x": 764,
+              "y": 4495,
+              "w": 204,
+              "h": 32
+            },
+            "visible": true,
+            "text": "Alle Produkte entdecken",
+            "props": {
+              "display": "inline-block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "204.281px",
+              "height": "32.4062px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "30.4px",
+              "letterSpacing": "1.12px",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "3px",
+              "border": "1px solid rgba(0, 0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Boston Naples Utti Bend Zermatt Arizona…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px 34px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel-header": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 1411,
+              "w": 1440,
+              "h": 78
+            },
+            "visible": true,
+            "text": "NUR FÜR DICH AUSGEWÄHLT",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "78px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 40px 32px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel-title": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 40,
+              "y": 1411,
+              "w": 416,
+              "h": 46
+            },
+            "visible": true,
+            "text": "NUR FÜR DICH AUSGEWÄHLT",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "415.516px",
+              "height": "46px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Birkentype, Arial, Helvetica, sans-serif",
+              "fontSize": "40px",
+              "fontWeight": "700",
+              "lineHeight": "46px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel-ctrl": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "24px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "-12px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(187, 187, 191)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(187, 187, 191)",
+              "boxShadow": "none",
+              "opacity": "0",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-carousel-track": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Boston Naples Utti Bend Zermatt Arizona…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-product_tile": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 40,
+              "y": 1489,
+              "w": 317,
+              "h": 429
+            },
+            "visible": true,
+            "text": "Boston Lammfell Veloursleder Dark Tea P…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "316.797px",
+              "height": "429.25px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-product_tile-image": [
+          {
+            "index": 0,
+            "of": 102,
+            "rect": {
+              "x": 40,
+              "y": 1489,
+              "w": 317,
+              "h": 317
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "316.797px",
+              "height": "316.797px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 316.797px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 490,
+              "naturalHeight": 490,
+              "currentSrc": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw96afec3e/1032440/1032440.jpg?sw=490&sh=490&sm=fit&q=65"
+            }
+          }
+        ],
+        ".b-product_tile-title": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 40,
+              "y": 1818,
+              "w": 317,
+              "h": 18
+            },
+            "visible": true,
+            "text": "Boston Lammfell",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "316.797px",
+              "height": "18.3906px",
+              "maxWidth": "none",
+              "margin": "0px 0px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "18.4px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-product_tile-aux_name": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 40,
+              "y": 1844,
+              "w": 317,
+              "h": 38
+            },
+            "visible": true,
+            "text": "Veloursleder Dark Tea",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "316.797px",
+              "height": "38.0625px",
+              "maxWidth": "none",
+              "margin": "0px 0px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-product_tile-price": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 40,
+              "y": 1890,
+              "w": 317,
+              "h": 23
+            },
+            "visible": true,
+            "text": "Price: 195,00 €",
+            "props": {
+              "display": "grid",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "316.797px",
+              "height": "23px",
+              "maxWidth": "none",
+              "margin": "0px 0px 5px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-badges-item": [
+          {
+            "index": 0,
+            "of": 126,
+            "rect": {
+              "x": 48,
+              "y": 1497,
+              "w": 39,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Neu",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "38.5781px",
+              "height": "24.3125px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "3px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 20, 137)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "lineHeight": "16.32px",
+              "letterSpacing": "0.84px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "4px",
+              "border": "1px solid rgb(208, 208, 208)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-wishlist_button": [
+          {
+            "index": 0,
+            "of": 34,
+            "rect": {
+              "x": 325,
+              "y": 1497,
+              "w": 24,
+              "h": 24
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "24px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "700",
+              "lineHeight": "21.76px",
+              "letterSpacing": "0.576px",
+              "textTransform": "uppercase",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-price-badge": [
+          {
+            "index": 0,
+            "of": 15,
+            "rect": {
+              "x": 2780,
+              "y": 1891,
+              "w": 47,
+              "h": 22
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "46.625px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "4px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 20, 137)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "lineHeight": "12px",
+              "letterSpacing": "0.84px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "4px",
+              "border": "1px solid rgb(0, 20, 137)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-slider-block": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 748,
+              "y": 4559,
+              "w": 692,
+              "h": 369
+            },
+            "visible": true,
+            "text": "Boston Lammfell Veloursleder Velvet Gra…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "692px",
+              "height": "368.938px",
+              "maxWidth": "none",
+              "margin": "32px 0px 4.031px",
+              "padding": "0px 0px 0px 16px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "0px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".component-slider-block__button": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 1342,
+              "y": 4499,
+              "w": 24,
+              "h": 24
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "24px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "0px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "4px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "0.5",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".l-hp h1": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 108,
+              "y": 6228,
+              "w": 1224,
+              "h": 24
+            },
+            "visible": true,
+            "text": "BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE K…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1224px",
+              "height": "24.4688px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "700",
+              "lineHeight": "24.48px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "-webkit-center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-footer": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 6447,
+              "w": 1440,
+              "h": 862
+            },
+            "visible": true,
+            "text": "Footer NEWSLETTER Jetzt BIRKENSTOCK New…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "862.25px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-footer_nav-link": [
+          {
+            "index": 0,
+            "of": 25,
+            "rect": {
+              "x": 40,
+              "y": 6764,
+              "w": 110,
+              "h": 30
+            },
+            "visible": true,
+            "text": "Unternehmen",
+            "props": {
+              "display": "inline-flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "109.688px",
+              "height": "29.75px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "4px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(96, 96, 106)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "21.76px",
+              "letterSpacing": "1.12px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "4px",
+              "border": "0px none rgb(96, 96, 106)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".b-newsletter_flyin-button": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 1440,
+              "y": 312,
+              "w": 40,
+              "h": 276
+            },
+            "visible": true,
+            "text": "NEWSLETTER ANMELDUNG",
+            "props": {
+              "display": "flex",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "40px",
+              "height": "275.953px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "6px",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(40, 39, 39)",
+              "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.04px",
+              "letterSpacing": "0.98px",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "8px 0px 0px 8px",
+              "border": "0px none rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

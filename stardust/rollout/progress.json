@@ -1,0 +1,139 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "de"
+      ],
+      "pages": 0,
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "headerCrop": "98.98%",
+          "footerCrop": "98.60%",
+          "chromeParity": "exit 0 (19 accepted)",
+          "pixel": "n/a on the chrome-only shell; archetype unit gates the page"
+        },
+        "1440": {
+          "headerCrop": "99.60%",
+          "footerCrop": "99.40%",
+          "chromeParity": "exit 0 (20 accepted: EW7 tag swaps, icon technique)",
+          "pixel": "n/a on the chrome-only shell; archetype unit gates the page"
+        },
+        "crop": "header 99.60/98.98, footer 99.40/98.60 (bar 98) on https://main--ed40dc10--aemcoder.aem.page/foundation-shell vs frozen live baselines",
+        "chrome": "chrome-parity 0 deltas at 1440 and 360 (accepted list stardust/replica/accepted.json)",
+        "headerContract": "chrome-compare round 3/3: 2 errors -> aria-expanded on drawer sub trigger fixed after the cap (d963706, verified headless at 390); search open-state crop 51.6% = empty shell behind the overlay, re-gate on the archetype page (/de, /index)",
+        "evidence": "stardust/.work/rollout/foundation-gate/, stardust/chrome/header-parity.json"
+      },
+      "startedAt": "2026-12-15T11:11:44.553Z",
+      "endedAt": "2026-12-15T12:17:49.687Z",
+      "verdict": "foundation: header+footer blocks, nav/footer live, gate 1440 hdr 99.60% ftr 99.40% / 360 hdr 98.98% ftr 98.60%, chrome-parity 0, header-contract 1 env residual (search crop on shell), lint 0, tokens check 0, frozen 19 files",
+      "files": [
+        "styles/styles.css",
+        "styles/tokens.css",
+        "styles/fonts.css",
+        "fonts/",
+        "head.html",
+        "scripts/martech.js",
+        "scripts/scripts.js",
+        "scripts/consent-check.js",
+        "scripts/consented.js",
+        "blocks/header/",
+        "blocks/footer/",
+        "design/tokens/",
+        "design/components/header.*",
+        "design/components/footer.*",
+        "stardust/runtime-contract.json",
+        "content/nav.html",
+        "content/footer.html"
+      ],
+      "commits": [
+        "564d915",
+        "5079b72",
+        "7b382d2",
+        "fd68ffd",
+        "dba1312",
+        "a846326",
+        "d963706"
+      ]
+    },
+    "archetype": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "de"
+      ],
+      "pages": 2,
+      "startedAt": "2026-12-15T12:18:46.948Z",
+      "blocks": 4,
+      "endedAt": "2026-12-15T12:48:12.943Z",
+      "gates": {
+        "360": {
+          "de": "PASS 1.47% (aligned 0.46%) dh-1 offsets 3/3px clipped 0 missing/hidden 0/0"
+        },
+        "1440": {
+          "de": "PASS 0.93% (aligned 0.22%) dh-2 offsets 6/6px clipped 0 missing/hidden 0/0"
+        },
+        "crop": "hdr 99.60/98.98 ftr 99.22/98.66",
+        "chrome": "0 deltas both widths",
+        "index": "root:index has no source URL so gate-all skips it; / stitched vs /de origin = de numbers; plain.html identical; / 200 on page+live",
+        "search": "open-state 91.42% viewport, panel 97.75% -> foundation request"
+      },
+      "verdict": "de: pages 2/2 live, blocks 4, gate 1440 0.93% / 360 1.47%, requests 2"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "de"
+      ],
+      "startedAt": "2026-12-15T12:48:35.476Z",
+      "endedAt": "2026-12-15T12:48:35.476Z",
+      "verdict": "C-final: freeze check 0; 2 foundation requests decided (kept scoped / accepted residual), no frozen file changed; re-frozen 19 files; no template affected, no re-gate needed"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "de"
+      ],
+      "startedAt": "2026-12-15T12:48:35.476Z",
+      "endedAt": "2026-12-15T12:49:57.216Z",
+      "pages": 1,
+      "gates": {
+        "1440": {
+          "de": "PASS aligned 0.22% (0.93%) dh-2 clip 0 content 0/0"
+        }
+      },
+      "verdict": "gate-all 1440 on main--ed40dc10--aemcoder.aem.live: 1 PASS / 0 FAIL of 1 (de 0.93%, aligned 0.22%)"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "de"
+      ],
+      "startedAt": "2026-12-15T12:49:57.216Z",
+      "endedAt": "2026-12-15T12:51:17.586Z",
+      "pages": 1,
+      "gates": {
+        "360": {
+          "de": "PASS aligned 0.46% (1.47%) dh-1 clip 0 content 0/0"
+        }
+      },
+      "verdict": "gate-all 360 on main--ed40dc10--aemcoder.aem.live: 1 PASS / 0 FAIL of 1 (de 1.47%, aligned 0.46%)"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "de"
+      ],
+      "startedAt": "2026-12-15T12:51:17.586Z",
+      "endedAt": "2026-12-15T12:56:07.730Z",
+      "pages": 1,
+      "verdict": "wide 2560px: 1 page(s) over 10% or off in height — de 13.86% Δh 37px (report, not a delivery criterion)"
+    }
+  }
+}

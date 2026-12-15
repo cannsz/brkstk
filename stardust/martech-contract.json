@@ -1,0 +1,65 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-15T11:11:06.165Z",
+  "input": "stardust/.work/dynamics/fresh/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.birkenstock.com"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "Usercentrics",
+   "src": "https://web.cmp.usercentrics.eu/ui/loader.js",
+   "attrs": {
+    "data-settings-id": "mheHIkD5enwm3-"
+   },
+   "groups": "UC_UI",
+   "event": "UC_CONSENT",
+   "viaTagManager": false,
+   "enabled": false
+  },
+  "model": "owner-decision",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": {
+   "pages": 0,
+   "of": 1,
+   "libraries": [
+    "tags/www.googletagmanager.com-gtm-GTM-KVJPJ9LF.js"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "google-tag-manager",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-KVJPJ9LF&gtg_health=1",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "social proof: reviews widget",
+  "experimentation: A/B / personalisation"
+ ],
+ "tagManagers": [
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "dataLayer"
+ ],
+ "tagNotes": {},
+ "rewrite": {
+  "library": null,
+  "rules": [],
+  "dataElements": [],
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

@@ -1,0 +1,7832 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-15T12:51:11.186Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/de-360/live-snapshot.json",
+   "capturedAt": "2026-12-15T10:39:30.568Z",
+   "contentHash": "sha256:870882014758d45303c6465aafbcb4aea94a6027db8a035b378c8a196337cce9"
+  }
+ },
+ "origin": {
+  "url": "https://www.birkenstock.com/de",
+  "at": "2026-12-15T10:39:30.568Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 9434,
+  "root": "main.l-hp",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button#ebcss-chat-button",
+    "x": 297,
+    "y": 827,
+    "w": 48,
+    "h": 48,
+    "n": 1,
+    "text": "contact customer service"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-header_actions > div.b-header_actions-item.m-hamburger > button#main-navigation-toggle",
+    "x": 9,
+    "y": 8,
+    "w": 36,
+    "h": 44,
+    "n": 80,
+    "text": "show navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-header_actions > div.b-header_actions-item.m-hamburger > button#main-navigation-toggle",
+    "x": 9,
+    "y": 8,
+    "w": 36,
+    "h": 44,
+    "n": 80,
+    "label": "show navigation",
+    "value": "show navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-header_actions > div.b-header_actions-item.m-search > button.b-search_toggle",
+    "x": 53,
+    "y": 12,
+    "w": 36,
+    "h": 36,
+    "n": 84,
+    "text": "suche"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-header_actions > div.b-header_actions-item.m-search > button.b-search_toggle",
+    "x": 53,
+    "y": 12,
+    "w": 36,
+    "h": 36,
+    "n": 84,
+    "label": "suche",
+    "value": "suche",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.l-header-inner > div.l-header-middle > a.b-logo",
+    "x": 110,
+    "y": 18,
+    "w": 140,
+    "h": 23,
+    "n": 89,
+    "text": "birkenstock homepage",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-header_actions-item.m-account > div.b-header_login > a.b-header_login-icon.m-guest",
+    "x": 271,
+    "y": 8,
+    "w": 36,
+    "h": 44,
+    "n": 102,
+    "text": "anmelden",
+    "href": "/de/login/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.b-minicart_icon > a.b-minicart_icon-link.b-header_button",
+    "x": 315,
+    "y": 8,
+    "w": 36,
+    "h": 44,
+    "n": 133,
+    "text": "warenkorb - warenkorb mit 0 artikel(n) ansehen.",
+    "href": "/de/warenkorb/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.l-header-bottom_promo > div.b-hero_carousel.m-initialized > button.b-hero_carousel-ctrl.m-prev",
+    "x": 286,
+    "y": 79,
+    "w": 24,
+    "h": 24,
+    "n": 1235,
+    "text": "vorherige folie"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.l-header-bottom_promo > div.b-hero_carousel.m-initialized > button.b-hero_carousel-ctrl.m-next",
+    "x": 320,
+    "y": 79,
+    "w": 24,
+    "h": 24,
+    "n": 1237,
+    "text": "nächste folie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.b-promo_line.m-header > p.b-promo_line-inner > a",
+    "x": 26,
+    "y": 72,
+    "w": 239,
+    "h": 38,
+    "n": 1259,
+    "text": "60-tage-rückgaberecht bis 14.12.",
+    "href": "/de/service-returns.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-hero-34985 > div.component-hero__media-wrapper > a",
+    "x": 0,
+    "y": 122,
+    "w": 360,
+    "h": 360,
+    "n": 1274,
+    "text": "tokio shearling taupe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 0,
+    "y": 122,
+    "w": 360,
+    "h": 360,
+    "n": 1280,
+    "text": "tokio shearling taupe",
+    "file": "tokio-shearling-mobile"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-hero__content.component-hero__content--left > section.component-heading > span#over-headline-7eyvxmst6",
+    "x": 16,
+    "y": 498,
+    "w": 184,
+    "h": 21,
+    "n": 1283,
+    "text": "NUR FÜR MEMBER"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-hero__content.component-hero__content--left > section.component-heading > h2#heading-7eyvxmst6",
+    "x": 16,
+    "y": 530,
+    "w": 322,
+    "h": 37,
+    "n": 1284,
+    "level": 2,
+    "text": "weihnachts-countdown"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.component-heading > div#default-text-7eyvxmst6 > p",
+    "x": 16,
+    "y": 591,
+    "w": 322,
+    "h": 27,
+    "n": 1286,
+    "text": "–20 % mit dem Code XMAS20 ²"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 642,
+    "w": 328,
+    "h": 44,
+    "n": 1290,
+    "text": "für damen",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 696,
+    "w": 328,
+    "h": 44,
+    "n": 1294,
+    "text": "für herren",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-distribution-block__heading > section.component-heading > h2#heading-vhj0ktcm3",
+    "x": 16,
+    "y": 812,
+    "w": 328,
+    "h": 37,
+    "n": 1300,
+    "level": 2,
+    "text": "nach kategorie shoppen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-7885 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 0,
+    "y": 872,
+    "w": 176,
+    "h": 176,
+    "n": 1307,
+    "text": "highwood mid wire buckle black",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 872,
+    "w": 176,
+    "h": 176,
+    "n": 1312,
+    "text": "highwood mid wire buckle black",
+    "file": "winter-women-1-1"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 1064,
+    "w": 144,
+    "h": 44,
+    "n": 1317,
+    "text": "damen",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-7886 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 184,
+    "y": 872,
+    "w": 176,
+    "h": 176,
+    "n": 1323,
+    "text": "highwood chelsea velvet grey",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 184,
+    "y": 872,
+    "w": 176,
+    "h": 176,
+    "n": 1328,
+    "text": "highwood chelsea velvet grey",
+    "file": "men-highwood-1-1"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 200,
+    "y": 1064,
+    "w": 144,
+    "h": 44,
+    "n": 1333,
+    "text": "herren",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-7887 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 0,
+    "y": 1140,
+    "w": 176,
+    "h": 176,
+    "n": 1339,
+    "text": "arizona big buckle shearling habana",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 1140,
+    "w": 176,
+    "h": 176,
+    "n": 1344,
+    "text": "arizona big buckle shearling habana",
+    "file": "shearling-sandals-1-1"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 1332,
+    "w": 144,
+    "h": 44,
+    "n": 1349,
+    "text": "sandalen",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-7888 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 184,
+    "y": 1140,
+    "w": 176,
+    "h": 176,
+    "n": 1355,
+    "text": "highwood chelsea chocolate",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 184,
+    "y": 1140,
+    "w": 176,
+    "h": 176,
+    "n": 1360,
+    "text": "highwood chelsea chocolate",
+    "file": "chelsea-boot"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 200,
+    "y": 1332,
+    "w": 144,
+    "h": 44,
+    "n": 1365,
+    "text": "schuhe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-header > div.b-carousel-titles > h2.b-carousel-title",
+    "x": 16,
+    "y": 1432,
+    "w": 228,
+    "h": 55,
+    "n": 1374,
+    "level": 2,
+    "text": "nur für dich ausgewählt"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-header > div.b-carousel-nav > button.b-carousel-ctrl.m-prev",
+    "x": 268,
+    "y": 1442,
+    "w": 36,
+    "h": 36,
+    "n": 1376,
+    "text": "zurück"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-header > div.b-carousel-nav > button.b-carousel-ctrl.m-next",
+    "x": 308,
+    "y": 1442,
+    "w": 36,
+    "h": 36,
+    "n": 1378,
+    "text": "weiter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-top.b-product_tile_alt_view > a.b-product_tile-image_link.b-product_tile_alt_view-track",
+    "x": 16,
+    "y": 1511,
+    "w": 281,
+    "h": 281,
+    "n": 1386,
+    "text": "boston lammfell veloursleder - main image",
+    "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.b-product_tile-image_link.b-product_tile_alt_view-track > picture.b-product_tile-image.b-product_tile_alt_view-item > img",
+    "x": 16,
+    "y": 1511,
+    "w": 281,
+    "h": 281,
+    "n": 1391,
+    "text": "boston lammfell veloursleder - main image",
+    "file": "1032440"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-item > div.b-product_tile.grid-tile > h3.b-product_tile-title",
+    "x": 24,
+    "y": 1804,
+    "w": 265,
+    "h": 18,
+    "n": 1394,
+    "level": 3,
+    "text": "boston lammfell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > h3.b-product_tile-title > a.b-product_tile-link",
+    "x": 24,
+    "y": 1804,
+    "w": 265,
+    "h": 18,
+    "n": 1395,
+    "text": "boston lammfell",
+    "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p.b-product_tile-shortname",
+    "x": 24,
+    "y": 1831,
+    "w": 265,
+    "h": 19,
+    "n": 1397,
+    "text": "Veloursleder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p",
+    "x": 24,
+    "y": 1850,
+    "w": 265,
+    "h": 19,
+    "n": 1398,
+    "text": "Dark Tea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile-price > div.b-price > span.b-price-item",
+    "x": 24,
+    "y": 1877,
+    "w": 68,
+    "h": 19,
+    "n": 1401,
+    "text": "195,00 €"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-item > div.b-product_tile.grid-tile > button.b-wishlist_button.m-tile",
+    "x": 265,
+    "y": 1519,
+    "w": 24,
+    "h": 44,
+    "n": 1424,
+    "text": "add to wish list"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-badges.js-badges > span.b-badges-item",
+    "x": 24,
+    "y": 1519,
+    "w": 39,
+    "h": 24,
+    "n": 1428,
+    "text": "Neu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-top.b-product_tile_alt_view > a.b-product_tile-image_link.b-product_tile_alt_view-track",
+    "x": 305,
+    "y": 1511,
+    "w": 281,
+    "h": 281,
+    "n": 1440,
+    "text": "zermatt premium shearling veloursleder - main image",
+    "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.b-product_tile-image_link.b-product_tile_alt_view-track > picture.b-product_tile-image.b-product_tile_alt_view-item > img",
+    "x": 305,
+    "y": 1511,
+    "w": 281,
+    "h": 281,
+    "n": 1445,
+    "text": "zermatt premium shearling veloursleder - main image",
+    "file": "1032620"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-item > div.b-product_tile.grid-tile > h3.b-product_tile-title",
+    "x": 313,
+    "y": 1804,
+    "w": 265,
+    "h": 18,
+    "n": 1448,
+    "level": 3,
+    "text": "zermatt premium shearling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > h3.b-product_tile-title > a.b-product_tile-link",
+    "x": 313,
+    "y": 1804,
+    "w": 265,
+    "h": 18,
+    "n": 1449,
+    "text": "zermatt premium shearling",
+    "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p.b-product_tile-shortname",
+    "x": 313,
+    "y": 1831,
+    "w": 265,
+    "h": 19,
+    "n": 1451,
+    "text": "Veloursleder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p",
+    "x": 313,
+    "y": 1850,
+    "w": 265,
+    "h": 19,
+    "n": 1452,
+    "text": "Lavender Sky"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile-price > div.b-price > span.b-price-item",
+    "x": 313,
+    "y": 1877,
+    "w": 68,
+    "h": 19,
+    "n": 1455,
+    "text": "180,00 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-badges.js-badges > span.b-badges-item",
+    "x": 313,
+    "y": 1519,
+    "w": 126,
+    "h": 24,
+    "n": 1470,
+    "text": "Member Exclusive"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-hero-33043 > div.component-hero__media-wrapper > a",
+    "x": 0,
+    "y": 1959,
+    "w": 360,
+    "h": 360,
+    "n": 2676,
+    "text": "boston soft footbed concrete gray",
+    "href": "/c/last-seasons"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 0,
+    "y": 1959,
+    "w": 360,
+    "h": 360,
+    "n": 2682,
+    "text": "boston soft footbed concrete gray",
+    "file": "ls-boston-2-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-hero__content.component-hero__content--left > section.component-heading > h2#heading-6g1vg1s5v",
+    "x": 16,
+    "y": 2335,
+    "w": 328,
+    "h": 37,
+    "n": 2685,
+    "level": 2,
+    "text": "last seasons"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.component-heading > div#default-text-6g1vg1s5v > p",
+    "x": 16,
+    "y": 2396,
+    "w": 328,
+    "h": 54,
+    "n": 2687,
+    "text": "Bis zu 30 % Rabatt. Nur für Member."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 2474,
+    "w": 328,
+    "h": 44,
+    "n": 2691,
+    "text": "einloggen & shoppen",
+    "href": "/c/last-seasons"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-distribution-block__heading > section.component-heading > h2#heading-3tufe77rm",
+    "x": 16,
+    "y": 2590,
+    "w": 328,
+    "h": 37,
+    "n": 2697,
+    "level": 2,
+    "text": "must-haves der saison"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-33939 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 0,
+    "y": 2651,
+    "w": 360,
+    "h": 360,
+    "n": 2704,
+    "text": "arizona big buckle metallic silver",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 2651,
+    "w": 360,
+    "h": 360,
+    "n": 2709,
+    "text": "arizona big buckle metallic silver",
+    "file": "gifting-arizona-silver"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card__content-body > section.component-heading > h3#heading-4id5uydhj",
+    "x": 16,
+    "y": 3027,
+    "w": 328,
+    "h": 20,
+    "n": 2712,
+    "level": 3,
+    "text": "die zeit des schenkens ist da"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.component-heading > div#default-text-4id5uydhj > p",
+    "x": 16,
+    "y": 3058,
+    "w": 328,
+    "h": 44,
+    "n": 2714,
+    "text": "Mach dieses Weihnachtsfest unvergesslich."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 3111,
+    "w": 328,
+    "h": 44,
+    "n": 2718,
+    "text": "geschenkideen entdecken",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-32323 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 0,
+    "y": 3203,
+    "w": 360,
+    "h": 360,
+    "n": 2724,
+    "text": "maria carafe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 3203,
+    "w": 360,
+    "h": 360,
+    "n": 2729,
+    "text": "maria carafe",
+    "file": "maria-1-1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card__content-body > section.component-heading > h3#heading-mv4ct34ww",
+    "x": 16,
+    "y": 3579,
+    "w": 328,
+    "h": 20,
+    "n": 2732,
+    "level": 3,
+    "text": "bürolooks"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.component-heading > div#default-text-mv4ct34ww > p",
+    "x": 16,
+    "y": 3610,
+    "w": 328,
+    "h": 22,
+    "n": 2734,
+    "text": "Für mehr Gelassenheit. Und Halt."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 3641,
+    "w": 328,
+    "h": 44,
+    "n": 2738,
+    "text": "schuhe & clogs",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-32322 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 0,
+    "y": 3733,
+    "w": 360,
+    "h": 360,
+    "n": 2748,
+    "text": "zermatt shearling dark blue",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 3733,
+    "w": 360,
+    "h": 360,
+    "n": 2753,
+    "text": "zermatt shearling dark blue",
+    "file": "homeshoes-1-1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card__content-body > section.component-heading > h3#heading-4n8sb8vxd",
+    "x": 16,
+    "y": 4109,
+    "w": 328,
+    "h": 20,
+    "n": 2756,
+    "level": 3,
+    "text": "komfort, der bleibt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.component-heading > div#default-text-4n8sb8vxd > p",
+    "x": 16,
+    "y": 4140,
+    "w": 328,
+    "h": 22,
+    "n": 2758,
+    "text": "Anziehen. Zu Hause fühlen."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 4172,
+    "w": 328,
+    "h": 44,
+    "n": 2762,
+    "text": "hausschuhe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-33091 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 0,
+    "y": 4264,
+    "w": 360,
+    "h": 360,
+    "n": 2768,
+    "text": "prescott tabacco brown",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 4264,
+    "w": 360,
+    "h": 360,
+    "n": 2773,
+    "text": "prescott tabacco brown",
+    "file": "women-clp-1-1-winter"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card__content-body > section.component-heading > h3#heading-lvp6v6ybn",
+    "x": 16,
+    "y": 4640,
+    "w": 328,
+    "h": 20,
+    "n": 2776,
+    "level": 3,
+    "text": "neue winterkollektion"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.component-heading > div#default-text-lvp6v6ybn > p",
+    "x": 16,
+    "y": 4670,
+    "w": 328,
+    "h": 22,
+    "n": 2778,
+    "text": "Stark im Stil. Stark im Alltag."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 4702,
+    "w": 328,
+    "h": 44,
+    "n": 2782,
+    "text": "jetzt entdecken",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 4794,
+    "w": 360,
+    "h": 360,
+    "n": 2796,
+    "text": "boston shearling velvet gray",
+    "file": "boston-shearling-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-image-product-slider__heading.component-image-product-slider__heading--special-arrow > section.component-heading > h2#heading-3kjpryjb8",
+    "x": 16,
+    "y": 5170,
+    "w": 232,
+    "h": 74,
+    "n": 2800,
+    "level": 2,
+    "text": "member exclusives"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-image-product-slider__cta > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 5263,
+    "w": 204,
+    "h": 32,
+    "n": 2803,
+    "text": "alle produkte entdecken",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > a#component-product-card-boston-lammfell-171",
+    "x": 16,
+    "y": 5328,
+    "w": 222,
+    "h": 328,
+    "n": 2812,
+    "text": "boston lammfell veloursleder velvet gray 195,00 €",
+    "href": "/de/product/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-product-card__figure > picture.component-product-card__picture > img",
+    "x": 16,
+    "y": 5328,
+    "w": 222,
+    "h": 222,
+    "n": 2815,
+    "text": "boston shearling suede leather",
+    "file": "1033166"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > a#component-product-card-birmingham-moc-172",
+    "x": 246,
+    "y": 5328,
+    "w": 222,
+    "h": 328,
+    "n": 2824,
+    "text": "birmingham moc naturleder geölt roast 350,00 €",
+    "href": "/de/product/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-product-card__figure > picture.component-product-card__picture > img",
+    "x": 246,
+    "y": 5328,
+    "w": 222,
+    "h": 222,
+    "n": 2827,
+    "text": "birmingham moc natural leather oiled",
+    "file": "1032644"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-image-product-slider__heading.component-image-product-slider__heading--special-arrow > div#component-slider-block-89 > button.component-slider-block__button.component-slider-block__button--prev",
+    "x": 286,
+    "y": 5276,
+    "w": 24,
+    "h": 24,
+    "n": 2917,
+    "text": "vorherige folie"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-image-product-slider__heading.component-image-product-slider__heading--special-arrow > div#component-slider-block-89 > button.component-slider-block__button.component-slider-block__button--next",
+    "x": 320,
+    "y": 5276,
+    "w": 24,
+    "h": 24,
+    "n": 2919,
+    "text": "nächste folie"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-header > div.b-carousel-titles > h2.b-carousel-title",
+    "x": 16,
+    "y": 5704,
+    "w": 181,
+    "h": 28,
+    "n": 2929,
+    "level": 2,
+    "text": "unsere bestseller"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-header > div.b-carousel-nav > button.b-carousel-ctrl.m-prev",
+    "x": 268,
+    "y": 5700,
+    "w": 36,
+    "h": 36,
+    "n": 2931,
+    "text": "zurück"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-header > div.b-carousel-nav > button.b-carousel-ctrl.m-next",
+    "x": 308,
+    "y": 5700,
+    "w": 36,
+    "h": 36,
+    "n": 2933,
+    "text": "weiter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-top.b-product_tile_alt_view > a.b-product_tile-image_link.b-product_tile_alt_view-track",
+    "x": 16,
+    "y": 5760,
+    "w": 281,
+    "h": 281,
+    "n": 2941,
+    "text": "boston veloursleder - main image",
+    "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.b-product_tile-image_link.b-product_tile_alt_view-track > picture.b-product_tile-image.b-product_tile_alt_view-item > img",
+    "x": 16,
+    "y": 5760,
+    "w": 281,
+    "h": 281,
+    "n": 2946,
+    "text": "boston veloursleder - main image",
+    "file": "1031485"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-item > div.b-product_tile.grid-tile > h3.b-product_tile-title",
+    "x": 24,
+    "y": 6053,
+    "w": 265,
+    "h": 18,
+    "n": 2949,
+    "level": 3,
+    "text": "boston"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > h3.b-product_tile-title > a.b-product_tile-link",
+    "x": 24,
+    "y": 6053,
+    "w": 265,
+    "h": 18,
+    "n": 2950,
+    "text": "boston",
+    "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p.b-product_tile-shortname",
+    "x": 24,
+    "y": 6079,
+    "w": 265,
+    "h": 19,
+    "n": 2952,
+    "text": "Veloursleder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p",
+    "x": 24,
+    "y": 6098,
+    "w": 265,
+    "h": 19,
+    "n": 2953,
+    "text": "Charcoal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile-price > div.b-price > span.b-price-item.m-old",
+    "x": 24,
+    "y": 6126,
+    "w": 68,
+    "h": 19,
+    "n": 2957,
+    "text": "230,00 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile-price > div.b-price > span.b-price-item.m-new",
+    "x": 100,
+    "y": 6126,
+    "w": 64,
+    "h": 19,
+    "n": 2959,
+    "text": "161,00 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile-price > div.b-price > span.b-price-badge",
+    "x": 172,
+    "y": 6125,
+    "w": 47,
+    "h": 22,
+    "n": 2960,
+    "text": "-30%"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-item > div.b-product_tile.grid-tile > button.b-wishlist_button.m-tile",
+    "x": 265,
+    "y": 5768,
+    "w": 24,
+    "h": 44,
+    "n": 2975,
+    "text": "add to wish list"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-badges.js-badges > span.b-badges-item",
+    "x": 24,
+    "y": 5768,
+    "w": 100,
+    "h": 24,
+    "n": 2979,
+    "text": "Member Offer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-badges.js-badges > span.b-badges-item",
+    "x": 128,
+    "y": 5768,
+    "w": 47,
+    "h": 24,
+    "n": 2980,
+    "text": "-30%"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-top.b-product_tile_alt_view > a.b-product_tile-image_link.b-product_tile_alt_view-track",
+    "x": 305,
+    "y": 5760,
+    "w": 281,
+    "h": 281,
+    "n": 2990,
+    "text": "boston lammfell veloursleder - main image",
+    "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.b-product_tile-image_link.b-product_tile_alt_view-track > picture.b-product_tile-image.b-product_tile_alt_view-item > img",
+    "x": 305,
+    "y": 5760,
+    "w": 281,
+    "h": 281,
+    "n": 2995,
+    "text": "boston lammfell veloursleder - main image",
+    "file": "1001140"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-carousel-item > div.b-product_tile.grid-tile > h3.b-product_tile-title",
+    "x": 313,
+    "y": 6053,
+    "w": 265,
+    "h": 18,
+    "n": 2998,
+    "level": 3,
+    "text": "boston lammfell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > h3.b-product_tile-title > a.b-product_tile-link",
+    "x": 313,
+    "y": 6053,
+    "w": 265,
+    "h": 18,
+    "n": 2999,
+    "text": "boston lammfell",
+    "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p.b-product_tile-shortname",
+    "x": 313,
+    "y": 6079,
+    "w": 265,
+    "h": 19,
+    "n": 3001,
+    "text": "Veloursleder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p",
+    "x": 313,
+    "y": 6098,
+    "w": 265,
+    "h": 19,
+    "n": 3002,
+    "text": "Mink"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.b-product_tile-price > div.b-price > span.b-price-item",
+    "x": 313,
+    "y": 6125,
+    "w": 68,
+    "h": 19,
+    "n": 3005,
+    "text": "195,00 €"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-distribution-block__heading > section.component-heading > h2#heading-c3vd3xsae",
+    "x": 16,
+    "y": 6216,
+    "w": 328,
+    "h": 37,
+    "n": 3408,
+    "level": 2,
+    "text": "inspiration & neuheiten"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-35983 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 0,
+    "y": 6277,
+    "w": 176,
+    "h": 176,
+    "n": 3415,
+    "text": "lutry premium shearling taupe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 6277,
+    "w": 176,
+    "h": 176,
+    "n": 3420,
+    "text": "lutry premium shearling taupe",
+    "file": "shearling-lutry-1-1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card__content-body > section.component-heading > h3#heading-ppjuwyjlm",
+    "x": 16,
+    "y": 6469,
+    "w": 144,
+    "h": 20,
+    "n": 3423,
+    "level": 3,
+    "text": "lammfell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 6499,
+    "w": 144,
+    "h": 63,
+    "n": 3427,
+    "text": "jetzt einkuscheln",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-35562 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 184,
+    "y": 6277,
+    "w": 176,
+    "h": 176,
+    "n": 3433,
+    "text": "utti lace rust",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 184,
+    "y": 6277,
+    "w": 176,
+    "h": 176,
+    "n": 3438,
+    "text": "utti lace rust",
+    "file": "fitting.room.junkie_2026-10-31_436732439"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card__content-body > section.component-heading > h3#heading-661l5i1xt",
+    "x": 200,
+    "y": 6469,
+    "w": 144,
+    "h": 41,
+    "n": 3441,
+    "level": 3,
+    "text": "shop the look"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 200,
+    "y": 6520,
+    "w": 59,
+    "h": 32,
+    "n": 3445,
+    "text": "für ihn",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-33054 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 0,
+    "y": 6594,
+    "w": 176,
+    "h": 176,
+    "n": 3451,
+    "text": "1774 arizona spikes black",
+    "href": "/c/1774-camdens-clubs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 0,
+    "y": 6594,
+    "w": 176,
+    "h": 176,
+    "n": 3456,
+    "text": "1774 arizona spikes black",
+    "file": "1774-9-banner-candems-ml"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card__content-body > section.component-heading > h3#heading-b7dufj1m8",
+    "x": 16,
+    "y": 6786,
+    "w": 144,
+    "h": 20,
+    "n": 3459,
+    "level": 3,
+    "text": "1774"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 16,
+    "y": 6817,
+    "w": 140,
+    "h": 32,
+    "n": 3463,
+    "text": "camden 's clubs",
+    "href": "/c/1774-camdens-clubs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#component-card-33067 > div.component-card__content.component-card__content--text-align-left > a.component-card__media",
+    "x": 184,
+    "y": 6594,
+    "w": 176,
+    "h": 176,
+    "n": 3469,
+    "text": "arizona droplet buckle high-shine thyme",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.component-card__figure > picture > img",
+    "x": 184,
+    "y": 6594,
+    "w": 176,
+    "h": 176,
+    "n": 3474,
+    "text": "arizona droplet buckle high-shine thyme",
+    "file": "arizona-thyme"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card__content-body > section.component-heading > h3#heading-3dx9slr8f",
+    "x": 200,
+    "y": 6786,
+    "w": 144,
+    "h": 20,
+    "n": 3477,
+    "level": 3,
+    "text": "thyme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.component-card-block__cta.component-card-block__cta--text-align-left > div > a.component-cta.component-cta--large",
+    "x": 200,
+    "y": 6817,
+    "w": 144,
+    "h": 63,
+    "n": 3481,
+    "text": "alle produkte entdecken",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h1",
+    "x": 32,
+    "y": 6971,
+    "w": 295,
+    "h": 73,
+    "n": 3493,
+    "level": 1,
+    "text": "birkenstock - hochwertige schuhe, die komfort und design vereinen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > div",
+    "x": 32,
+    "y": 7044,
+    "w": 295,
+    "h": 326,
+    "n": 3494,
+    "text": "Willkommen bei BIRKENSTOCK, wo zu Hause sind. Mit einer Tradition in der Schuhma"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > a#homeSeoShowmorelink",
+    "x": 214,
+    "y": 7349,
+    "w": 101,
+    "h": 21,
+    "n": 3498,
+    "text": "mehr erfahren",
+    "href": " homeSeoShowmore();"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer-newsletters_content > div.b-footer_headline > h3#footer-signup-title",
+    "x": 16,
+    "y": 7458,
+    "w": 328,
+    "h": 19,
+    "n": 3707,
+    "level": 3,
+    "text": "newsletter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-content_asset.m-footer-newsletters > div.b-footer_headline > p.b-footer_headline-copy",
+    "x": 16,
+    "y": 7484,
+    "w": 328,
+    "h": 38,
+    "n": 3715,
+    "text": "Jetzt BIRKENSTOCK Newsletter abonnieren und 10 € Gutschein sichern"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-newsletters-form_fields > div.b-form_field.m-required > label.b-form_field-label.m-email",
+    "x": 32,
+    "y": 7553,
+    "w": 191,
+    "h": 19,
+    "n": 3720,
+    "text": "E-Mail-Adresse eingeben"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer-find_store > div.b-footer_headline > h2.b-footer_headline-title",
+    "x": 16,
+    "y": 7651,
+    "w": 328,
+    "h": 19,
+    "n": 3806,
+    "level": 2,
+    "text": "filiale finden"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer-find_store > div.b-footer_headline > p.b-footer_headline-copy",
+    "x": 16,
+    "y": 7677,
+    "w": 328,
+    "h": 19,
+    "n": 3807,
+    "text": "Finde eine BIRKENSTOCK Filiale"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer-find_store > div.b-footer_nav-find_store > a.b-button.m-outline",
+    "x": 16,
+    "y": 7712,
+    "w": 328,
+    "h": 48,
+    "n": 3809,
+    "text": "zur filial-suche",
+    "href": "/de/storelocator/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_services.m-payments > div.b-footer_headline > h2.b-footer_headline-title",
+    "x": 16,
+    "y": 7825,
+    "w": 328,
+    "h": 19,
+    "n": 3833,
+    "level": 2,
+    "text": "zahlungsmethoden¹"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_services.m-shipping > div.b-footer_headline > h2.b-footer_headline-title",
+    "x": 16,
+    "y": 7908,
+    "w": 328,
+    "h": 19,
+    "n": 3850,
+    "level": 2,
+    "text": "versand mit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav > div.b-footer_nav-column > h3.b-footer_nav-title",
+    "x": 16,
+    "y": 8000,
+    "w": 328,
+    "h": 56,
+    "n": 3862,
+    "level": 3,
+    "text": "über birkenstock"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-company-btn",
+    "x": 16,
+    "y": 8000,
+    "w": 328,
+    "h": 56,
+    "n": 3863,
+    "text": "über birkenstock"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-company-btn",
+    "x": 16,
+    "y": 8000,
+    "w": 328,
+    "h": 56,
+    "n": 3863,
+    "label": "trigger",
+    "value": "über birkenstock",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav > div.b-footer_nav-column > h3.b-footer_nav-title",
+    "x": 16,
+    "y": 8057,
+    "w": 328,
+    "h": 56,
+    "n": 3886,
+    "level": 3,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-thingstoknow-btn",
+    "x": 16,
+    "y": 8057,
+    "w": 328,
+    "h": 56,
+    "n": 3887,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-thingstoknow-btn",
+    "x": 16,
+    "y": 8057,
+    "w": 328,
+    "h": 56,
+    "n": 3887,
+    "label": "trigger",
+    "value": "wissenswertes",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav > div.b-footer_nav-column > h3.b-footer_nav-title",
+    "x": 16,
+    "y": 8114,
+    "w": 328,
+    "h": 56,
+    "n": 3904,
+    "level": 3,
+    "text": "service & hilfe"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-service_care-btn",
+    "x": 16,
+    "y": 8114,
+    "w": 328,
+    "h": 56,
+    "n": 3905,
+    "text": "service & hilfe"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-service_care-btn",
+    "x": 16,
+    "y": 8114,
+    "w": 328,
+    "h": 56,
+    "n": 3905,
+    "label": "trigger",
+    "value": "service & hilfe",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav > div.b-footer_nav-column > h3.b-footer_nav-title",
+    "x": 16,
+    "y": 8171,
+    "w": 328,
+    "h": 56,
+    "n": 3924,
+    "level": 3,
+    "text": "rechtliches"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-legal-btn",
+    "x": 16,
+    "y": 8171,
+    "w": 328,
+    "h": 56,
+    "n": 3925,
+    "text": "rechtliches"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-legal-btn",
+    "x": 16,
+    "y": 8171,
+    "w": 328,
+    "h": 56,
+    "n": 3925,
+    "label": "trigger",
+    "value": "rechtliches",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_nav-list > li.b-footer_nav-item > a.b-footer_nav-link",
+    "x": 16,
+    "y": 8227,
+    "w": 90,
+    "h": 30,
+    "n": 3932,
+    "text": "impressum",
+    "href": "/de/impressum/legal-imprint.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_nav-list > li.b-footer_nav-item > a.b-footer_nav-link",
+    "x": 16,
+    "y": 8261,
+    "w": 183,
+    "h": 30,
+    "n": 3934,
+    "text": "datenschutzerklärung",
+    "href": "/de/datenschutz/legal-privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_nav-list > li.b-footer_nav-item > a.b-footer_nav-link",
+    "x": 16,
+    "y": 8329,
+    "w": 35,
+    "h": 30,
+    "n": 3938,
+    "text": "agb",
+    "href": "/de/agb/legal-terms-and-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_nav-list > li.b-footer_nav-item > a.b-footer_nav-link",
+    "x": 16,
+    "y": 8362,
+    "w": 162,
+    "h": 30,
+    "n": 3940,
+    "text": "widerrufsbelehrung",
+    "href": "/de/agb/legal-terms-and-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_nav-list > li.b-footer_nav-item > a.b-footer_nav-link",
+    "x": 16,
+    "y": 8396,
+    "w": 165,
+    "h": 30,
+    "n": 3942,
+    "text": "vertrag widerrufen",
+    "href": "/de/service-contact/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav > div.b-footer_nav-column > h3.b-footer_nav-title",
+    "x": 16,
+    "y": 8447,
+    "w": 328,
+    "h": 56,
+    "n": 3945,
+    "level": 3,
+    "text": "geschenkgutschein"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-giftcard-btn",
+    "x": 16,
+    "y": 8447,
+    "w": 328,
+    "h": 56,
+    "n": 3946,
+    "text": "geschenkgutschein"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer_nav-column > h3.b-footer_nav-title > button#footer-giftcard-btn",
+    "x": 16,
+    "y": 8447,
+    "w": 328,
+    "h": 56,
+    "n": 3946,
+    "label": "trigger",
+    "value": "geschenkgutschein",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer-inner.b-footer_info > div.b-country_selector.m-locale > button.b-country_selector-switcher",
+    "x": 16,
+    "y": 8550,
+    "w": 328,
+    "h": 48,
+    "n": 3980,
+    "text": "deutschland deutsch"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "span.b-country_selector-inner > span.b-country_selector-icon > img",
+    "x": 36,
+    "y": 8566,
+    "w": 24,
+    "h": 17,
+    "n": 3983,
+    "text": "",
+    "file": "flag-de"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer-socials > div.b-footer_headline > h3.b-footer_headline-title",
+    "x": 38,
+    "y": 8712,
+    "w": 284,
+    "h": 19,
+    "n": 3995,
+    "level": 3,
+    "text": "birkenstock folgen auf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-footer-socials > div.b-footer_headline > p.b-footer_headline-copy",
+    "x": 38,
+    "y": 8739,
+    "w": 284,
+    "h": 19,
+    "n": 3996,
+    "text": "Es gibt immer was Neues zu entdecken"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_social-items > li.b-footer_social-item > a.b-footer_social-link",
+    "x": 58,
+    "y": 8774,
+    "w": 33,
+    "h": 32,
+    "n": 3999,
+    "text": "birkenstock folgen auf instagram",
+    "href": "/birkenstock/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_social-items > li.b-footer_social-item > a.b-footer_social-link",
+    "x": 111,
+    "y": 8774,
+    "w": 33,
+    "h": 32,
+    "n": 4002,
+    "text": "birkenstock folgen auf x",
+    "href": "/BIRKENSTOCKUSA/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_social-items > li.b-footer_social-item > a.b-footer_social-link",
+    "x": 164,
+    "y": 8774,
+    "w": 33,
+    "h": 32,
+    "n": 4005,
+    "text": "birkenstock folgen auf facebook",
+    "href": "/birkenstock/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_social-items > li.b-footer_social-item > a.b-footer_social-link",
+    "x": 217,
+    "y": 8774,
+    "w": 33,
+    "h": 32,
+    "n": 4008,
+    "text": "birkenstock folgen auf pinterest",
+    "href": "/birkenstockeurope/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.b-footer_social-items > li.b-footer_social-item > a.b-footer_social-link",
+    "x": 270,
+    "y": 8774,
+    "w": 33,
+    "h": 32,
+    "n": 4011,
+    "text": "birkenstock folgen auf youtube",
+    "href": "/birkenstocktv"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.b-content_asset.m-footer-copyright > p.b-copyright > span.b-copyright-copy",
+    "x": 16,
+    "y": 8954,
+    "w": 328,
+    "h": 16,
+    "n": 4018,
+    "text": "© 2026 BIRKENSTOCK Europe GmbH"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > p.b-copyright > span",
+    "x": 54,
+    "y": 9010,
+    "w": 252,
+    "h": 49,
+    "n": 4022,
+    "text": "Die BIRKENSTOCK Europe GmbH behält sich das Recht vor, im Einzelfall bestimmte Z"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > p.b-copyright > span",
+    "x": 55,
+    "y": 9078,
+    "w": 249,
+    "h": 293,
+    "n": 4026,
+    "text": "Der Rabattcode gilt bis zum 18. Dezember 2026 um 10 Uhr für alle Vollpreisproduk"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 15,
+    "offPage": 276,
+    "textNodes": 287,
+    "controls": 174,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.b-product_tile-top.b-product_tile_alt_view",
+     "path": "div.b-carousel-item > div.b-product_tile.grid-tile > div.b-product_tile-top.b-product_tile_alt_view > a.b-product_tile-image_link.b-product_tile_alt_view-track",
+     "text": "",
+     "cutMin": 226,
+     "cutMax": 226
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.b-carousel-track",
+     "path": "div.b-carousel-item > div.b-product_tile.grid-tile > h3.b-product_tile-title > a.b-product_tile-link",
+     "text": "zermatt premium shearling",
+     "cutMin": 218,
+     "cutMax": 218
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.b-carousel-track",
+     "path": "div.b-carousel-item > div.b-product_tile.grid-tile > h3.b-product_tile-title > a.b-product_tile-link",
+     "text": "zermatt premium shearling",
+     "cutMin": 83,
+     "cutMax": 160
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "p.b-product_tile-shortname",
+     "path": "div.b-carousel-item > div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p.b-product_tile-shortname",
+     "text": "veloursleder",
+     "cutMin": 44,
+     "cutMax": 44
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.b-carousel-track",
+     "path": "div.b-product_tile.grid-tile > div.b-product_tile-price > div.b-price > span.b-price-item",
+     "text": "180,00 €",
+     "cutMin": 21,
+     "cutMax": 21
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.b-carousel-track",
+     "path": "div.b-carousel-item > div.b-product_tile.grid-tile > div.b-product_tile-aux_name > p",
+     "text": "lavender sky",
+     "cutMin": 50,
+     "cutMax": 50
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.b-carousel-track",
+     "path": "div.b-carousel-item > div.b-product_tile.grid-tile > div.b-badges.js-badges > span.b-badges-item",
+     "text": "member exclusive",
+     "cutMin": 72,
+     "cutMax": 72
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.slick-list.draggable",
+     "path": "div.slick-slide > div > div > a#component-product-card-birmingham-moc-172",
+     "text": "birmingham mocnaturleder geöltroast350,00 €",
+     "cutMin": 108,
+     "cutMax": 108
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.slick-list.draggable",
+     "path": "div > a#component-product-card-birmingham-moc-172 > div.component-product-card__details > div.component-product-card__headline",
+     "text": "birmingham moc",
+     "cutMin": 15,
+     "cutMax": 15
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.slick-list.draggable",
+     "path": "div > a#component-product-card-birmingham-moc-172 > div.component-product-card__details > div.component-product-card__sub-headline",
+     "text": "naturleder geölt",
+     "cutMin": 6,
+     "cutMax": 6
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--ed40dc10--aemcoder.aem.live/de",
+  "at": "2026-12-15T12:51:11.144Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9435,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hdr-inner > div.hdr-left > button.hdr-burger",
+    "x": 9,
+    "y": 8,
+    "w": 36,
+    "h": 44,
+    "text": "show navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hdr-inner > div.hdr-left > button.hdr-burger",
+    "x": 9,
+    "y": 8,
+    "w": 36,
+    "h": 44,
+    "label": "show navigation",
+    "value": "show navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hdr-left > button.hdr-burger > img.hdr-img.hdr-img-burger",
+    "x": 15,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "burger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hdr-search-toggle > span.hdr-search-icon > img.hdr-img.hdr-img-search",
+    "x": 61,
+    "y": 20,
+    "w": 20,
+    "h": 20,
+    "text": "",
+    "file": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hdr-left > div.hdr-search > button.hdr-search-btn",
+    "x": 53,
+    "y": 12,
+    "w": 36,
+    "h": 40,
+    "text": "suche"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hdr-left > div.hdr-search > button.hdr-search-btn",
+    "x": 53,
+    "y": 12,
+    "w": 36,
+    "h": 40,
+    "label": "suche",
+    "value": "suche",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.hdr-middle > p > a",
+    "x": 110,
+    "y": 18,
+    "w": 140,
+    "h": 23,
+    "text": "birkenstock homepage",
+    "href": "/de"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-birkenstock-logo > img",
+    "x": 110,
+    "y": 18,
+    "w": 140,
+    "h": 23,
+    "text": "",
+    "file": "birkenstock-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 271,
+    "y": 8,
+    "w": 36,
+    "h": 44,
+    "text": "anmelden",
+    "href": "/de/login/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-account > img",
+    "x": 279,
+    "y": 10,
+    "w": 20,
+    "h": 24,
+    "text": "",
+    "file": "account"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 315,
+    "y": 8,
+    "w": 41,
+    "h": 44,
+    "text": "warenkorb",
+    "href": "/de/warenkorb/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-cart > img",
+    "x": 323,
+    "y": 10,
+    "w": 20,
+    "h": 24,
+    "text": "",
+    "file": "cart"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.promo-item > a",
+    "x": 26,
+    "y": 72,
+    "w": 205,
+    "h": 18,
+    "text": "gratis versand für member",
+    "href": "/de/login/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.promo > button.promo-ctrl.promo-ctrl-prev",
+    "x": 286,
+    "y": 79,
+    "w": 24,
+    "h": 24,
+    "text": "vorherige folie"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.promo > button.promo-ctrl.promo-ctrl-next",
+    "x": 320,
+    "y": 79,
+    "w": 24,
+    "h": 24,
+    "text": "nächste folie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-wrapper > div.hero.tall > a.hero-media.has-mobile",
+    "x": 0,
+    "y": 122,
+    "w": 360,
+    "h": 360,
+    "text": "tokio shearling taupe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-pic-mobile > picture > img",
+    "x": 0,
+    "y": 122,
+    "w": 360,
+    "h": 360,
+    "text": "tokio shearling taupe",
+    "file": "media_1b7cc3136dcce1ecefddb6c9aac2b85e58"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.heading > div.heading-over > p",
+    "x": 16,
+    "y": 499,
+    "w": 184,
+    "h": 19,
+    "text": "NUR FÜR MEMBER"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.heading > div.heading-title > h2#weihnachts-countdown",
+    "x": 16,
+    "y": 530,
+    "w": 328,
+    "h": 37,
+    "level": 2,
+    "text": "weihnachts-countdown"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.heading > div.heading-text > p",
+    "x": 16,
+    "y": 591,
+    "w": 328,
+    "h": 27,
+    "text": "–20 % mit dem Code XMAS20 ²"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-ctas > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 642,
+    "w": 328,
+    "h": 44,
+    "text": "für damen",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-ctas > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 696,
+    "w": 328,
+    "h": 44,
+    "text": "für herren",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards.mcol > div.cards-heading > h2#nach-kategorie-shoppen",
+    "x": 16,
+    "y": 812,
+    "w": 328,
+    "h": 37,
+    "level": 2,
+    "text": "nach kategorie shoppen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 0,
+    "y": 872,
+    "w": 176,
+    "h": 176,
+    "text": "highwood mid wire buckle black",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 0,
+    "y": 872,
+    "w": 176,
+    "h": 176,
+    "text": "highwood mid wire buckle black",
+    "file": "media_17b42c348c17b2a7bb0ed01ee0b53f2af8"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 1064,
+    "w": 144,
+    "h": 44,
+    "text": "damen",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 184,
+    "y": 872,
+    "w": 176,
+    "h": 176,
+    "text": "highwood chelsea velvet grey",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 184,
+    "y": 872,
+    "w": 176,
+    "h": 176,
+    "text": "highwood chelsea velvet grey",
+    "file": "media_11f64c3445a186a3d2683338288f27dc20"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta > p.button-wrapper > a.button.primary",
+    "x": 200,
+    "y": 1064,
+    "w": 144,
+    "h": 44,
+    "text": "herren",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 0,
+    "y": 1140,
+    "w": 176,
+    "h": 176,
+    "text": "arizona big buckle shearling habana",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 0,
+    "y": 1140,
+    "w": 176,
+    "h": 176,
+    "text": "arizona big buckle shearling habana",
+    "file": "media_1492b2132894ffaf9158444d237a27be42"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 1332,
+    "w": 144,
+    "h": 44,
+    "text": "sandalen",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 184,
+    "y": 1140,
+    "w": 176,
+    "h": 176,
+    "text": "highwood chelsea chocolate",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 184,
+    "y": 1140,
+    "w": 176,
+    "h": 176,
+    "text": "highwood chelsea chocolate",
+    "file": "media_15ac7cc81a8875f10a026597396006759b"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta > p.button-wrapper > a.button.primary",
+    "x": 200,
+    "y": 1332,
+    "w": 144,
+    "h": 44,
+    "text": "schuhe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-header > div.rail-title > h2#nur-für-dich-ausgewählt",
+    "x": 16,
+    "y": 1432,
+    "w": 228,
+    "h": 55,
+    "level": 2,
+    "text": "nur für dich ausgewählt"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-header > div.rail-ctrls > button.rail-ctrl.rail-ctrl-prev",
+    "x": 268,
+    "y": 1442,
+    "w": 36,
+    "h": 36,
+    "text": "zurück"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-header > div.rail-ctrls > button.rail-ctrl.rail-ctrl-next",
+    "x": 308,
+    "y": 1442,
+    "w": 36,
+    "h": 36,
+    "text": "weiter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-track > div.tile > a.tile-image",
+    "x": 16,
+    "y": 1511,
+    "w": 281,
+    "h": 281,
+    "text": "boston lammfell veloursleder - main image",
+    "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.tile-image > picture > img",
+    "x": 16,
+    "y": 1511,
+    "w": 281,
+    "h": 281,
+    "text": "boston lammfell veloursleder - main image",
+    "file": "media_10243818741a0eda5c65f0523e8ef15864"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-title > h3#boston-lammfell",
+    "x": 24,
+    "y": 1804,
+    "w": 265,
+    "h": 18,
+    "level": 3,
+    "text": "boston lammfell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-title > h3#boston-lammfell > a",
+    "x": 24,
+    "y": 1804,
+    "w": 265,
+    "h": 18,
+    "text": "boston lammfell",
+    "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-aux > p",
+    "x": 24,
+    "y": 1831,
+    "w": 265,
+    "h": 19,
+    "text": "Veloursleder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-aux > p",
+    "x": 24,
+    "y": 1850,
+    "w": 265,
+    "h": 19,
+    "text": "Dark Tea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-price > p > strong",
+    "x": 24,
+    "y": 1877,
+    "w": 68,
+    "h": 19,
+    "text": "195,00 €"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-track > div.tile > button.tile-wish",
+    "x": 265,
+    "y": 1519,
+    "w": 24,
+    "h": 44,
+    "text": "add to wish list"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-badges > ul > li",
+    "x": 24,
+    "y": 1519,
+    "w": 39,
+    "h": 24,
+    "text": "Neu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-track > div.tile > a.tile-image",
+    "x": 305,
+    "y": 1511,
+    "w": 281,
+    "h": 281,
+    "text": "zermatt premium shearling veloursleder - main image",
+    "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.tile-image > picture > img",
+    "x": 305,
+    "y": 1511,
+    "w": 281,
+    "h": 281,
+    "text": "zermatt premium shearling veloursleder - main image",
+    "file": "media_14715c27ed35aabc70b00399ac750297ba"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling",
+    "x": 313,
+    "y": 1804,
+    "w": 265,
+    "h": 18,
+    "level": 3,
+    "text": "zermatt premium shearling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-title > h3#zermatt-premium-shearling > a",
+    "x": 313,
+    "y": 1804,
+    "w": 265,
+    "h": 18,
+    "text": "zermatt premium shearling",
+    "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-aux > p",
+    "x": 313,
+    "y": 1831,
+    "w": 265,
+    "h": 19,
+    "text": "Veloursleder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-aux > p",
+    "x": 313,
+    "y": 1850,
+    "w": 265,
+    "h": 19,
+    "text": "Lavender Sky"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-price > p > strong",
+    "x": 313,
+    "y": 1877,
+    "w": 68,
+    "h": 19,
+    "text": "180,00 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-badges > ul > li",
+    "x": 313,
+    "y": 1519,
+    "w": 126,
+    "h": 24,
+    "text": "Member Exclusive"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-wrapper > div.hero.block > a.hero-media.has-mobile",
+    "x": 0,
+    "y": 1959,
+    "w": 360,
+    "h": 360,
+    "text": "boston soft footbed concrete gray",
+    "href": "/c/last-seasons"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-pic-mobile > picture > img",
+    "x": 0,
+    "y": 1959,
+    "w": 360,
+    "h": 360,
+    "text": "boston soft footbed concrete gray",
+    "file": "media_10346adb134d29682a37085f768af8975b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.heading > div.heading-title > h2#last-seasons",
+    "x": 16,
+    "y": 2335,
+    "w": 328,
+    "h": 37,
+    "level": 2,
+    "text": "last seasons"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.heading > div.heading-text > p",
+    "x": 16,
+    "y": 2396,
+    "w": 328,
+    "h": 54,
+    "text": "Bis zu 30 % Rabatt. Nur für Member."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-ctas > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 2474,
+    "w": 328,
+    "h": 44,
+    "text": "einloggen & shoppen",
+    "href": "/c/last-seasons"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards.block > div.cards-heading > h2#must-haves-der-saison",
+    "x": 16,
+    "y": 2590,
+    "w": 328,
+    "h": 37,
+    "level": 2,
+    "text": "must-haves der saison"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 0,
+    "y": 2651,
+    "w": 360,
+    "h": 360,
+    "text": "arizona big buckle metallic silver",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 0,
+    "y": 2651,
+    "w": 360,
+    "h": 360,
+    "text": "arizona big buckle metallic silver",
+    "file": "media_1c127de52d1ec36ee0217944fc54f3070c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-title > h3#die-zeit-des-schenkens-ist-da",
+    "x": 16,
+    "y": 3027,
+    "w": 328,
+    "h": 20,
+    "level": 3,
+    "text": "die zeit des schenkens ist da"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-text > p",
+    "x": 16,
+    "y": 3058,
+    "w": 328,
+    "h": 44,
+    "text": "Mach dieses Weihnachtsfest unvergesslich."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 3111,
+    "w": 328,
+    "h": 44,
+    "text": "geschenkideen entdecken",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 0,
+    "y": 3203,
+    "w": 360,
+    "h": 360,
+    "text": "maria carafe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 0,
+    "y": 3203,
+    "w": 360,
+    "h": 360,
+    "text": "maria carafe",
+    "file": "media_1b6ceadf849dad006548c8a8b20660b71a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-title > h3#bürolooks",
+    "x": 16,
+    "y": 3579,
+    "w": 328,
+    "h": 20,
+    "level": 3,
+    "text": "bürolooks"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-text > p",
+    "x": 16,
+    "y": 3610,
+    "w": 328,
+    "h": 22,
+    "text": "Für mehr Gelassenheit. Und Halt."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 3642,
+    "w": 328,
+    "h": 44,
+    "text": "schuhe & clogs",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 0,
+    "y": 3733,
+    "w": 360,
+    "h": 360,
+    "text": "zermatt shearling dark blue",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 0,
+    "y": 3733,
+    "w": 360,
+    "h": 360,
+    "text": "zermatt shearling dark blue",
+    "file": "media_17c6b1ec3141126ecb12e53053d15a4444"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-title > h3#komfort-der-bleibt",
+    "x": 16,
+    "y": 4109,
+    "w": 328,
+    "h": 20,
+    "level": 3,
+    "text": "komfort, der bleibt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-text > p",
+    "x": 16,
+    "y": 4140,
+    "w": 328,
+    "h": 22,
+    "text": "Anziehen. Zu Hause fühlen."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 4172,
+    "w": 328,
+    "h": 44,
+    "text": "hausschuhe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 0,
+    "y": 4264,
+    "w": 360,
+    "h": 360,
+    "text": "prescott tabacco brown",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 0,
+    "y": 4264,
+    "w": 360,
+    "h": 360,
+    "text": "prescott tabacco brown",
+    "file": "media_1597bafd1d0e1e5130328d4ca1f6c76183"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-title > h3#neue-winterkollektion",
+    "x": 16,
+    "y": 4640,
+    "w": 328,
+    "h": 20,
+    "level": 3,
+    "text": "neue winterkollektion"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-text > p",
+    "x": 16,
+    "y": 4671,
+    "w": 328,
+    "h": 22,
+    "text": "Stark im Stil. Stark im Alltag."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 4702,
+    "w": 328,
+    "h": 44,
+    "text": "jetzt entdecken",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.spot-pic-mobile > picture > img",
+    "x": 0,
+    "y": 4794,
+    "w": 360,
+    "h": 360,
+    "text": "boston shearling velvet gray",
+    "file": "media_1e110e25391d7700135a1f0d329839314a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.spot-heading > div.spot-title > h2#member-exclusives",
+    "x": 16,
+    "y": 5170,
+    "w": 232,
+    "h": 74,
+    "level": 2,
+    "text": "member exclusives"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.spot-cta > p.button-wrapper > a.button.secondary",
+    "x": 17,
+    "y": 5268,
+    "w": 202,
+    "h": 23,
+    "text": "alle produkte entdecken",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.spot-list > div.spot-slide > a.pcard",
+    "x": 16,
+    "y": 5328,
+    "w": 222,
+    "h": 328,
+    "text": "boston lammfell veloursleder velvet gray 195,00 €",
+    "href": "/de/product/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.pcard-figure > picture > img",
+    "x": 16,
+    "y": 5328,
+    "w": 222,
+    "h": 222,
+    "text": "boston shearling suede leather",
+    "file": "media_1ed615eb6eea9ac32fb3adaca8e24dd195"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.spot-list > div.spot-slide > a.pcard",
+    "x": 246,
+    "y": 5328,
+    "w": 222,
+    "h": 328,
+    "text": "birmingham moc naturleder geölt roast 350,00 €",
+    "href": "/de/product/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.pcard-figure > picture > img",
+    "x": 246,
+    "y": 5328,
+    "w": 222,
+    "h": 222,
+    "text": "birmingham moc natural leather oiled",
+    "file": "media_165ea8161aeae63b28ba882158a8b84a49"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.spot-side > div.spot-ctrls > button.spot-ctrl.spot-ctrl-prev",
+    "x": 286,
+    "y": 5276,
+    "w": 24,
+    "h": 24,
+    "text": "vorherige folie"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.spot-side > div.spot-ctrls > button.spot-ctrl.spot-ctrl-next",
+    "x": 320,
+    "y": 5276,
+    "w": 24,
+    "h": 24,
+    "text": "nächste folie"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-header > div.rail-title > h2#unsere-bestseller",
+    "x": 16,
+    "y": 5704,
+    "w": 181,
+    "h": 28,
+    "level": 2,
+    "text": "unsere bestseller"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-header > div.rail-ctrls > button.rail-ctrl.rail-ctrl-prev",
+    "x": 268,
+    "y": 5700,
+    "w": 36,
+    "h": 36,
+    "text": "zurück"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-header > div.rail-ctrls > button.rail-ctrl.rail-ctrl-next",
+    "x": 308,
+    "y": 5700,
+    "w": 36,
+    "h": 36,
+    "text": "weiter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-track > div.tile > a.tile-image",
+    "x": 16,
+    "y": 5760,
+    "w": 281,
+    "h": 281,
+    "text": "boston veloursleder - main image",
+    "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.tile-image > picture > img",
+    "x": 16,
+    "y": 5760,
+    "w": 281,
+    "h": 281,
+    "text": "boston veloursleder - main image",
+    "file": "media_12e6a6bad9f9a7e66eb015c92e626df8b8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-title > h3#boston-2",
+    "x": 24,
+    "y": 6053,
+    "w": 265,
+    "h": 18,
+    "level": 3,
+    "text": "boston"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-title > h3#boston-2 > a",
+    "x": 24,
+    "y": 6053,
+    "w": 265,
+    "h": 18,
+    "text": "boston",
+    "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-aux > p",
+    "x": 24,
+    "y": 6079,
+    "w": 265,
+    "h": 19,
+    "text": "Veloursleder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-aux > p",
+    "x": 24,
+    "y": 6098,
+    "w": 265,
+    "h": 19,
+    "text": "Charcoal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-price.is-sale > p > del",
+    "x": 24,
+    "y": 6127,
+    "w": 68,
+    "h": 19,
+    "text": "230,00 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-price.is-sale > p > strong",
+    "x": 100,
+    "y": 6127,
+    "w": 64,
+    "h": 19,
+    "text": "161,00 €"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-price.is-sale > p > em",
+    "x": 172,
+    "y": 6125,
+    "w": 47,
+    "h": 22,
+    "text": "-30%"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-track > div.tile > button.tile-wish",
+    "x": 265,
+    "y": 5768,
+    "w": 24,
+    "h": 44,
+    "text": "add to wish list"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-badges > ul > li",
+    "x": 24,
+    "y": 5768,
+    "w": 100,
+    "h": 24,
+    "text": "Member Offer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-badges > ul > li",
+    "x": 128,
+    "y": 5768,
+    "w": 47,
+    "h": 24,
+    "text": "-30%"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rail-track > div.tile > a.tile-image",
+    "x": 305,
+    "y": 5760,
+    "w": 281,
+    "h": 281,
+    "text": "boston lammfell veloursleder - main image",
+    "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.tile-image > picture > img",
+    "x": 305,
+    "y": 5760,
+    "w": 281,
+    "h": 281,
+    "text": "boston lammfell veloursleder - main image",
+    "file": "media_115ddcc2416a4e1f4283fb63d5d0655066"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-title > h3#boston-lammfell-4",
+    "x": 313,
+    "y": 6053,
+    "w": 265,
+    "h": 18,
+    "level": 3,
+    "text": "boston lammfell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-title > h3#boston-lammfell-4 > a",
+    "x": 313,
+    "y": 6053,
+    "w": 265,
+    "h": 18,
+    "text": "boston lammfell",
+    "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-aux > p",
+    "x": 313,
+    "y": 6079,
+    "w": 265,
+    "h": 19,
+    "text": "Veloursleder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile > div.tile-aux > p",
+    "x": 313,
+    "y": 6098,
+    "w": 265,
+    "h": 19,
+    "text": "Mink"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-price > p > strong",
+    "x": 313,
+    "y": 6125,
+    "w": 68,
+    "h": 19,
+    "text": "195,00 €"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards.mcol > div.cards-heading > h2#inspiration--neuheiten",
+    "x": 16,
+    "y": 6216,
+    "w": 328,
+    "h": 37,
+    "level": 2,
+    "text": "inspiration & neuheiten"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 0,
+    "y": 6277,
+    "w": 176,
+    "h": 176,
+    "text": "lutry premium shearling taupe",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 0,
+    "y": 6277,
+    "w": 176,
+    "h": 176,
+    "text": "lutry premium shearling taupe",
+    "file": "media_1a7333b77efff5f7746fbc7c32b165da9f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-title > h3#lammfell",
+    "x": 16,
+    "y": 6469,
+    "w": 144,
+    "h": 20,
+    "level": 3,
+    "text": "lammfell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta.is-link > p.button-wrapper > a.button.secondary",
+    "x": 17,
+    "y": 6505,
+    "w": 100,
+    "h": 54,
+    "text": "jetzt einkuscheln",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 184,
+    "y": 6277,
+    "w": 176,
+    "h": 176,
+    "text": "utti lace rust",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 184,
+    "y": 6277,
+    "w": 176,
+    "h": 176,
+    "text": "utti lace rust",
+    "file": "media_1a8f77a56a3023f5868c268a421e5fb2d4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-title > h3#shop-the-look",
+    "x": 200,
+    "y": 6469,
+    "w": 144,
+    "h": 41,
+    "level": 3,
+    "text": "shop the look"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta.is-link > p.button-wrapper > a.button.secondary",
+    "x": 201,
+    "y": 6525,
+    "w": 57,
+    "h": 23,
+    "text": "für ihn",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 0,
+    "y": 6595,
+    "w": 176,
+    "h": 176,
+    "text": "1774 arizona spikes black",
+    "href": "/c/1774-camdens-clubs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 0,
+    "y": 6595,
+    "w": 176,
+    "h": 176,
+    "text": "1774 arizona spikes black",
+    "file": "media_10405fe6fcac750df00586ee9e3d5e1f36"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-title > h3#1774",
+    "x": 16,
+    "y": 6787,
+    "w": 144,
+    "h": 20,
+    "level": 3,
+    "text": "1774"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta.is-link > p.button-wrapper > a.button.secondary",
+    "x": 17,
+    "y": 6822,
+    "w": 138,
+    "h": 23,
+    "text": "camden 's clubs",
+    "href": "/c/1774-camdens-clubs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-grid > article.card > a.card-media",
+    "x": 184,
+    "y": 6595,
+    "w": 176,
+    "h": 176,
+    "text": "arizona droplet buckle high-shine thyme",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img",
+    "x": 184,
+    "y": 6595,
+    "w": 176,
+    "h": 176,
+    "text": "arizona droplet buckle high-shine thyme",
+    "file": "media_1b27e218bb5712592741695495fd7fc09b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-heading > div.card-title > h3#thyme",
+    "x": 200,
+    "y": 6787,
+    "w": 144,
+    "h": 20,
+    "level": 3,
+    "text": "thyme"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-cta.is-link > p.button-wrapper > a.button.secondary",
+    "x": 201,
+    "y": 6822,
+    "w": 111,
+    "h": 54,
+    "text": "alle produkte entdecken",
+    "href": "/de/search/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.seo-box > div.seo-title > h1#birkenstock---hochwertige-schuhe-die-komfort-und-design-vereinen",
+    "x": 32,
+    "y": 6972,
+    "w": 295,
+    "h": 73,
+    "level": 1,
+    "text": "birkenstock - hochwertige schuhe, die komfort und design vereinen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.seo-copy > div.seo-lead > p",
+    "x": 32,
+    "y": 7045,
+    "w": 295,
+    "h": 326,
+    "text": "Willkommen bei BIRKENSTOCK, wo zu Hause sind. Mit einer Tradition in der Schuhma"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.seo-lead > p > a.seo-more-link",
+    "x": 214,
+    "y": 7350,
+    "w": 101,
+    "h": 21,
+    "text": "mehr erfahren",
+    "href": "/de"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-inner.ftr-top > div.fnews > h3#newsletter",
+    "x": 16,
+    "y": 7459,
+    "w": 328,
+    "h": 19,
+    "level": 3,
+    "text": "newsletter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnews > div.fnews-copy > p",
+    "x": 16,
+    "y": 7485,
+    "w": 328,
+    "h": 38,
+    "text": "Jetzt BIRKENSTOCK Newsletter abonnieren und 10 € Gutschein sichern"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-inner.ftr-top > div.fstore > h2#filiale-finden",
+    "x": 16,
+    "y": 7651,
+    "w": 328,
+    "h": 19,
+    "level": 2,
+    "text": "filiale finden"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-inner.ftr-top > div.fstore > p",
+    "x": 16,
+    "y": 7678,
+    "w": 328,
+    "h": 19,
+    "text": "Finde eine BIRKENSTOCK Filiale"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fstore > p > a",
+    "x": 16,
+    "y": 7713,
+    "w": 328,
+    "h": 48,
+    "text": "zur filial-suche",
+    "href": "/de/storelocator/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-store-pin > img",
+    "x": 83,
+    "y": 7725,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "store-pin"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-inner.ftr-top > div.fservices > h2#zahlungsmethoden",
+    "x": 16,
+    "y": 7826,
+    "w": 328,
+    "h": 19,
+    "level": 2,
+    "text": "zahlungsmethoden¹"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-inner.ftr-top > div.fservices > h2#versand-mit",
+    "x": 16,
+    "y": 7909,
+    "w": 328,
+    "h": 19,
+    "level": 2,
+    "text": "versand mit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > h3#über-birkenstock",
+    "x": 16,
+    "y": 8002,
+    "w": 328,
+    "h": 56,
+    "level": 3,
+    "text": "über birkenstock"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8002,
+    "w": 328,
+    "h": 56,
+    "text": "über birkenstock"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8002,
+    "w": 328,
+    "h": 56,
+    "label": "über birkenstock",
+    "value": "über birkenstock",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > h3#wissenswertes",
+    "x": 16,
+    "y": 8059,
+    "w": 328,
+    "h": 56,
+    "level": 3,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8059,
+    "w": 328,
+    "h": 56,
+    "text": "wissenswertes"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8059,
+    "w": 328,
+    "h": 56,
+    "label": "wissenswertes",
+    "value": "wissenswertes",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > h3#service--hilfe",
+    "x": 16,
+    "y": 8116,
+    "w": 328,
+    "h": 56,
+    "level": 3,
+    "text": "service & hilfe"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8116,
+    "w": 328,
+    "h": 56,
+    "text": "service & hilfe"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8116,
+    "w": 328,
+    "h": 56,
+    "label": "service & hilfe",
+    "value": "service & hilfe",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col.is-open > div.fnav-title > h3#rechtliches",
+    "x": 16,
+    "y": 8173,
+    "w": 328,
+    "h": 56,
+    "level": 3,
+    "text": "rechtliches"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-title > h3#rechtliches > em",
+    "x": 16,
+    "y": 8191,
+    "w": 90,
+    "h": 18,
+    "text": "Rechtliches"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col.is-open > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8173,
+    "w": 328,
+    "h": 56,
+    "text": "rechtliches"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col.is-open > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8173,
+    "w": 328,
+    "h": 56,
+    "label": "rechtliches",
+    "value": "rechtliches",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 8229,
+    "w": 90,
+    "h": 30,
+    "text": "impressum",
+    "href": "/de/impressum/legal-imprint.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 8262,
+    "w": 183,
+    "h": 30,
+    "text": "datenschutzerklärung",
+    "href": "/de/datenschutz/legal-privacy.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 8296,
+    "w": 176,
+    "h": 30,
+    "text": "cookie-einstellungen",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 8330,
+    "w": 35,
+    "h": 30,
+    "text": "agb",
+    "href": "/de/agb/legal-terms-and-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 8364,
+    "w": 162,
+    "h": 30,
+    "text": "widerrufsbelehrung",
+    "href": "/de/agb/legal-terms-and-conditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > strong > a",
+    "x": 16,
+    "y": 8401,
+    "w": 165,
+    "h": 22,
+    "text": "vertrag widerrufen",
+    "href": "/de/service-contact/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > h3#geschenkgutschein",
+    "x": 16,
+    "y": 8448,
+    "w": 328,
+    "h": 56,
+    "level": 3,
+    "text": "geschenkgutschein"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8448,
+    "w": 328,
+    "h": 56,
+    "text": "geschenkgutschein"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fnav-col > div.fnav-title > button.fnav-toggle",
+    "x": 16,
+    "y": 8448,
+    "w": 328,
+    "h": 56,
+    "label": "geschenkgutschein",
+    "value": "geschenkgutschein",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 36,
+    "y": 8567,
+    "w": 25,
+    "h": 17,
+    "text": "",
+    "file": "media_113c48ee478108e76ef2f00395867b52fc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fcountry-btn > span.fcountry-locale > p",
+    "x": 74,
+    "y": 8556,
+    "w": 91,
+    "h": 19,
+    "text": "Deutschland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fcountry-btn > span.fcountry-locale > p",
+    "x": 74,
+    "y": 8575,
+    "w": 60,
+    "h": 19,
+    "text": "Deutsch"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.fcountry-btn > span.fcountry-chev > img.ficon-img.ficon-img-chevron-right",
+    "x": 307,
+    "y": 8563,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "chevron-right"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-inner.ftr-info > div.fsocial > h3#birkenstock-folgen-auf",
+    "x": 38,
+    "y": 8714,
+    "w": 284,
+    "h": 19,
+    "level": 3,
+    "text": "birkenstock folgen auf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-inner.ftr-info > div.fsocial > p",
+    "x": 38,
+    "y": 8741,
+    "w": 284,
+    "h": 19,
+    "text": "Es gibt immer was Neues zu entdecken"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 58,
+    "y": 8773,
+    "w": 33,
+    "h": 33,
+    "text": "birkenstock folgen auf instagram",
+    "href": "/birkenstock/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 8773,
+    "w": 33,
+    "h": 33,
+    "text": "birkenstock folgen auf x",
+    "href": "/BIRKENSTOCKUSA/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 164,
+    "y": 8773,
+    "w": 33,
+    "h": 33,
+    "text": "birkenstock folgen auf facebook",
+    "href": "/birkenstock/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 217,
+    "y": 8773,
+    "w": 33,
+    "h": 33,
+    "text": "birkenstock folgen auf pinterest",
+    "href": "/birkenstockeurope/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 270,
+    "y": 8773,
+    "w": 33,
+    "h": 33,
+    "text": "birkenstock folgen auf youtube",
+    "href": "/birkenstocktv"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-region.ftr-region-3 > div.flegal > p",
+    "x": 16,
+    "y": 8955,
+    "w": 328,
+    "h": 16,
+    "text": "© 2026 BIRKENSTOCK Europe GmbH"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flegal > p > span.fnote",
+    "x": 54,
+    "y": 9012,
+    "w": 252,
+    "h": 49,
+    "text": "Die BIRKENSTOCK Europe GmbH behält sich das Recht vor, im Einzelfall bestimmte Z"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flegal > p > span.fnote",
+    "x": 55,
+    "y": 9080,
+    "w": 249,
+    "h": 293,
+    "text": "Der Rabattcode gilt bis zum 18. Dezember 2026 um 10 Uhr für alle Vollpreisproduk"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 15,
+    "offPage": 278,
+    "textNodes": 287,
+    "controls": 173,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 3,
+     "clipper": "div.rail-track",
+     "path": "div.rail-track > div.tile > div.tile-aux > p",
+     "text": "veloursleder",
+     "cutMin": 44,
+     "cutMax": 50
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.rail-track",
+     "path": "div.product-rail.block > div.rail-track > div.tile > a.tile-image",
+     "text": "",
+     "cutMin": 226,
+     "cutMax": 226
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.rail-track",
+     "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling > a",
+     "text": "zermatt premium shearling",
+     "cutMin": 218,
+     "cutMax": 218
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.rail-track",
+     "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling > a",
+     "text": "zermatt premium shearling",
+     "cutMin": 83,
+     "cutMax": 160
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.rail-track",
+     "path": "div.tile > div.tile-price > p > strong",
+     "text": "180,00 €",
+     "cutMin": 21,
+     "cutMax": 21
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.spot-track",
+     "path": "a.pcard > div.pcard-details > div.pcard-headline > p",
+     "text": "birmingham moc",
+     "cutMin": 6,
+     "cutMax": 15
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.rail-track",
+     "path": "div.tile > div.tile-badges > ul > li",
+     "text": "member exclusive",
+     "cutMin": 72,
+     "cutMax": 72
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.spot-track",
+     "path": "div.spot-track > div.spot-list > div.spot-slide > a.pcard",
+     "text": "birmingham mocnaturleder geöltroast350,00 €",
+     "cutMin": 108,
+     "cutMax": 108
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 226,
+     "path": "div.product-rail.block > div.rail-track > div.tile > a.tile-image",
+     "text": "",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 305,
+      "t": 1511,
+      "r": 586,
+      "b": 1792,
+      "w": 281,
+      "h": 281
+     },
+     "clip": {
+      "l": 16,
+      "t": 1511,
+      "r": 360,
+      "b": 1919,
+      "w": 344,
+      "h": 408
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 218,
+     "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling > a",
+     "text": "zermatt premium shearling",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 1804,
+      "r": 578,
+      "b": 1823,
+      "w": 265,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 1511,
+      "r": 360,
+      "b": 1919,
+      "w": 344,
+      "h": 408
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 160,
+     "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling > a",
+     "text": "zermatt premium shearling",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 1802,
+      "r": 520,
+      "b": 1823,
+      "w": 208,
+      "h": 21
+     },
+     "clip": {
+      "l": 16,
+      "t": 1511,
+      "r": 360,
+      "b": 1919,
+      "w": 344,
+      "h": 408
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 44,
+     "path": "div.rail-track > div.tile > div.tile-aux > p",
+     "text": "veloursleder",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 1831,
+      "r": 404,
+      "b": 1849,
+      "w": 91,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 1511,
+      "r": 360,
+      "b": 1919,
+      "w": 344,
+      "h": 408
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 50,
+     "path": "div.rail-track > div.tile > div.tile-aux > p",
+     "text": "lavender sky",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 1850,
+      "r": 410,
+      "b": 1868,
+      "w": 97,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 1511,
+      "r": 360,
+      "b": 1919,
+      "w": 344,
+      "h": 408
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 21,
+     "path": "div.tile > div.tile-price > p > strong",
+     "text": "180,00 €",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 1877,
+      "r": 381,
+      "b": 1895,
+      "w": 68,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 1511,
+      "r": 360,
+      "b": 1919,
+      "w": 344,
+      "h": 408
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 72,
+     "path": "div.tile > div.tile-badges > ul > li",
+     "text": "member exclusive",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 320,
+      "t": 1523,
+      "r": 432,
+      "b": 1539,
+      "w": 112,
+      "h": 16
+     },
+     "clip": {
+      "l": 16,
+      "t": 1511,
+      "r": 360,
+      "b": 1919,
+      "w": 344,
+      "h": 408
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 108,
+     "path": "div.spot-track > div.spot-list > div.spot-slide > a.pcard",
+     "text": "birmingham mocnaturleder geöltroast350,00 €",
+     "clipper": "div.spot-track",
+     "rect": {
+      "l": 246,
+      "t": 5328,
+      "r": 468,
+      "b": 5656,
+      "w": 222,
+      "h": 328
+     },
+     "clip": {
+      "l": 16,
+      "t": 5328,
+      "r": 360,
+      "b": 5656,
+      "w": 344,
+      "h": 328
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 15,
+     "path": "a.pcard > div.pcard-details > div.pcard-headline > p",
+     "text": "birmingham moc",
+     "clipper": "div.spot-track",
+     "rect": {
+      "l": 246,
+      "t": 5561,
+      "r": 375,
+      "b": 5582,
+      "w": 129,
+      "h": 21
+     },
+     "clip": {
+      "l": 16,
+      "t": 5328,
+      "r": 360,
+      "b": 5656,
+      "w": 344,
+      "h": 328
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 6,
+     "path": "a.pcard > div.pcard-details > div.pcard-sub > p",
+     "text": "naturleder geölt",
+     "clipper": "div.spot-track",
+     "rect": {
+      "l": 246,
+      "t": 5591,
+      "r": 366,
+      "b": 5609,
+      "w": 120,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 5328,
+      "r": 360,
+      "b": 5656,
+      "w": 344,
+      "h": 328
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 226,
+     "path": "div.product-rail.block > div.rail-track > div.tile > a.tile-image",
+     "text": "",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 305,
+      "t": 5760,
+      "r": 586,
+      "b": 6041,
+      "w": 281,
+      "h": 281
+     },
+     "clip": {
+      "l": 16,
+      "t": 5760,
+      "r": 360,
+      "b": 6152,
+      "w": 344,
+      "h": 392
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 218,
+     "path": "div.tile > div.tile-title > h3#boston-lammfell-4 > a",
+     "text": "boston lammfell",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 6053,
+      "r": 578,
+      "b": 6071,
+      "w": 265,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 5760,
+      "r": 360,
+      "b": 6152,
+      "w": 344,
+      "h": 392
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 83,
+     "path": "div.tile > div.tile-title > h3#boston-lammfell-4 > a",
+     "text": "boston lammfell",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 6051,
+      "r": 443,
+      "b": 6072,
+      "w": 130,
+      "h": 21
+     },
+     "clip": {
+      "l": 16,
+      "t": 5760,
+      "r": 360,
+      "b": 6152,
+      "w": 344,
+      "h": 392
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 44,
+     "path": "div.rail-track > div.tile > div.tile-aux > p",
+     "text": "veloursleder",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 6079,
+      "r": 404,
+      "b": 6097,
+      "w": 91,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 5760,
+      "r": 360,
+      "b": 6152,
+      "w": 344,
+      "h": 392
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 21,
+     "path": "div.tile > div.tile-price > p > strong",
+     "text": "195,00 €",
+     "clipper": "div.rail-track",
+     "rect": {
+      "l": 313,
+      "t": 6125,
+      "r": 381,
+      "b": 6143,
+      "w": 68,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 5760,
+      "r": 360,
+      "b": 6152,
+      "w": 344,
+      "h": 392
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "weihnachts-countdown",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "nach kategorie shoppen",
+   "variable": false,
+   "origin": {
+    "link": 8,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 8,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "nur für dich ausgewählt",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 3,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "boston lammfell",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "zermatt premium shearling",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 6,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "last seasons",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "must-haves der saison",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "die zeit des schenkens ist da",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "bürolooks",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "komfort, der bleibt",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "neue winterkollektion",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "member exclusives",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 4,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "unsere bestseller",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 1,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "boston",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "boston lammfell",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 8,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "inspiration & neuheiten",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "lammfell",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "shop the look",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 19,
+   "heading": "1774",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 20,
+   "heading": "thyme",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 21,
+   "heading": "birkenstock - hochwertige schuhe, die komfort und design vereinen",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 26,
+    "y": 72,
+    "w": 211,
+    "h": 18
+   },
+   {
+    "x": 26,
+    "y": 91,
+    "w": 41,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 498,
+    "w": 184,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 526,
+    "w": 304,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 591,
+    "w": 322,
+    "h": 26
+   },
+   {
+    "x": 128,
+    "y": 653,
+    "w": 103,
+    "h": 21
+   },
+   {
+    "x": 124,
+    "y": 707,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 808,
+    "w": 309,
+    "h": 43
+   },
+   {
+    "x": 56,
+    "y": 1075,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 236,
+    "y": 1075,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 41,
+    "y": 1343,
+    "w": 94,
+    "h": 21
+   },
+   {
+    "x": 235,
+    "y": 1343,
+    "w": 73,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 1429,
+    "w": 128,
+    "h": 32
+   },
+   {
+    "x": 16,
+    "y": 1457,
+    "w": 115,
+    "h": 32
+   },
+   {
+    "x": 24,
+    "y": 1802,
+    "w": 130,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1831,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1850,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1877,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 31,
+    "y": 1523,
+    "w": 25,
+    "h": 16
+   },
+   {
+    "x": 313,
+    "y": 1802,
+    "w": 208,
+    "h": 21
+   },
+   {
+    "x": 313,
+    "y": 1831,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 313,
+    "y": 1850,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 313,
+    "y": 1877,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 320,
+    "y": 1523,
+    "w": 112,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 2331,
+    "w": 159,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 2396,
+    "w": 283,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 2423,
+    "w": 87,
+    "h": 26
+   },
+   {
+    "x": 76,
+    "y": 2485,
+    "w": 208,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 2586,
+    "w": 280,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 3024,
+    "w": 304,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 3058,
+    "w": 236,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 3079,
+    "w": 118,
+    "h": 21
+   },
+   {
+    "x": 50,
+    "y": 3122,
+    "w": 259,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 3576,
+    "w": 120,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 3610,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 102,
+    "y": 3652,
+    "w": 155,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 4106,
+    "w": 211,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 4140,
+    "w": 223,
+    "h": 21
+   },
+   {
+    "x": 119,
+    "y": 4183,
+    "w": 122,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 4637,
+    "w": 249,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 4670,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 98,
+    "y": 4713,
+    "w": 164,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 5166,
+    "w": 105,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 5203,
+    "w": 128,
+    "h": 43
+   },
+   {
+    "x": 17,
+    "y": 5268,
+    "w": 202,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 5561,
+    "w": 130,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 5591,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5610,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5637,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 246,
+    "y": 5561,
+    "w": 129,
+    "h": 21
+   },
+   {
+    "x": 246,
+    "y": 5591,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 246,
+    "y": 5610,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 246,
+    "y": 5637,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5701,
+    "w": 181,
+    "h": 32
+   },
+   {
+    "x": 24,
+    "y": 6051,
+    "w": 55,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6079,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6098,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6126,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 100,
+    "y": 6126,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 179,
+    "y": 6128,
+    "w": 33,
+    "h": 16
+   },
+   {
+    "x": 31,
+    "y": 5772,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 135,
+    "y": 5772,
+    "w": 33,
+    "h": 16
+   },
+   {
+    "x": 313,
+    "y": 6051,
+    "w": 130,
+    "h": 21
+   },
+   {
+    "x": 313,
+    "y": 6079,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 313,
+    "y": 6098,
+    "w": 35,
+    "h": 18
+   },
+   {
+    "x": 313,
+    "y": 6125,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 6212,
+    "w": 308,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 6466,
+    "w": 104,
+    "h": 26
+   },
+   {
+    "x": 17,
+    "y": 6504,
+    "w": 44,
+    "h": 21
+   },
+   {
+    "x": 17,
+    "y": 6535,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 200,
+    "y": 6466,
+    "w": 95,
+    "h": 26
+   },
+   {
+    "x": 200,
+    "y": 6486,
+    "w": 53,
+    "h": 26
+   },
+   {
+    "x": 201,
+    "y": 6525,
+    "w": 57,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 6783,
+    "w": 40,
+    "h": 26
+   },
+   {
+    "x": 17,
+    "y": 6822,
+    "w": 138,
+    "h": 21
+   },
+   {
+    "x": 200,
+    "y": 6783,
+    "w": 65,
+    "h": 26
+   },
+   {
+    "x": 201,
+    "y": 6822,
+    "w": 111,
+    "h": 21
+   },
+   {
+    "x": 201,
+    "y": 6852,
+    "w": 86,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 6971,
+    "w": 273,
+    "h": 23
+   },
+   {
+    "x": 56,
+    "y": 6995,
+    "w": 248,
+    "h": 23
+   },
+   {
+    "x": 99,
+    "y": 7020,
+    "w": 161,
+    "h": 23
+   },
+   {
+    "x": 32,
+    "y": 7044,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7066,
+    "w": 132,
+    "h": 21
+   },
+   {
+    "x": 164,
+    "y": 7066,
+    "w": 163,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7088,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7110,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7131,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7153,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7175,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7197,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7218,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7240,
+    "w": 26,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 7240,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 229,
+    "y": 7240,
+    "w": 99,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7262,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7284,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7305,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7327,
+    "w": 235,
+    "h": 21
+   },
+   {
+    "x": 268,
+    "y": 7327,
+    "w": 60,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7349,
+    "w": 175,
+    "h": 21
+   },
+   {
+    "x": 207,
+    "y": 7349,
+    "w": 7,
+    "h": 21
+   },
+   {
+    "x": 214,
+    "y": 7349,
+    "w": 101,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 7458,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7484,
+    "w": 315,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7503,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 7553,
+    "w": 182,
+    "h": 18
+   },
+   {
+    "x": 214,
+    "y": 7553,
+    "w": 7,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7651,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7677,
+    "w": 231,
+    "h": 18
+   },
+   {
+    "x": 117,
+    "y": 7726,
+    "w": 162,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 7825,
+    "w": 174,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7908,
+    "w": 104,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8017,
+    "w": 152,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8074,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8131,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8188,
+    "w": 90,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8231,
+    "w": 90,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8265,
+    "w": 183,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8299,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8333,
+    "w": 35,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8366,
+    "w": 162,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8400,
+    "w": 165,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8464,
+    "w": 152,
+    "h": 21
+   },
+   {
+    "x": 74,
+    "y": 8555,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 8574,
+    "w": 60,
+    "h": 18
+   },
+   {
+    "x": 75,
+    "y": 8712,
+    "w": 209,
+    "h": 18
+   },
+   {
+    "x": 38,
+    "y": 8739,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 66,
+    "y": 8954,
+    "w": 229,
+    "h": 16
+   },
+   {
+    "x": 54,
+    "y": 9007,
+    "w": 5,
+    "h": 13
+   },
+   {
+    "x": 59,
+    "y": 9010,
+    "w": 247,
+    "h": 16
+   },
+   {
+    "x": 82,
+    "y": 9027,
+    "w": 197,
+    "h": 16
+   },
+   {
+    "x": 65,
+    "y": 9043,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 78,
+    "y": 9075,
+    "w": 7,
+    "h": 13
+   },
+   {
+    "x": 85,
+    "y": 9078,
+    "w": 197,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 9095,
+    "w": 214,
+    "h": 16
+   },
+   {
+    "x": 64,
+    "y": 9111,
+    "w": 232,
+    "h": 16
+   },
+   {
+    "x": 85,
+    "y": 9127,
+    "w": 190,
+    "h": 16
+   },
+   {
+    "x": 81,
+    "y": 9144,
+    "w": 199,
+    "h": 16
+   },
+   {
+    "x": 57,
+    "y": 9160,
+    "w": 246,
+    "h": 16
+   },
+   {
+    "x": 61,
+    "y": 9176,
+    "w": 238,
+    "h": 16
+   },
+   {
+    "x": 94,
+    "y": 9193,
+    "w": 171,
+    "h": 16
+   },
+   {
+    "x": 55,
+    "y": 9209,
+    "w": 249,
+    "h": 16
+   },
+   {
+    "x": 80,
+    "y": 9225,
+    "w": 201,
+    "h": 16
+   },
+   {
+    "x": 64,
+    "y": 9242,
+    "w": 232,
+    "h": 16
+   },
+   {
+    "x": 63,
+    "y": 9258,
+    "w": 235,
+    "h": 16
+   },
+   {
+    "x": 55,
+    "y": 9274,
+    "w": 249,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 9291,
+    "w": 212,
+    "h": 16
+   },
+   {
+    "x": 76,
+    "y": 9307,
+    "w": 209,
+    "h": 16
+   },
+   {
+    "x": 75,
+    "y": 9323,
+    "w": 210,
+    "h": 16
+   },
+   {
+    "x": 66,
+    "y": 9339,
+    "w": 228,
+    "h": 16
+   },
+   {
+    "x": 90,
+    "y": 9356,
+    "w": 180,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 26,
+    "y": 72,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 498,
+    "w": 184,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 526,
+    "w": 304,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 591,
+    "w": 322,
+    "h": 26
+   },
+   {
+    "x": 128,
+    "y": 653,
+    "w": 103,
+    "h": 21
+   },
+   {
+    "x": 124,
+    "y": 707,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 808,
+    "w": 309,
+    "h": 43
+   },
+   {
+    "x": 56,
+    "y": 1075,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 236,
+    "y": 1075,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 41,
+    "y": 1343,
+    "w": 94,
+    "h": 21
+   },
+   {
+    "x": 235,
+    "y": 1343,
+    "w": 73,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 1429,
+    "w": 128,
+    "h": 32
+   },
+   {
+    "x": 16,
+    "y": 1457,
+    "w": 115,
+    "h": 32
+   },
+   {
+    "x": 24,
+    "y": 1802,
+    "w": 130,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 1831,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1850,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1877,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 31,
+    "y": 1523,
+    "w": 25,
+    "h": 16
+   },
+   {
+    "x": 313,
+    "y": 1802,
+    "w": 208,
+    "h": 21
+   },
+   {
+    "x": 313,
+    "y": 1831,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 313,
+    "y": 1850,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 313,
+    "y": 1877,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 320,
+    "y": 1523,
+    "w": 112,
+    "h": 16
+   },
+   {
+    "x": 16,
+    "y": 2331,
+    "w": 159,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 2396,
+    "w": 283,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 2423,
+    "w": 87,
+    "h": 26
+   },
+   {
+    "x": 76,
+    "y": 2485,
+    "w": 208,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 2586,
+    "w": 280,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 3024,
+    "w": 304,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 3058,
+    "w": 236,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 3080,
+    "w": 118,
+    "h": 21
+   },
+   {
+    "x": 50,
+    "y": 3122,
+    "w": 259,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 3576,
+    "w": 120,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 3610,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 102,
+    "y": 3653,
+    "w": 155,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 4106,
+    "w": 211,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 4140,
+    "w": 223,
+    "h": 21
+   },
+   {
+    "x": 119,
+    "y": 4183,
+    "w": 122,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 4637,
+    "w": 249,
+    "h": 26
+   },
+   {
+    "x": 16,
+    "y": 4671,
+    "w": 239,
+    "h": 21
+   },
+   {
+    "x": 98,
+    "y": 4713,
+    "w": 164,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 5166,
+    "w": 105,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 5203,
+    "w": 128,
+    "h": 43
+   },
+   {
+    "x": 17,
+    "y": 5268,
+    "w": 202,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 5561,
+    "w": 130,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 5591,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5610,
+    "w": 83,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5637,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 246,
+    "y": 5561,
+    "w": 129,
+    "h": 21
+   },
+   {
+    "x": 246,
+    "y": 5591,
+    "w": 120,
+    "h": 18
+   },
+   {
+    "x": 246,
+    "y": 5610,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 246,
+    "y": 5637,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5701,
+    "w": 181,
+    "h": 32
+   },
+   {
+    "x": 24,
+    "y": 6051,
+    "w": 55,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 6079,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6098,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 6127,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 100,
+    "y": 6127,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 179,
+    "y": 6128,
+    "w": 33,
+    "h": 16
+   },
+   {
+    "x": 31,
+    "y": 5772,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 135,
+    "y": 5772,
+    "w": 33,
+    "h": 16
+   },
+   {
+    "x": 313,
+    "y": 6051,
+    "w": 130,
+    "h": 21
+   },
+   {
+    "x": 313,
+    "y": 6079,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 313,
+    "y": 6098,
+    "w": 35,
+    "h": 18
+   },
+   {
+    "x": 313,
+    "y": 6125,
+    "w": 68,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 6212,
+    "w": 308,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 6466,
+    "w": 104,
+    "h": 26
+   },
+   {
+    "x": 17,
+    "y": 6505,
+    "w": 44,
+    "h": 21
+   },
+   {
+    "x": 17,
+    "y": 6535,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 200,
+    "y": 6466,
+    "w": 95,
+    "h": 26
+   },
+   {
+    "x": 200,
+    "y": 6486,
+    "w": 53,
+    "h": 26
+   },
+   {
+    "x": 201,
+    "y": 6525,
+    "w": 57,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 6784,
+    "w": 40,
+    "h": 26
+   },
+   {
+    "x": 17,
+    "y": 6822,
+    "w": 138,
+    "h": 21
+   },
+   {
+    "x": 200,
+    "y": 6784,
+    "w": 65,
+    "h": 26
+   },
+   {
+    "x": 201,
+    "y": 6822,
+    "w": 111,
+    "h": 21
+   },
+   {
+    "x": 201,
+    "y": 6853,
+    "w": 86,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 6972,
+    "w": 273,
+    "h": 23
+   },
+   {
+    "x": 56,
+    "y": 6996,
+    "w": 248,
+    "h": 23
+   },
+   {
+    "x": 99,
+    "y": 7021,
+    "w": 161,
+    "h": 23
+   },
+   {
+    "x": 32,
+    "y": 7045,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7067,
+    "w": 132,
+    "h": 21
+   },
+   {
+    "x": 164,
+    "y": 7067,
+    "w": 163,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7089,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7111,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7132,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7154,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7176,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7198,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7219,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7241,
+    "w": 26,
+    "h": 21
+   },
+   {
+    "x": 58,
+    "y": 7241,
+    "w": 171,
+    "h": 21
+   },
+   {
+    "x": 229,
+    "y": 7241,
+    "w": 99,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7263,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7285,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7306,
+    "w": 295,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7328,
+    "w": 235,
+    "h": 21
+   },
+   {
+    "x": 268,
+    "y": 7328,
+    "w": 60,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 7350,
+    "w": 175,
+    "h": 21
+   },
+   {
+    "x": 207,
+    "y": 7350,
+    "w": 7,
+    "h": 21
+   },
+   {
+    "x": 214,
+    "y": 7350,
+    "w": 101,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 7459,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7485,
+    "w": 315,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7504,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 32,
+    "y": 7553,
+    "w": 182,
+    "h": 18
+   },
+   {
+    "x": 216,
+    "y": 7553,
+    "w": 7,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7651,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7678,
+    "w": 231,
+    "h": 18
+   },
+   {
+    "x": 115,
+    "y": 7727,
+    "w": 162,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 7826,
+    "w": 174,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 7909,
+    "w": 104,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8018,
+    "w": 152,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8075,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8132,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8189,
+    "w": 90,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8233,
+    "w": 90,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8266,
+    "w": 183,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8300,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8334,
+    "w": 35,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8368,
+    "w": 162,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8401,
+    "w": 165,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 8465,
+    "w": 152,
+    "h": 21
+   },
+   {
+    "x": 74,
+    "y": 8556,
+    "w": 91,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 8575,
+    "w": 60,
+    "h": 18
+   },
+   {
+    "x": 75,
+    "y": 8714,
+    "w": 209,
+    "h": 18
+   },
+   {
+    "x": 38,
+    "y": 8741,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 66,
+    "y": 8955,
+    "w": 229,
+    "h": 16
+   },
+   {
+    "x": 54,
+    "y": 9009,
+    "w": 5,
+    "h": 13
+   },
+   {
+    "x": 59,
+    "y": 9012,
+    "w": 247,
+    "h": 16
+   },
+   {
+    "x": 82,
+    "y": 9028,
+    "w": 197,
+    "h": 16
+   },
+   {
+    "x": 65,
+    "y": 9044,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 78,
+    "y": 9077,
+    "w": 7,
+    "h": 13
+   },
+   {
+    "x": 85,
+    "y": 9080,
+    "w": 197,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 9096,
+    "w": 214,
+    "h": 16
+   },
+   {
+    "x": 64,
+    "y": 9112,
+    "w": 232,
+    "h": 16
+   },
+   {
+    "x": 85,
+    "y": 9129,
+    "w": 190,
+    "h": 16
+   },
+   {
+    "x": 81,
+    "y": 9145,
+    "w": 199,
+    "h": 16
+   },
+   {
+    "x": 57,
+    "y": 9161,
+    "w": 246,
+    "h": 16
+   },
+   {
+    "x": 61,
+    "y": 9178,
+    "w": 238,
+    "h": 16
+   },
+   {
+    "x": 94,
+    "y": 9194,
+    "w": 171,
+    "h": 16
+   },
+   {
+    "x": 55,
+    "y": 9210,
+    "w": 249,
+    "h": 16
+   },
+   {
+    "x": 80,
+    "y": 9227,
+    "w": 201,
+    "h": 16
+   },
+   {
+    "x": 64,
+    "y": 9243,
+    "w": 232,
+    "h": 16
+   },
+   {
+    "x": 63,
+    "y": 9259,
+    "w": 235,
+    "h": 16
+   },
+   {
+    "x": 55,
+    "y": 9276,
+    "w": 249,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 9292,
+    "w": 212,
+    "h": 16
+   },
+   {
+    "x": 76,
+    "y": 9308,
+    "w": 209,
+    "h": 16
+   },
+   {
+    "x": 75,
+    "y": 9324,
+    "w": 210,
+    "h": 16
+   },
+   {
+    "x": 66,
+    "y": 9341,
+    "w": 228,
+    "h": 16
+   },
+   {
+    "x": 90,
+    "y": 9357,
+    "w": 180,
+    "h": 16
+   }
+  ]
+ }
+}

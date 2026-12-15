@@ -1,0 +1,37 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.birkenstock.com/de",
+  "width": 1440,
+  "vh": 900,
+  "height": 7309,
+  "chunks": 9,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 20,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 303,
+    "intervals": 11,
+    "chains": 292,
+    "delays": [
+      2000,
+      5000,
+      8000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/de-1440/ref-1.snapshot.json",
+    "capturedAt": "2026-12-15T10:22:51.371Z",
+    "contentHash": "sha256:5520e4cae7766eeaa993c8acb1f1e45b43af934531a0e3294ea127adc6a0ea9c"
+  },
+  "at": "2026-12-15T10:25:01.625Z"
+}

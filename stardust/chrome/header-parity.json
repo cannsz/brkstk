@@ -1,0 +1,77 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-15T12:15:37.710Z",
+ "source": "https://www.birkenstock.com/de",
+ "build": "https://main--ed40dc10--aemcoder.aem.page/foundation-shell",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-3",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 2,
+  "warn": 4,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": [
+  {
+   "key": "keyboard@390 Show navigation > Geschenkideen [click]",
+   "width": 390,
+   "path": "Show navigation > Geschenkideen",
+   "action": "click",
+   "id": "keyboard",
+   "severity": "error",
+   "detail": "aria-expanded is \"true\" on the source trigger when open; the build does not set it"
+  },
+  {
+   "key": "state-extra@390 Show navigation > Geschenkideen [key]",
+   "width": 390,
+   "path": "Show navigation > Geschenkideen",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  },
+  {
+   "key": "state-extra@390 Show navigation > Geschenkideen > Back [key]",
+   "width": 390,
+   "path": "Show navigation > Geschenkideen > Back",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  },
+  {
+   "key": "budget-truncated@390 (source)",
+   "width": 390,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "budget-truncated@1440 (source)",
+   "width": 1440,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "panel-visual@1440 Suche [click]",
+   "width": 1440,
+   "path": "Suche",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 51.6% (bar 2%; source 1440×900, build 1440×900; texture 95% thick)"
+  }
+ ]
+}

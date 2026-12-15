@@ -1,0 +1,53 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-15T11:10:30.186Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-15T11:10:30.186Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "de",
+    "index"
+  ],
+  "steps": [
+    {
+      "slug": "de",
+      "path": "/de",
+      "templateId": "de",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero"
+        },
+        {
+          "id": "product-rail",
+          "edsBlockName": "product-rail"
+        },
+        {
+          "id": "cards",
+          "edsBlockName": "cards"
+        },
+        {
+          "id": "seo-text",
+          "edsBlockName": "seo-text"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "index",
+      "path": "/index",
+      "templateId": "de",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    }
+  ]
+}

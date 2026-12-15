@@ -1,0 +1,22 @@
+
+Content diff @ 360px (profile "generic", roots: main.l-hp, header, footer)
+source side: the live snapshot stardust/replica/gates/de-360/live-snapshot.json (frozen 2026-12-15T10:39:30.568Z) — no live navigation
+root "main.l-hp"
+  source: 887 text nodes — 21 headings, 3 eyebrows, 58 CTAs, 805 body; 60 img
+  build: 887 text nodes — 21 headings, 3 eyebrows, 58 CTAs, 805 body; 60 img
+  editable texts (outermost h*/p/ul/ol): source 141 / build 141
+  attributes (placeholder/aria-label/title): source 149 / build 149; icons: source 60 / build 60
+root "header"
+  source: 341 text nodes — 13 headings, 0 eyebrows, 321 CTAs, 7 body; 40 img
+  build: 341 text nodes — 13 headings, 0 eyebrows, 321 CTAs, 7 body; 40 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 2
+  attributes (placeholder/aria-label/title): source 142 / build 142; icons: source 73 / build 73
+root "footer"
+  source: 81 text nodes — 9 headings, 6 eyebrows, 29 CTAs, 37 body; 1 img
+  build: 81 text nodes — 9 headings, 6 eyebrows, 29 CTAs, 37 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 30 / build 30
+  attributes (placeholder/aria-label/title): source 49 / build 49; icons: source 13 / build 13
+
+Findings: 1 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 1
+  🟠 FONT FORK [header]: 1 matched line(s) render a DIFFERENT face: cta "Utti": source Geist vs build Geist (-10%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.

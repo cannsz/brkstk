@@ -1,0 +1,1007 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 1,
+    "selection": "discovered",
+    "max": 1,
+    "concurrency": 1
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/default/dwe13a3866/images/favicons/favicon-32x32.png",
+    "file": "assets/favicon.png"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "redirects": [],
+    "notFound": {
+      "url": "https://www.birkenstock.com/stardust-404-f5d1998a",
+      "status": 200,
+      "redirectsTo": "https://www.birkenstock.com/us",
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [
+      {
+        "root": "/de",
+        "slug": "de",
+        "linked": 248,
+        "uncaptured": [
+          "/de/1774",
+          "/de/1774/about",
+          "/de/1774/ader-error",
+          "/de/1774/berlin-celebration",
+          "/de/1774/camdens-clubs",
+          "/de/1774/cole-bennett",
+          "/de/1774/collaborations",
+          "/de/1774/collections",
+          "/de/1774/danielle-frankel",
+          "/de/1774/etro",
+          "/de/1774/holiday",
+          "/de/1774/kith",
+          "/de/1774/maharishi",
+          "/de/1774/matterandshape",
+          "/de/1774/northeast-providence",
+          "/de/1774/pont-des-arts",
+          "/de/1774/repetto",
+          "/de/1774/romanticismo",
+          "/de/1774/sacai",
+          "/de/1774/shop",
+          "/de/1774/song-for-the-mute",
+          "/de/1774/thibo-denis",
+          "/de/accessibility-statement.html",
+          "/de/accessoires",
+          "/de/agb/legal-terms-and-conditions.html",
+          "/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html",
+          "/de/arizona-birko-flor-nubuck/arizona-core-birkoflornubuck-0-eva-u_650.html",
+          "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html",
+          "/de/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
+          "/de/arizona-synthetik/arizonabs-birkoflorptint-0-S004930-eva-w_12287.html",
+          "/de/balancecheck",
+          "/de/berufe/esd",
+          "/de/berufe/garten",
+          "/de/berufe/industrie",
+          "/de/berufe/kueche-gastronomie",
+          "/de/berufe/medizin-pflegeberufe",
+          "/de/berufe/rutschhemmend",
+          "/de/berufe/stahlkappe",
+          "/de/birkenstock-x-nyc",
+          "/de/birkenstories/apollonia-poilane",
+          "/de/birkenstories/jean-victor-mackie",
+          "/de/birkenstories/kruger-brothers",
+          "/de/birkenstories/leonardo-padura",
+          "/de/birkenstories/melinda-gabriel",
+          "/de/birkenstories/pat-tenore",
+          "/de/birkenstories/shelly-glasgow",
+          "/de/blog",
+          "/de/blog/guide-fuer-schuhe-mit-breiter-weite",
+          "/de/blog/sind-barfussschuhe-gut-fuer-deine-fuesse",
+          "/de/blog/so-stylt-man-den-boston",
+          "/de/blog/weihnachtsgeschenkideen",
+          "/de/blog/wie-man-birkenstocks-mit-socken-stylt",
+          "/de/boston-natural-leather-oiled/boston-core-oiledleather-0-eva-u_5326.html",
+          "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html",
+          "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html",
+          "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_46.html",
+          "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html",
+          "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_12168.html",
+          "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html",
+          "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html",
+          "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_491.html",
+          "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_90.html",
+          "/de/boston-soft-footbed-suede-leather/bostonbs-suede-suedeleather-softfootbed-S001265-u_1547.html",
+          "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html",
+          "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html",
+          "/de/campaign/trendfarben",
+          "/de/campaign/trendfarben/animal-print",
+          "/de/campaign/trendfarben/beige",
+          "/de/campaign/trendfarben/braun",
+          "/de/campaign/trendfarben/gruen",
+          "/de/campaign/trendfarben/lila",
+          "/de/campaign/trendfarben/metallic",
+          "/de/campaign/trendfarben/pink",
+          "/de/campaign/trendfarben/rot",
+          "/de/campaign/trendfarben/schwarz",
+          "/de/campaign/trendfarben/weiss",
+          "/de/care-essentials",
+          "/de/care-essentials/all-products/body-care",
+          "/de/care-essentials/all-products/seasonal-essentials",
+          "/de/care-essentials/alle-produkte",
+          "/de/care-essentials/alle-produkte/fusspflege",
+          "/de/care-essentials/alle-produkte/naegel",
+          "/de/care-essentials/alle-produkte/sets",
+          "/de/care-essentials/care-journal",
+          "/de/care-essentials/unser-versprechen/ueber-unsere-nagellackkollektion",
+          "/de/care-essentials/unsere-philosophie",
+          "/de/care-essentials/unsere-philosophie/cosmos-zertifizierung",
+          "/de/care-essentials/unsere-philosophie/faq-care-essentials",
+          "/de/care-essentials/unsere-philosophie/inhaltsstoff-glossar",
+          "/de/care-essentials/unsere-philosophie/ueber-uns",
+          "/de/care-essentials/unsere-philosophie/unser-versprechen",
+          "/de/care-essentials/unsere-philosophie/verpackung",
+          "/de/damen",
+          "/de/damen/hausschuhe",
+          "/de/damen/jetzt-im-trend",
+          "/de/damen/neuheiten",
+          "/de/damen/sandalen",
+          "/de/damen/sandalen/badesandalen",
+          "/de/damen/sandalen/einriemer",
+          "/de/damen/sandalen/fersenriemer",
+          "/de/damen/sandalen/mehrriemer",
+          "/de/damen/sandalen/zehentrenner",
+          "/de/damen/sandalen/zweiriemer",
+          "/de/damen/schuhe",
+          "/de/damen/schuhe/ballerinas",
+          "/de/damen/schuhe/clogs",
+          "/de/damen/schuhe/loafer-mokassins",
+          "/de/damen/schuhe/sneaker",
+          "/de/damen/schuhe/stiefel",
+          "/de/damen/shop-the-look",
+          "/de/damen/zubehoer/socken-fuer-damen",
+          "/de/datenschutz/legal-privacy.html",
+          "/de/faq-main",
+          "/de/geschenkideen",
+          "/de/geschenkideen/fuer-ihn",
+          "/de/geschenkideen/fuer-sie",
+          "/de/gizeh-birko-flor-nubuck/gizeh-core-birkoflornubuck-0-eva-u_650.html",
+          "/de/gizeh-birko-flor/gizeh-core-birkoflor-0-eva-u_79.html",
+          "/de/grounded/keith-brymer-jones",
+          "/de/grounded/seb-redgrove",
+          "/de/gutschein-kaufen",
+          "/de/herren",
+          "/de/herren/hausschuhe",
+          "/de/herren/jetzt-im-trend",
+          "/de/herren/neuheiten",
+          "/de/herren/sandalen",
+          "/de/herren/sandalen/badesandalen",
+          "/de/herren/sandalen/einriemer",
+          "/de/herren/sandalen/fersenriemer",
+          "/de/herren/sandalen/zehentrenner",
+          "/de/herren/sandalen/zweiriemer",
+          "/de/herren/schuhe",
+          "/de/herren/schuhe/clogs",
+          "/de/herren/schuhe/loafer-mokassins",
+          "/de/herren/schuhe/sneaker",
+          "/de/herren/schuhe/stiefel",
+          "/de/herren/shop-the-look",
+          "/de/herren/zubehoer/socken-fuer-herren",
+          "/de/impressum/legal-imprint.html",
+          "/de/journal",
+          "/de/journal/function",
+          "/de/journal/function/childrens-feet",
+          "/de/journal/funktion/naturgewolltes-gehen",
+          "/de/journal/heritage",
+          "/de/journal/menschen/lael-wilcox",
+          "/de/journal/news",
+          "/de/journal/people",
+          "/de/journal/qualitaet/50-haende",
+          "/de/journal/qualitaet/vom-kork-zur-sandale",
+          "/de/journal/quality",
+          "/de/kinder",
+          "/de/kinder/hausschuhe",
+          "/de/kinder/sandalen",
+          "/de/kinder/sandalen/badesandalen",
+          "/de/kinder/sandalen/riemensandalen",
+          "/de/kinder/sandalen/zehentrenner",
+          "/de/kinder/schuhe",
+          "/de/kollektion/braided",
+          "/de/kollektion/klett",
+          "/de/kollektion/outdoor",
+          "/de/kollektion/papillio",
+          "/de/kollektion/rivets",
+          "/de/kollektion/vegan",
+          "/de/kollektion/weichbettung",
+          "/de/kollektion/zeitlose-klassiker",
+          "/de/last-seasons",
+          "/de/last-seasons/damen",
+          "/de/last-seasons/herren",
+          "/de/login",
+          "/de/madrid-birko-flor/madrid-core-birkoflor-0-eva-u_10.html",
+          "/de/magazine/birkenstories",
+          "/de/magazine/birkenstories/cole-bennett",
+          "/de/marken/about-us-brands",
+          "/de/material/lammfell",
+          "/de/member-exclusive",
+          "/de/member-sale",
+          "/de/membership",
+          "/de/modelle",
+          "/de/modelle/arizona",
+          "/de/modelle/arizona-pro",
+          "/de/modelle/bend",
+          "/de/modelle/boston",
+          "/de/modelle/boston-pro",
+          "/de/modelle/gizeh",
+          "/de/modelle/highwood",
+          "/de/modelle/kay",
+          "/de/modelle/kyoto",
+          "/de/modelle/london",
+          "/de/modelle/lutry",
+          "/de/modelle/madrid",
+          "/de/modelle/maria",
+          "/de/modelle/milano",
+          "/de/modelle/naples",
+          "/de/modelle/qo-700",
+          "/de/modelle/qo-series",
+          "/de/modelle/qs-series",
+          "/de/modelle/super-birki",
+          "/de/modelle/tokio",
+          "/de/modelle/tokio-pro",
+          "/de/modelle/utti",
+          "/de/modelle/zermatt",
+          "/de/modelle/zuerich",
+          "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_11795.html",
+          "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_1547.html",
+          "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_27.html",
+          "/de/neue-kollektion",
+          "/de/neue-kollektion/lookbook",
+          "/de/order-status.html",
+          "/de/privacy-policy.html",
+          "/de/product",
+          "/de/professional",
+          "/de/professional/alle",
+          "/de/professional/eigenschaften",
+          "/de/professional/partner-werden",
+          "/de/replacement-footbed-shearling-wool/bsfb-feltwool-wool-0-latex-w_10865.html",
+          "/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html",
+          "/de/sandalen/badesandalen",
+          "/de/sandalen/einriemer",
+          "/de/sandalen/fersenriemer",
+          "/de/sandalen/zehentrenner",
+          "/de/sandalen/zweiriemer",
+          "/de/schlafen",
+          "/de/schuhe/clogs",
+          "/de/schuhe/sneakers",
+          "/de/schuheinlagen/einlegesohlen",
+          "/de/schuheinlagen/ersatzfussbetten",
+          "/de/schuhpflege",
+          "/de/search",
+          "/de/service-contact",
+          "/de/service-returns.html",
+          "/de/set",
+          "/de/storelocator",
+          "/de/storelocator-sleepsystems",
+          "/de/things-to-know/fit-guide",
+          "/de/tokio-shearling-suede-leather/tokio-265619-suedeleatherfur-0-eva-u_27.html",
+          "/de/unternehmen/about-us-company",
+          "/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html",
+          "/de/verantwortung/about-us-responsibility",
+          "/de/versand/customer-service-shipping",
+          "/de/warenkorb",
+          "/de/wishlist",
+          "/de/wissenswertes/fussbett",
+          "/de/wissenswertes/langlebigkeit",
+          "/de/wissenswertes/materialien",
+          "/de/wissenswertes/schuhpflege",
+          "/de/zahlungsarten/customer-service-payment",
+          "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html",
+          "/de/zermatt-premium-suede-leather/zermattsuede-premiumhome-suedeleather-0-rubber-u_1702.html"
+        ]
+      }
+    ],
+    "detail": "uncaptured first-level targets: de 248"
+  },
+  "dynamicSurface": {
+    "pages": 1,
+    "pagesWithSameSiteData": 1,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 1,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "v1.api.service.cmp.usercentrics.eu",
+        "path": "/latest/core/mheHIkD5enwm3-",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://v1.api.service.cmp.usercentrics.eu/latest/core/mheHIkD5enwm3-",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "v1.api.service.cmp.usercentrics.eu",
+        "path": "/latest/{n}/cmp/de/GDPR/mheHIkD5enwm3-/244.91.468/244.91.468",
+        "query": [
+          "isOutsideRegion"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/de/GDPR/mheHIkD5enwm3-/244.91.468/244.91.468",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "chatbot-hybrid.bsicrm.arvato-scm.net",
+        "path": "/v4/client-status",
+        "query": [
+          "botId"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://chatbot-hybrid.bsicrm.arvato-scm.net/v4/client-status",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.birkenstock.com",
+        "path": "/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent",
+        "query": [
+          "ajax",
+          "consent"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "_tu",
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gap.gtb",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtb",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "consent-api.service.consent.usercentrics.eu",
+        "path": "/consent/uw/{n}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ct.pinterest.com",
+        "path": "/user/",
+        "query": [
+          "cb",
+          "dep",
+          "pd",
+          "tid"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://ct.pinterest.com/user/",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.birkenstock.com",
+        "path": "/c4b7a1f9e2/g/collect",
+        "query": [
+          "_eu",
+          "_fplc",
+          "_p",
+          "_s",
+          "_tu",
+          "cid",
+          "cu",
+          "dl",
+          "dma",
+          "dr",
+          "dt",
+          "ecid",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtb",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "richsstsse",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "sst.gch",
+          "sst.lpc",
+          "sst.navt",
+          "sst.rnd",
+          "sst.sw_exp",
+          "sst.tft",
+          "sst.ude",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "uid",
+          "ul",
+          "ur",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": true,
+        "example": "https://www.birkenstock.com/c4b7a1f9e2/g/collect",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ct.pinterest.com",
+        "path": "/v3/",
+        "query": [
+          "ad",
+          "cb",
+          "event",
+          "pd",
+          "tid"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ct.pinterest.com/v3/",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.birkenstock.com",
+        "path": "/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "a6.pinterest.com",
+        "path": "/pcv/v1/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://a6.pinterest.com/pcv/v1/",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvars",
+          "cvt",
+          "cw",
+          "dh",
+          "dr",
+          "dt",
+          "dw",
+          "ex",
+          "fvt",
+          "fvurl",
+          "happid",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "t",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.az.contentsquare.net/pageview",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageEvent",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvt",
+          "fvt",
+          "fvurl",
+          "happid",
+          "isCustomHashId",
+          "isETR",
+          "pid",
+          "pn",
+          "r",
+          "sh",
+          "sn",
+          "sw",
+          "t",
+          "url",
+          "uu",
+          "v",
+          "value"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.az.contentsquare.net/pageEvent",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.az.contentsquare.net",
+        "path": "/dvar",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvt",
+          "dv",
+          "fvt",
+          "fvurl",
+          "happid",
+          "pid",
+          "pn",
+          "r",
+          "sh",
+          "sn",
+          "sw",
+          "t",
+          "url",
+          "uu",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.az.contentsquare.net/dvar",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "HEAD",
+        "host": "js.smct.io",
+        "path": "/csp/csp.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://js.smct.io/csp/csp.js",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "eu.logx.optimizely.com",
+        "path": "/v1/events",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://eu.logx.optimizely.com/v1/events",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "k-eu1.az.contentsquare.net",
+        "path": "/v2/recording",
+        "query": [
+          "ct",
+          "let",
+          "pid",
+          "pn",
+          "ri",
+          "rst",
+          "rt",
+          "sn",
+          "uu",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://k-eu1.az.contentsquare.net/v2/recording",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "cognito-identity.eu-west-1.amazonaws.com",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-amz-json-1.1",
+        "sameSite": false,
+        "example": "https://cognito-identity.eu-west-1.amazonaws.com/",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "app.helpmechoose.ai",
+        "path": "/api/live-urls/hmc",
+        "query": [
+          "project-id",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://app.helpmechoose.ai/api/live-urls/hmc",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "firehose.eu-west-1.amazonaws.com",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-amz-json-1.1",
+        "sameSite": false,
+        "example": "https://firehose.eu-west-1.amazonaws.com/",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "web.cmp.usercentrics.eu",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "gum.criteo.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "js.smct.io",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "e.cquotient.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "smct.co",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "chatbot-hybrid.bsicrm.arvato-scm.net",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "cdn-widgetsrepository.yotpo.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "s.pinimg.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "sc-static.net",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "t.contentsquare.net",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "p.cquotient.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "cdn.iintf.co",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "cdn.optimizely.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "unpkg.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "cdn.cquotient.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "js.monitor.azure.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "tr.snapchat.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      },
+      {
+        "host": "ct.pinterest.com",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "vue",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 1,
+        "examples": [
+          "de"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "dwfrm_emailsubscribe_email",
+          "dwfrm_emailsubscribe_agreeToPrivacy"
+        ],
+        "pages": 2,
+        "examples": [
+          "de",
+          "de"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-15T09:54:40.083Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 1,
+        "selection": "discovered",
+        "max": 1,
+        "concurrency": 1
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.birkenstock.com/stardust-404-8710bb5b",
+          "status": 200,
+          "redirectsTo": "https://www.birkenstock.com/us",
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-15T09:55:24.944Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 1,
+        "selection": "discovered",
+        "max": 1,
+        "concurrency": 1
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.birkenstock.com/stardust-404-f5d1998a",
+          "status": 200,
+          "redirectsTo": "https://www.birkenstock.com/us",
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "de",
+      "verdict": "recaptured",
+      "notes": "first capture showed the Usercentrics consent banner stitched mid-page; recaptured with --wait slow --consent-overlays: banner gone, full page rendered. A newsletter flyout (Erhalte €10 Rabatt…) remains overlaid top-right — a modal, dismissed at gate time."
+    }
+  ]
+}

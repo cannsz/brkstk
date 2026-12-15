@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.birkenstock.com/de",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/de",
+    "capturedAt": "2026-12-15T12:54:47.309Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/de/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-15T12:55:47.994Z"
+}

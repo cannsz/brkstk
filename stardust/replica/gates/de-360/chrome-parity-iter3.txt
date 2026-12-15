@@ -1,0 +1,13 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.birkenstock.com/de (live side from the live snapshot stardust/replica/gates/de-360/live-snapshot.json, frozen 2026-12-15T10:39:30.568Z — no live navigation)
+  build: http://localhost:8791/de-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 5/5 icons
+  region live:  header#headercontent.l-header — outermost <header>, box 0,0 360×60; selector #headercontent
+  region build: header#headercontent.hdr — outermost <header>, box 0,0 360×60; selector #headercontent
+
+■ footer: ✓ parity — 29 paired of 29/29 texts, 3/3 icons
+  region live:  footer#footercontent.l-page-footer.b-footer — outermost <footer>, box 0,7426 360×2008; selector #footercontent
+  region build: footer#footercontent.ftr — outermost <footer>, box 0,7427 360×2008; selector #footercontent
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

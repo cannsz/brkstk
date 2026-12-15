@@ -1,0 +1,42 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-15T11:10:12.920Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.birkenstock.com/de",
+    "da": {
+      "org": "aemcoder",
+      "site": "ed40dc10",
+      "ref": "main"
+    },
+    "liveHost": "main--ed40dc10--aemcoder.aem.live",
+    "previewHost": "main--ed40dc10--aemcoder.aem.page"
+  },
+  "scope": {
+    "pages": 1,
+    "discovered": 1,
+    "capped": false,
+    "pageCap": 1
+  },
+  "lastRun": {
+    "at": "2026-12-15T13:04:00.624Z",
+    "pages": {
+      "total": 2,
+      "verified": 2,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 4,
+      "converted": 4,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

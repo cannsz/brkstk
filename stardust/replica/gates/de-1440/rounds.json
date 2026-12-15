@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-15T10:26:47.168Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-15T10:37:34.532Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-15T10:59:21.033Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3 passed pixel (1440: aligned 0.23%, 4 x 1px steps; 360: aligned 0.43%, 3 x 1px steps), content-diff 0/0, chrome-parity quiet, clipped 0; the round's only fail was the header contract not yet recorded (now recorded: stardust/chrome/header-contract.json). Residuals: sub-pixel 1px offset steps; 360 hero-1 heading box +6px wide (text identical, one line).",
+          "at": "2026-12-15T11:04:09.324Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-15T12-43-34-521Z",
+          "at": "2026-12-15T12:44:43.436Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-15T12-48-42-167Z",
+          "at": "2026-12-15T12:49:50.923Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

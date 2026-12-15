@@ -1,0 +1,80 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cards",
+  "title": "Cards",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "mcol",
+      "class": "mcol"
+    },
+    {
+      "name": "continued",
+      "class": "continued"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".cards .cards-heading",
+      "description": "Section title (display 40/46)"
+    },
+    {
+      "part": "card",
+      "selector": ".cards .card",
+      "repeats": true,
+      "description": "Square image card with title, text and CTA"
+    },
+    {
+      "part": "media",
+      "selector": ".cards .card-media",
+      "description": "Image linked to the card CTA"
+    },
+    {
+      "part": "title",
+      "selector": ".cards .card-title",
+      "description": "Card title 20/700"
+    },
+    {
+      "part": "cta",
+      "selector": ".cards .card-cta",
+      "description": "Outline button or underlined text link"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": false,
+      "part": "heading",
+      "description": "Leading row without an image: the <h2>"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "description": "One row per card: picture | h3, text <p>, CTA <p>",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "text",
+          "type": "text"
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

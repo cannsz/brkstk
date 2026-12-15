@@ -1,0 +1,17 @@
+{
+  "runtime": "vanilla-eds",
+  "detectedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonizationRule": "decorateButtons(): p a[href] alone in its <p>, wrapped in <strong> (primary), <em> (secondary) or both (accent); the mark is replaced by the anchor",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "fragmentDecoration": "loadFragment() runs decorateMain() (buttons, icons, sections, blocks) on /nav and /footer",
+  "wrapTextNodes": true,
+  "widgetAutoBlocks": true,
+  "emptySectionCollapse": true,
+  "bodyGate": "body { display: none } / body.appear",
+  "chromeReservation": "header { height: var(--nav-height) }; header .header / footer .footer hidden until data-block-status=loaded",
+  "documentLang": "set by loadEager() in scripts/scripts.js (de for this site)"
+}

@@ -1,0 +1,1048 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-15T09:57:41.904Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.birkenstock.com/de"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/de": {
+   "url": "https://www.birkenstock.com/de",
+   "status": 200,
+   "host": "www.birkenstock.com",
+   "title": "Sandalen, Schuhe & Clogs | BIRKENSTOCK Deutschland",
+   "forms": [
+    {
+     "name": "subscribe-form",
+     "action": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe?source=flyin",
+     "method": "post",
+     "role": "",
+     "inChrome": true,
+     "fields": 4,
+     "signature": [
+      "email:dwfrm_emailsubscribe_email",
+      "text:dwfrm_emailsubscribe_firstName",
+      "text:dwfrm_emailsubscribe_lastName",
+      "checkbox:dwfrm_emailsubscribe_agreeToPrivacy"
+     ],
+     "hidden": [
+      "frc-captcha-solution",
+      "dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+     ],
+     "tokens": [
+      "frc-captcha-solution",
+      "dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+     ],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "subscribe-form",
+     "action": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe?source=auto_flyin",
+     "method": "post",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "email:dwfrm_emailsubscribe_email",
+      "checkbox:dwfrm_emailsubscribe_agreeToPrivacy"
+     ],
+     "hidden": [
+      "frc-captcha-solution",
+      "dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+     ],
+     "tokens": [
+      "frc-captcha-solution",
+      "dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+     ],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "subscribe-form",
+     "action": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe?source=footer",
+     "method": "post",
+     "role": "",
+     "inChrome": true,
+     "fields": 4,
+     "signature": [
+      "email:dwfrm_emailsubscribe_email",
+      "text:dwfrm_emailsubscribe_firstName",
+      "text:dwfrm_emailsubscribe_lastName",
+      "checkbox:dwfrm_emailsubscribe_agreeToPrivacy"
+     ],
+     "hidden": [
+      "frc-captcha-solution",
+      "dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+     ],
+     "tokens": [
+      "frc-captcha-solution",
+      "dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+     ],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "simpleSearch",
+     "action": "https://www.birkenstock.com/de/suche/",
+     "method": "get",
+     "role": "search",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Show navigation",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "Kategorien",
+      "textLen": 6463,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Suche",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 11849,
+      "hasForm": true,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Geschenkideen",
+     "href": "https://www.birkenstock.com/de/geschenkideen/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/geschenkideen/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Für Sie",
+     "href": "https://www.birkenstock.com/de/geschenkideen/fuer-sie/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/geschenkideen/fuer-sie/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/geschenkideen/fuer-sie/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Für Ihn",
+     "href": "https://www.birkenstock.com/de/geschenkideen/fuer-ihn/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/geschenkideen/fuer-ihn/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/geschenkideen/fuer-ihn/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Sets",
+     "href": "https://www.birkenstock.com/de/set/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/set/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/set/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Gutschein",
+     "href": "https://www.birkenstock.com/de/gutschein-kaufen/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/gutschein-kaufen/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/gutschein-kaufen/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Neu",
+     "href": "https://www.birkenstock.com/de/neue-kollektion/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/neue-kollektion/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Neue Kollektion",
+     "href": "https://www.birkenstock.com/de/neue-kollektion/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/neue-kollektion/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Damen",
+     "href": "https://www.birkenstock.com/de/damen/neuheiten/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Herren",
+     "href": "https://www.birkenstock.com/de/herren/neuheiten/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Lookbook",
+     "href": "https://www.birkenstock.com/de/neue-kollektion/lookbook/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/neue-kollektion/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Membership",
+     "href": "https://www.birkenstock.com/de/membership/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/membership/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Benefits entdecken",
+     "href": "https://www.birkenstock.com/de/membership/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Member Exclusive",
+     "href": "https://www.birkenstock.com/de/member-exclusive/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/membership/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Top Styles",
+     "href": "https://www.birkenstock.com/de/modelle/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alle ansehen",
+     "href": "https://www.birkenstock.com/de/modelle/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Boston",
+     "href": "https://www.birkenstock.com/de/modelle/boston/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Naples",
+     "href": "https://www.birkenstock.com/de/modelle/naples/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Maria",
+     "href": "https://www.birkenstock.com/de/modelle/maria/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Utti",
+     "href": "https://www.birkenstock.com/de/modelle/utti/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Bend",
+     "href": "https://www.birkenstock.com/de/modelle/bend/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Zermatt",
+     "href": "https://www.birkenstock.com/de/modelle/zermatt/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Arizona",
+     "href": "https://www.birkenstock.com/de/modelle/arizona/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Madrid",
+     "href": "https://www.birkenstock.com/de/modelle/madrid/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Gizeh",
+     "href": "https://www.birkenstock.com/de/modelle/gizeh/",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "NEWSLETTER ANMELDUNG",
+     "textLen": 2102,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Erhalte €10 Rabatt auf deinen nächsten Einkauf.",
+     "textLen": 1769,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 11849,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 10,
+   "media": [],
+   "iframes": [
+    {
+     "src": null,
+     "title": "main",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.birkenstock.com/de/login/",
+    "https://www.birkenstock.com/de/login/",
+    "https://www.birkenstock.com/de/login/?register=true",
+    "https://www.birkenstock.com/de/accessoires/",
+    "https://www.birkenstock.com/de/accessoires/",
+    "https://www.birkenstock.com/de/accessoires/",
+    "https://www.birkenstock.com/de/accessoires/",
+    "https://www.birkenstock.com/de/accessoires/"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "de",
+    "hreflang": [
+     "en-ca",
+     "fr-ca",
+     "de-at",
+     "fr-be",
+     "nl-be",
+     "de-ch",
+     "fr-ch",
+     "it-ch",
+     "de-de",
+     "en-de",
+     "da-dk",
+     "en-dk",
+     "es-es",
+     "en-es",
+     "en-fi",
+     "fr-fr",
+     "en-gb",
+     "en-gr",
+     "en-hr",
+     "hu-hu",
+     "en-hu",
+     "en-ie",
+     "it-it",
+     "en-it",
+     "fr-lu",
+     "de-lu",
+     "en-lu",
+     "nl-nl",
+     "en-nl",
+     "no-no",
+     "en-no",
+     "pt-pt",
+     "en-pt",
+     "sv-se",
+     "en-se",
+     "pl-pl",
+     "en-pl",
+     "en-cz",
+     "ja-jp",
+     "ko-kr",
+     "en-ae",
+     "ar-ae",
+     "en-bh",
+     "ar-bh",
+     "en-kw",
+     "ar-kw",
+     "en-qa",
+     "ar-qa",
+     "en-sa",
+     "ar-sa",
+     "en-om",
+     "ar-om",
+     "en-hk",
+     "en-my",
+     "en-sg",
+     "en-ph",
+     "en-us"
+    ],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "push"
+    ]
+   },
+   "framework": "vue",
+   "globals": [
+    "google_tag_manager",
+    "clarity",
+    "optimizely"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 142,
+   "inlineFetch": true,
+   "mainText": 4499,
+   "domAddedAfterLoad": 2,
+   "hosts": {
+    "www.birkenstock.com": 67,
+    "dxp-global.birkenstock.com": 25,
+    "cdn.optimizely.com": 1,
+    "unpkg.com": 1,
+    "web.cmp.usercentrics.eu": 8,
+    "v1.api.service.cmp.usercentrics.eu": 2,
+    "chatbot-hybrid.bsicrm.arvato-scm.net": 5,
+    "cdn.cquotient.com": 1,
+    "app.usercentrics.eu": 1,
+    "uct.service.usercentrics.eu": 2,
+    "cdn-widgetsrepository.yotpo.com": 2,
+    "js.monitor.azure.com": 1,
+    "consent-api.service.consent.usercentrics.eu": 1,
+    "www.googletagmanager.com": 1,
+    "e.cquotient.com": 3,
+    "fonts.googleapis.com": 1,
+    "stg.birkenstock.com": 5
+   },
+   "thirdPartyHosts": [
+    "cdn.optimizely.com",
+    "unpkg.com",
+    "web.cmp.usercentrics.eu",
+    "v1.api.service.cmp.usercentrics.eu",
+    "chatbot-hybrid.bsicrm.arvato-scm.net",
+    "cdn.cquotient.com",
+    "app.usercentrics.eu",
+    "uct.service.usercentrics.eu",
+    "cdn-widgetsrepository.yotpo.com",
+    "js.monitor.azure.com",
+    "consent-api.service.consent.usercentrics.eu",
+    "www.googletagmanager.com",
+    "e.cquotient.com",
+    "fonts.googleapis.com"
+   ],
+   "scripts": [
+    "https://dxp-global.birkenstock.com/js/critical.min.js",
+    "https://cdn.optimizely.com/js/6613099982094336.js",
+    "https://unpkg.com/friendly-challenge@0.9.0/widget.module.min.js",
+    "https://web.cmp.usercentrics.eu/ui/loader.js",
+    "https://web.cmp.usercentrics.eu/ui/v/4.37.0/WebSdk.lib.2c0ea001.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/app_custom_core.js",
+    "https://web.cmp.usercentrics.eu/ui/v/4.37.0/GdprCmpController.82e3fc00.js",
+    "https://chatbot-hybrid.bsicrm.arvato-scm.net/dist/621c80919a5ff47f01f0d887/ebInitChatWindow.bundle.js",
+    "https://web.cmp.usercentrics.eu/ui/TvGdprCmpView.b0bbc92e.js",
+    "https://web.cmp.usercentrics.eu/ui/v/4.37.0/UcGdprCmpView.4b352cc5.js",
+    "https://dxp-global.birkenstock.com/js/ui-components.min.js",
+    "https://dxp-global.birkenstock.com/js/vendors-0bc0478e.min.js",
+    "https://dxp-global.birkenstock.com/js/vendors-836d192c.min.js",
+    "https://dxp-global.birkenstock.com/js/main.min.js",
+    "https://dxp-global.birkenstock.com/js/vendors-dfbd6d0c.min.js",
+    "https://dxp-global.birkenstock.com/js/vendors-cdd60c62.min.js",
+    "https://dxp-global.birkenstock.com/js/vendors-37dcf926.min.js",
+    "https://cdn.cquotient.com/js/v2/gretel.min.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/homepage.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/optimizely.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/memberprice.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/internal/jscript/dwac-21.7.1.js",
+    "https://cdn-widgetsrepository.yotpo.com/v1/loader/Awo5JXGgEs6egWYZXJr3uXTqy4IeqcxZcuVJizZ5",
+    "https://web.cmp.usercentrics.eu/ui/v/4.37.0/sections.e348d293.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/internal/jscript/dwanalytics-22.2.js",
+    "https://js.monitor.azure.com/scripts/b/ai.2.min.js",
+    "https://www.birkenstock.com/q8z4vm3x9p/?id=GTM-KVJPJ9LF",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/cart.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/wishlist.header.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/vendor~storelocator.widgets~account.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/common~checkout.widgets~account.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/header.core.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/account.widgets.bundle.js",
+    "https://web.cmp.usercentrics.eu/ui/v/4.37.0/secondLayer.03af4dcd.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/common~product.widgets~cart.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/header.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/vendor~account.widgets.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/vendor~dynamic-render.bundle.js",
+    "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/vendor~checkout.widgets~account.widgets.bundle.js",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-KVJPJ9LF&gtg_health=1",
+    "https://web.cmp.usercentrics.eu/ui/v/4.37.0/getToastifyStyle.4f0a73d7.js",
+    "https://cdn-widgetsrepository.yotpo.com/widget-assets/widgets-initializer/app.v0.9.13-54.js",
+    "https://chatbot-hybrid.bsicrm.arvato-scm.net/dist/621c80919a5ff47f01f0d887/ebIframeChatWindow.bundle.js?v=79d44bca-c80a-49db-8f8e-b3b40a0ff9d1",
+    "https://e.cquotient.com/recs/bbbf-DE/recently-viewed?callback=CQuotient._callback2&_=1797328663420&_device=other&userId=&cookieId=&emailId=&anchors=id%3A%3A%7C%7Csku%3A%3A%7C%7Ctype%3A%3A%7C%7Calt_id%",
+    "https://e.cquotient.com/recs/bbbf-DE/new-products?callback=CQuotient._callback0&_=1797328663419&_device=other&userId=&cookieId=&emailId=&anchors=id%3A%3A%7C%7Csku%3A%3A%7C%7Ctype%3A%3A%7C%7Calt_id%3A%",
+    "https://e.cquotient.com/recs/bbbf-DE/best-selling-most-veiwed?callback=CQuotient._callback1&_=1797328663419&_device=other&userId=&cookieId=&emailId=&anchors=id%3A%3A%7C%7Csku%3A%3A%7C%7Ctype%3A%3A%7C%"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "POST",
+     "host": "www.birkenstock.com",
+     "path": "/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent",
+     "query": [
+      "ajax",
+      "consent"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent"
+    },
+    {
+     "method": "POST",
+     "host": "www.birkenstock.com",
+     "path": "/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start"
+    },
+    {
+     "method": "GET",
+     "host": "www.birkenstock.com",
+     "path": "/on/demandware.store/Sites-EU-Site/de_DE/Wishlist-GetItems",
+     "query": [
+      "ajax"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/Wishlist-GetItems"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET v1.api.service.cmp.usercentrics.eu/latest/core/mheHIkD5enwm3-",
+    "GET v1.api.service.cmp.usercentrics.eu/latest/1/cmp/de/GDPR/mheHIkD5enwm3-/244.91.468/244.91.468",
+    "GET chatbot-hybrid.bsicrm.arvato-scm.net/v4/client-status",
+    "POST consent-api.service.consent.usercentrics.eu/consent/uw/3"
+   ],
+   "postBodies": [
+    {
+     "url": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3",
+     "body": "{\"action\":\"onInitialPageLoad\",\"analytics\":true,\"controllerId\":\"c00c7328eedbe5fda56f258afbfc1c2cd2ddb8ec919a67dd2d70b0864071fb6a\",\"appVersion\":\"sdk-1.0.0-alpha.0\",\"language\":\"de\",\"settingsId\":\"mheHIkD5enwm3-\",\"settingsVersion\":\"244.91.468\",\"ucString\":\"N4IgbgpgTgzglgewHYgFwEYA0ICucBq08yaIALAHQDMA7BQAwjYDGyALlAgDZfQCSAE1LN69ZjSoAmABwQIAgEYQArADMBAQ2UA2VZOXSNqhaubpmk5gMkDFs5gE50Djdpq2bNegvrTtZehp0Y20N"
+    },
+    {
+     "url": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent?consent=false&ajax=true",
+     "body": "csrf_token=-4fnECRHBs8sguXCaC0WdDtnL9jP_bnCuhEcUshqleSYRHmRPMniTm9I5OR3KEEuPQ6_NFX6aAMSBM7m2mBQqSyn_godkIfQcQ0ofw3KtlzzIpflHXgwLWLTdDvShDfX6D2QqR80PgxpIIlC3gfrJXm1LUoMk3P7w_E333c1rcTuPru0W6M%3D"
+    },
+    {
+     "url": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start",
+     "body": "auid=&scid=aed2d5e7932cf773b436244374&pid0=boston-shearling-suedeleather-0-eva-u_11934&pid1=zermattpremium-smu-suedeleather-0-rubber-u_12347&pid2=boston-shearling-suedeleather-0-eva-u_12329&pid3=lammfellfussbett-footbed-0-0-00-u_11209&pid4=boston-suede-suedeleather-softfootbed-eva-u_46&pid5=napleswrapped-suede-suedeleather-272912-evarubber-u_27&pid6=bsfb-feltwool-wool-0-latex-w_10865&pid7=boston-s"
+    },
+    {
+     "url": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start",
+     "body": "auid=&scid=09bb24057c13d9b40cb4b1ba36&pid0=bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729&pid1=boston-shearling-suedeleather-0-eva-u_491&pid2=amsterdamwrapped-suede-suedeleather-S005650-eva-u_27&pid3=uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795&pid4=boston-suede-suedeleather-softfootbed-eva-u_49&pid5=gizeh-core-birkoflornubuck-0-eva-u_650&pid6=madrid-core-birkoflor-0-ev"
+    }
+   ],
+   "textAtLoad": 1735,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-experimentation-a-b-personalisation",
+   "class": "A",
+   "feature": "experimentation: A/B / personalisation",
+   "role": "experimentation: A/B / personalisation",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.optimizely.com"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-chatbot-hybrid-bsicrm-arvato-scm-",
+   "class": "A",
+   "feature": "unknown third-party host chatbot-hybrid.bsicrm.arvato-scm.net",
+   "hint": "inspect",
+   "evidence": [
+    "chatbot-hybrid.bsicrm.arvato-scm.net"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "a-first-party-api-post-on-demandware-store-sites-eu-site-de-",
+   "class": "A",
+   "feature": "first-party API POST /on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent",
+   "api": {
+    "method": "POST",
+    "path": "/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent"
+   },
+   "hint": "api",
+   "evidence": [
+    "POST /on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent?ajax,consent → 200"
+   ],
+   "pages": [
+    "/de"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 1
+   }
+  },
+  {
+   "id": "a-first-party-api-get-on-demandware-store-sites-eu-site-de-d",
+   "class": "A",
+   "feature": "first-party API GET /on/demandware.store/Sites-EU-Site/de_DE/Wishlist-GetItems",
+   "api": {
+    "method": "GET",
+    "path": "/on/demandware.store/Sites-EU-Site/de_DE/Wishlist-GetItems"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /on/demandware.store/Sites-EU-Site/de_DE/Wishlist-GetItems?ajax → 200"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "cr-client-framework-vue",
+   "class": "CR",
+   "feature": "client framework vue",
+   "hint": "framework",
+   "evidence": [],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "f-form-subscribe-form-origin-on-demandware-store-sites-eu-si",
+   "class": "F",
+   "feature": "form \"subscribe-form\" → origin /on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe (4 fields, tokens: frc-captcha-solution,dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution)",
+   "signature": [
+    "email:dwfrm_emailsubscribe_email",
+    "text:dwfrm_emailsubscribe_firstName",
+    "text:dwfrm_emailsubscribe_lastName",
+    "checkbox:dwfrm_emailsubscribe_agreeToPrivacy"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "email:dwfrm_emailsubscribe_email,text:dwfrm_emailsubscribe_firstName,text:dwfrm_emailsubscribe_lastName,checkbox:dwfrm_emailsubscribe_agreeToPrivacy",
+    "frc-captcha-solution,dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "f-form-subscribe-form-origin-on-demandware-store-sites-eu-si",
+   "class": "F",
+   "feature": "form \"subscribe-form\" → origin /on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe (2 fields, tokens: frc-captcha-solution,dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution)",
+   "signature": [
+    "email:dwfrm_emailsubscribe_email",
+    "checkbox:dwfrm_emailsubscribe_agreeToPrivacy"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "email:dwfrm_emailsubscribe_email,checkbox:dwfrm_emailsubscribe_agreeToPrivacy",
+    "frc-captcha-solution,dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-en-ca-fr-ca-de-at-fr-be-nl-be-de-ch-fr-",
+   "class": "I18N",
+   "feature": "locale variants en-ca,fr-ca,de-at,fr-be,nl-be,de-ch,fr-ch,it-ch,de-de,en-de,da-dk,en-dk,es-es,en-es,en-fi,fr-fr,en-gb,en-gr,en-hr,hu-hu,en-hu,en-ie,it-it,en-it,fr-lu,de-lu,en-lu,nl-nl,en-nl,no-no,en-no,pt-pt,en-pt,sv-se,en-se,pl-pl,en-pl,en-cz,ja-jp,ko-kr,en-ae,ar-ae,en-bh,ar-bh,en-kw,ar-kw,en-qa,ar-qa,en-sa,ar-sa,en-om,ar-om,en-hk,en-my,en-sg,en-ph,en-us",
+   "hint": "locale",
+   "evidence": [],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-div-content-div-fo",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → div:content/div:form",
+   "hint": "chrome-interaction",
+   "evidence": [
+    "Show navigation",
+    "Suche",
+    "https://www.birkenstock.com/de/geschenkideen/"
+   ],
+   "pages": [
+    "/de"
+   ],
+   "reach": {
+    "pages": 40,
+    "of": 1
+   }
+  },
+  {
+   "id": "s-site-search-form-de-suche",
+   "class": "S",
+   "feature": "site search form → /de/suche/",
+   "hint": "search",
+   "evidence": [
+    "search:q"
+   ],
+   "pages": [
+    "/de"
+   ],
+   "reach": {
+    "pages": 0,
+    "of": 1
+   }
+  },
+  {
+   "id": "t-consent-usercentrics",
+   "class": "T",
+   "feature": "consent: Usercentrics",
+   "role": "consent: Usercentrics",
+   "hint": "tags",
+   "evidence": [
+    "web.cmp.usercentrics.eu",
+    "v1.api.service.cmp.usercentrics.eu",
+    "app.usercentrics.eu",
+    "uct.service.usercentrics.eu",
+    "consent-api.service.consent.usercentrics.eu"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-cquotient-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn.cquotient.com",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.cquotient.com"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "t-social-proof-reviews-widget",
+   "class": "T",
+   "feature": "social proof: reviews widget",
+   "role": "social proof: reviews widget",
+   "hint": "tags",
+   "evidence": [
+    "cdn-widgetsrepository.yotpo.com"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-js-monitor-azure-com",
+   "class": "T",
+   "feature": "unknown third-party host js.monitor.azure.com",
+   "hint": "inspect",
+   "evidence": [
+    "js.monitor.azure.com"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-e-cquotient-com",
+   "class": "T",
+   "feature": "unknown third-party host e.cquotient.com",
+   "hint": "inspect",
+   "evidence": [
+    "e.cquotient.com"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "main"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://www.birkenstock.com/de/login/",
+    "https://www.birkenstock.com/de/login/?register=true",
+    "https://www.birkenstock.com/de/accessoires/"
+   ],
+   "pages": [
+    "/de"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-1",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 1)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/de"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 1,
+  "of": 1,
+  "endpoints": {
+   "GET v1.api.service.cmp.usercentrics.eu/latest/core/mheHIkD5enwm3-": 1,
+   "GET v1.api.service.cmp.usercentrics.eu/latest/{n}/cmp/de/GDPR/mheHIkD5enwm3-/244.91.468/244.91.468": 1,
+   "GET chatbot-hybrid.bsicrm.arvato-scm.net/v4/client-status": 1,
+   "POST www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent": 1,
+   "POST www.google.com/ccm/collect": 1,
+   "POST ad.doubleclick.net/ccm/s/collect": 1,
+   "POST consent-api.service.consent.usercentrics.eu/consent/uw/{n}": 1,
+   "GET ct.pinterest.com/user/": 1,
+   "POST www.birkenstock.com/c4b7a1f9e2/g/collect": 1,
+   "GET ct.pinterest.com/v3/": 1,
+   "POST www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start": 1,
+   "GET a6.pinterest.com/pcv/v1/": 1,
+   "POST c.az.contentsquare.net/pageview": 1,
+   "GET c.az.contentsquare.net/pageEvent": 1,
+   "GET c.az.contentsquare.net/dvar": 1,
+   "HEAD js.smct.io/csp/csp.js": 1,
+   "POST eu.logx.optimizely.com/v1/events": 1,
+   "POST k-eu1.az.contentsquare.net/v2/recording": 1,
+   "POST cognito-identity.eu-west-1.amazonaws.com/": 1,
+   "GET app.helpmechoose.ai/api/live-urls/hmc": 1,
+   "POST firehose.eu-west-1.amazonaws.com/": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 1,
+  "triggerPages": {
+   "aria-haspopup": 40
+  }
+ }
+}

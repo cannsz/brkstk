@@ -1,0 +1,93 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-15T11:10:30.145Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-15T12:35:33.758Z",
+  "blocks": [
+    {
+      "id": "cards",
+      "label": "cards",
+      "kind": "module",
+      "signature": "module:cards",
+      "source": null,
+      "usedByTemplates": [
+        "de"
+      ],
+      "usedByPages": [
+        "de"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "cards",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T12:35:33.681Z"
+      }
+    },
+    {
+      "id": "hero",
+      "label": "hero",
+      "kind": "module",
+      "signature": "module:hero",
+      "source": null,
+      "usedByTemplates": [
+        "de"
+      ],
+      "usedByPages": [
+        "de"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "hero",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T12:35:33.644Z"
+      }
+    },
+    {
+      "id": "product-rail",
+      "label": "product-rail",
+      "kind": "module",
+      "signature": "module:product-rail",
+      "source": null,
+      "usedByTemplates": [
+        "de"
+      ],
+      "usedByPages": [
+        "de"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "product-rail",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T12:35:33.719Z"
+      }
+    },
+    {
+      "id": "seo-text",
+      "label": "seo-text",
+      "kind": "module",
+      "signature": "module:seo-text",
+      "source": null,
+      "usedByTemplates": [
+        "de"
+      ],
+      "usedByPages": [
+        "de"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "seo-text",
+        "blockPath": null,
+        "convertedAt": "2026-12-15T12:35:33.758Z"
+      }
+    }
+  ]
+}

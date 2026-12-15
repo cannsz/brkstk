@@ -1,0 +1,2378 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/de-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/de-1440/live-snapshot.json (frozen 2026-12-15T10:22:51.371Z) — no live navigation; proto-full.png = stardust/replica/gates/de-1440/baseline.png
+
+build red flags (advisory): 
+  • IMAGE DID NOT LOAD: 151181-1e6495.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 660461-b7ec12.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1028327-9645b6.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1030789-c0d23b.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1031507-7e0899.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 951301-ebe2ad.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1029672-7b81ed.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1024721-8dce99.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 860131-d71a0e.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1021318-e83e19.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1009542-3186f3.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1031605-edc4ae.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1032242-77d5f3.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1033333-fa916a.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1028289-2773aa.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1032808-ea678f.jpg rendered 263x263 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1032637-035475.jpg rendered 263x263 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1032920-7086cb.jpg rendered 263x263 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1017499-7a2e2e.jpg rendered 263x263 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1033333-fa916a.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 43691-4065b6.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: 1024721-8dce99.jpg rendered 317x317 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 6221,
+  "textLen": 4083,
+  "images": [
+   {
+    "src": "560771.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1029617.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1028287.jpg",
+    "natural": "2000x2000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1030808.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1017723.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1014932.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "951303.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "40391.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "43753.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "boston-taupe.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "naple-habana.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "utti-dark-tea.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bend-white.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "zermatt-anthracite.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arizona-taupe.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "madrid-mocca.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gizeh-mocca.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tokio-taupe.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "kyoto-black.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "zurich-taupe.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Highwood_200x200.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Milano_200x200.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "london-habana.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lutry-taupe.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "boston-shearling.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1025957.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1025975.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1026010.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1018228.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "1020921.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "582634.jpg?sw=240&sh=240&sm=fit&q=65",
+    "natural": "240x240",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "models-super-birki.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "models-arizona-pro.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "models-boston-pro.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "models-tokio-pro.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "models-kay.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "models-qs700.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "models-qo.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "models-qs.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-de.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tokio-shearling-desktop.jpg?format=webp&width=1600&quality=80",
+    "natural": "1440x612",
+    "rendered": "1440x613",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "winter-women-1-1.jpg?format=webp&width=400&quality=80",
+    "natural": "360x360",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "men-highwood-1-1.jpg?format=webp&width=400&quality=80",
+    "natural": "360x360",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shearling-sandals-1-1.jpg?format=webp&width=400&quality=80",
+    "natural": "360x360",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "chelsea-boot.jpg?format=webp&width=400&quality=80",
+    "natural": "360x360",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032440.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032620.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1033166.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1015079.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "560771.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1029675.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1022732.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "660471.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "151181.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "660461.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1028327.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1030789.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1031507.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "951301.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1029672.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1024721.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1001140.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "860131.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1021318.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1009542.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1031605.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032242.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1033333.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1028289.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lss-boston-desktop.jpg?format=webp&width=1600&quality=80",
+    "natural": "1440x450",
+    "rendered": "1440x450",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gifting-arizona-silver.jpg?format=webp&width=768&quality=80",
+    "natural": "719x719",
+    "rendered": "676x676",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "maria-1-1.jpg?format=webp&width=768&quality=80",
+    "natural": "719x719",
+    "rendered": "676x676",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homeshoes-1-1.jpg?format=webp&width=768&quality=80",
+    "natural": "719x719",
+    "rendered": "676x676",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "women-clp-1-1-winter.jpg?format=webp&width=768&quality=80",
+    "natural": "719x719",
+    "rendered": "676x676",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "boston-shearling-desktop.jpg?format=webp&width=1280&quality=80",
+    "natural": "1189x891",
+    "rendered": "692x518",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1033166.jpg?sw=300",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032644.jpg?sw=300",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032620.jpg?sw=300",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032121.jpg?sw=300",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1030263.jpg?sw=300",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032808.jpg?sw=300",
+    "natural": "0x0",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "1032637.jpg?sw=300",
+    "natural": "0x0",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "1032920.jpg?sw=300",
+    "natural": "0x0",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "1017499.jpg?sw=300",
+    "natural": "0x0",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "1031485.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1001140.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032516.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032796.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "660471.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "43751.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "40391.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1033333.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "43691.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1024721.jpg?sw=490&sh=490&sm=fit&q=65",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shearling-lutry-1-1.jpg?format=webp&width=400&quality=80",
+    "natural": "360x360",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fitting.room.junkie_2026-10-31_4367324397.jpg?format=webp&width=400&quality=80",
+    "natural": "360x360",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1774-9-banner-candems-ml.jpg?format=webp&width=400&quality=80",
+    "natural": "360x360",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arizona-thyme.jpg?format=webp&width=400&quality=80",
+    "natural": "360x360",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nl-flyin-teaser.png",
+    "natural": "408x686",
+    "rendered": "408x686",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "newsletter-auto-header-image.jpg",
+    "natural": "1600x681",
+    "rendered": "480x204",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-de.svg",
+    "natural": "32x22",
+    "rendered": "24x17",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "customer_service.svg",
+    "natural": "72x72",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "WEIHNACHTS-COUNTDOWN",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "NACH KATEGORIE SHOPPEN",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "NUR FÜR DICH AUSGEWÄHLT",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Zermatt Premium Shearling",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ersatzfußbett Lammfell Zermatt /",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Naples Wrapped",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ersatzfußbett Shearling",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Tokio Shearling",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Naples Wrapped",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Zermatt Premium",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Naples Wrapped",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Soft Footbed",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "LAST SEASONS",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "MUST-HAVES DER SAISON",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DIE ZEIT DES SCHENKENS IST DA",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "BÜROLOOKS",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "KOMFORT, DER BLEIBT",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "NEUE WINTERKOLLEKTION",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "MEMBER EXCLUSIVES",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "UNSERE BESTSELLER",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Amsterdam Wrapped",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uppsala Mid",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Gizeh",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Madrid",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Gizeh",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "INSPIRATION & NEUHEITEN",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LAMMFELL",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "SHOP THE LOOK",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "1774",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "THYME",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "BIRKENSTOCK - HOCHWERTIGE SCHUHE",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "18px",
+    "family": "Geist",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Back to top",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Über BIRKENSTOCK",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "Wissenswertes",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "Service & Hilfe",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "Rechtliches",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "Geschenkgutschein",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "JETZT SHOPPEN",
+    "color": "rgb(0, 0, 0)"
+   },
+   {
+    "text": "MEMBER WERDEN",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "left": -6387
+   },
+   {
+    "tag": "p",
+    "text": "Veloursleder",
+    "left": -6387
+   },
+   {
+    "tag": "p",
+    "text": "Dark Tea",
+    "left": -6387
+   },
+   {
+    "tag": "h3",
+    "text": "Zermatt Premium Shearling",
+    "left": -6062
+   },
+   {
+    "tag": "p",
+    "text": "Veloursleder",
+    "left": -6062
+   },
+   {
+    "tag": "p",
+    "text": "Lavender Sky",
+    "left": -6062
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "left": -5737
+   },
+   {
+    "tag": "p",
+    "text": "Veloursleder",
+    "left": -5737
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "component-hero",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "component-heading",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "b-carousel-header",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "b-carousel-track",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "component-hero",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "component-heading",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "component-distribution-block__content",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "component-distribution-block__content",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "component-image-product-slider__container",
+    "width": 1400,
+    "left": 40
+   },
+   {
+    "sel": "b-carousel-header",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "b-carousel-track",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "component-heading",
+    "width": 1360,
+    "left": 40
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 6219,
+  "textLen": 4056,
+  "images": [
+   {
+    "src": "tokio-shearling-desktop-7d4965.jpg",
+    "natural": "1600x681",
+    "rendered": "1440x613",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "winter-women-1-1-926c82.jpg",
+    "natural": "400x400",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "men-highwood-1-1-4e8911.jpg",
+    "natural": "400x400",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shearling-sandals-1-1-d4cf52.jpg",
+    "natural": "400x400",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "chelsea-boot-ac4399.jpg",
+    "natural": "400x400",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032440-0722f7.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032620-79126d.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1033166-870c60.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1015079-01c5f7.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "560771-516dc7.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1029675-ea3b15.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1022732-c84a6d.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "660471-4acf10.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "151181-1e6495.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "660461-b7ec12.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1028327-9645b6.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1030789-c0d23b.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1031507-7e0899.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "951301-ebe2ad.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1029672-7b81ed.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1024721-8dce99.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1001140-c22556.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "860131-d71a0e.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1021318-e83e19.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1009542-3186f3.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1031605-edc4ae.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1032242-77d5f3.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1033333-fa916a.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1028289-2773aa.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "lss-boston-desktop-6e23a8.jpg",
+    "natural": "1600x500",
+    "rendered": "1440x450",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gifting-arizona-silver-4a3b08.jpg",
+    "natural": "768x768",
+    "rendered": "676x676",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "maria-1-1-5df5fb.jpg",
+    "natural": "768x768",
+    "rendered": "676x676",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homeshoes-1-1-2f5436.jpg",
+    "natural": "768x768",
+    "rendered": "676x676",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "women-clp-1-1-winter-1d9e1f.jpg",
+    "natural": "768x768",
+    "rendered": "676x676",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "boston-shearling-desktop-275bed.jpg",
+    "natural": "1280x959",
+    "rendered": "692x518",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1033166-f60bd4.jpg",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032644-bcf305.jpg",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032620-1668b4.jpg",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032121-022194.jpg",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1030263-acd424.jpg",
+    "natural": "2000x2000",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032808-ea678f.jpg",
+    "natural": "0x0",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "1032637-035475.jpg",
+    "natural": "0x0",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "1032920-7086cb.jpg",
+    "natural": "0x0",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "1017499-7a2e2e.jpg",
+    "natural": "0x0",
+    "rendered": "263x263",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "1031485-ddff11.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1001140-c22556.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032516-d991fb.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1032796-992478.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "660471-4acf10.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "43751-85eaae.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "40391-97ae12.jpg",
+    "natural": "490x490",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1033333-fa916a.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "43691-4065b6.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "1024721-8dce99.jpg",
+    "natural": "0x0",
+    "rendered": "317x317",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "shearling-lutry-1-1-3f6690.jpg",
+    "natural": "400x400",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fitting.room.junkie_2026-10-31_4367324397-2132ad.jpg",
+    "natural": "400x400",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1774-9-banner-candems-ml-a6daeb.jpg",
+    "natural": "400x400",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arizona-thyme-22dbd2.jpg",
+    "natural": "400x400",
+    "rendered": "334x334",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag-de-8a4082.svg",
+    "natural": "32x22",
+    "rendered": "24x17",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "WEIHNACHTS-COUNTDOWN",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "NACH KATEGORIE SHOPPEN",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "NUR FÜR DICH AUSGEWÄHLT",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Zermatt Premium Shearling",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ersatzfußbett Lammfell Zermatt /",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Naples Wrapped",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ersatzfußbett Shearling",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Tokio Shearling",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Naples Wrapped",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Zermatt Premium",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Naples Wrapped",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Soft Footbed",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "LAST SEASONS",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "MUST-HAVES DER SAISON",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DIE ZEIT DES SCHENKENS IST DA",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "BÜROLOOKS",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "KOMFORT, DER BLEIBT",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "NEUE WINTERKOLLEKTION",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "MEMBER EXCLUSIVES",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "UNSERE BESTSELLER",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Lammfell",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Amsterdam Wrapped",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uppsala Mid",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston Weichbettung",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Gizeh",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Madrid",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arizona",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Gizeh",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Boston",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "16px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "INSPIRATION & NEUHEITEN",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "40px",
+    "family": "Birkentype",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LAMMFELL",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "SHOP THE LOOK",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "1774",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "THYME",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "20px",
+    "family": "Geist",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "BIRKENSTOCK - HOCHWERTIGE SCHUHE",
+    "color": "rgb(40, 39, 39)",
+    "fontSize": "18px",
+    "family": "Geist",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Über BIRKENSTOCK",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "Wissenswertes",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "Service & Hilfe",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "Rechtliches",
+    "color": "rgb(40, 39, 39)"
+   },
+   {
+    "text": "Geschenkgutschein",
+    "color": "rgb(40, 39, 39)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "cards__heading",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "rail__header",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "rail__track",
+    "width": 1400,
+    "left": 40
+   },
+   {
+    "sel": "hero",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "cards__heading",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cards__grid",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cards__grid",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "spot",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "rail__header",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "rail__track",
+    "width": 1400,
+    "left": 40
+   },
+   {
+    "sel": "cards__heading",
+    "width": 1360,
+    "left": 40
+   }
+  ]
+ }
+}

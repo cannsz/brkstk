@@ -1,0 +1,377 @@
+{
+  "a": "stardust/replica/gates/all-1440/de/origin.png",
+  "b": "stardust/replica/gates/all-1440/de/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7309,
+    "mode": "overlap"
+  },
+  "heightDelta": -2,
+  "differingPixels": 97460,
+  "pct": 0.93,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 4.35,
+  "textBoxes": 187,
+  "textPixels": 687145,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7309,
+      "pct": 2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.22,
+    "differingPixels": 23125,
+    "compared": {
+      "width": 1440,
+      "height": 7313,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4251,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6079,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 6321,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6940,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 7189,
+        "shift": -1,
+        "cumulative": 1
+      },
+      {
+        "y": 7309,
+        "shift": 1,
+        "cumulative": 2
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 6,
+    "insertedRows": 4,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.4,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.7,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7309,
+        "pct": 1.3,
+        "unaligned": 2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 73,
+    "totalShift": 6,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ed40dc10--aemcoder.aem.live/de",
+    "key": {
+      "v": 3,
+      "build": "https://main--ed40dc10--aemcoder.aem.live/de",
+      "source": "https://www.birkenstock.com/de",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "2c60eddf2518d92d",
+      "reference": "9181a314530b3d41",
+      "archetype": "07b85a931312b48e",
+      "captures": "2043e1186884dca8",
+      "instruments": "28756eba34a3d235",
+      "page content": "2453285d558234d7",
+      "shared code": "b7f65a67474402c9",
+      "block cards": "bfe2f6ba01c9b466",
+      "block hero": "c1e30188890ffa8b",
+      "block product-rail": "e3560df6f6e675dc",
+      "block seo-text": "4865796f26a31ecc"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 8,
+          "offPage": 225,
+          "textNodes": 321,
+          "controls": 198,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.rail-track",
+            "path": "div.product-rail.block > div.rail-track > div.tile > a.tile-image",
+            "text": "",
+            "cutMin": 216,
+            "cutMax": 216
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.rail-track",
+            "path": "div.tile > div.tile-title > h3#boston-weichbettung > a",
+            "text": "boston weichbettung",
+            "cutMin": 216,
+            "cutMax": 216
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.rail-track",
+            "path": "div.tile > div.tile-title > h3#boston-weichbettung > a",
+            "text": "boston weichbettung",
+            "cutMin": 65,
+            "cutMax": 65
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.spot-track",
+            "path": "div.spot-track > div.spot-list > div.spot-slide > a.pcard",
+            "text": "zermatt premium shearlingvelourslederlavender sky180,00 €",
+            "cutMin": 129,
+            "cutMax": 129
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.spot-track",
+            "path": "a.pcard > div.pcard-details > div.pcard-headline > p",
+            "text": "zermatt premium shearling",
+            "cutMin": 74,
+            "cutMax": 74
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 8,
+          "offPage": 224,
+          "textNodes": 322,
+          "controls": 201,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-15T12:49:50.932Z"
+  }
+}
