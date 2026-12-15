@@ -1,0 +1,18 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.birkenstock.com/de
+  other    1 capped box(es) outside the section tier (in the JSON) — e.g. 1920px #page-body > div.l-header-bottom_promo > div.b-hero_carousel.m-initialized
+  modules  8 sections: capped 1920 ×6 · full-bleed ×2
+  contentMaxWidth 1920px (module) · shellMaxWidth fluid · root #maincontent > main.l-hp
+build  http://localhost:8791/de-proposed.html
+  modules  6 sections: capped 1920 ×6 · full-bleed ×0
+  contentMaxWidth 1920px (module) · shellMaxWidth fluid · root #maincontent
+rows
+  ✓ content cap: live 1920px = build 1920px (±20, shared module cap)
+  ⚠ sections: live 8 vs build 6 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/8: 1920px = 1920px
+  ✓ module 2/8: 1920px = 1920px
+  ✓ module 3/8: 1920px = 1920px
+  ✓ module 4/8: 1920px = 1920px
+  ✓ module 5/8: 1920px = 1920px
+  ✓ module 6/8: 1920px = 1920px
+cap-probe: PASS at 2560 — 0 of 8 rows failed (evidence stardust/replica/gates/de-2560/cap-iter.json)

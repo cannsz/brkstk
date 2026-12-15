@@ -1,0 +1,184 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-15T13:10:18Z",
+    "stardustVersion": "0.56.4"
+  },
+  "site": {
+    "originUrl": "https://www.birkenstock.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-15T09:55:24.753Z",
+    "pageCap": 1,
+    "totalDiscovered": 1,
+    "crawled": 1
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-15T09:55:55.902Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "de",
+      "url": "https://www.birkenstock.com/de",
+      "title": "Sandalen, Schuhe & Clogs | BIRKENSTOCK Deutschland",
+      "type": "home",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T09:55:24.753Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-15T11:08:19Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T11:08:19Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-15T13:10:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de.json",
+      "prototypePath": "stardust/prototypes/de-proposed.html",
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-15T11:10:02Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/de",
+        "outputPath": "de/index.html",
+        "slug": "de",
+        "outputPathDefault": "trailing-slash"
+      }
+    ],
+    "totalAssetsBundled": 97,
+    "bundledAssets": [
+      "de-proposed.css",
+      "de-proposed.js",
+      "favicon.png",
+      "fonts/Birkentype-Regular.woff2",
+      "fonts/Geist-Light.woff2",
+      "fonts/Geist-Medium.woff2",
+      "fonts/Geist-SemiBold.woff2",
+      "media/01c5f7/1015079.jpg",
+      "media/022194/1032121.jpg",
+      "media/0343ca/tokio-shearling-mobile.jpg",
+      "media/035475/1032637.jpg",
+      "media/0722f7/1032440.jpg",
+      "media/0e22f1/1032796.jpg",
+      "media/0eff00/gifting-arizona-silver.jpg",
+      "media/0f51ba/1025975.jpg",
+      "media/1668b4/1032620.jpg",
+      "media/198d30/582634.jpg",
+      "media/1d6546/nl-flyin-teaser.png",
+      "media/1d9e1f/women-clp-1-1-winter.jpg",
+      "media/1e6495/151181.jpg",
+      "media/1ecc51/boston-shearling-mobile.jpg",
+      "media/20a86f/1032440.jpg",
+      "media/2132ad/fitting.room.junkie_2026-10-31_4367324397.jpg",
+      "media/21ad1e/1014932.jpg",
+      "media/22dbd2/arizona-thyme.jpg",
+      "media/24137d/40391.jpg",
+      "media/26271b/minus.svg",
+      "media/275bed/boston-shearling-desktop.jpg",
+      "media/2773aa/1028289.jpg",
+      "media/28e3ee/footer-icons.svg",
+      "media/2ae267/1018228.jpg",
+      "media/2dc152/1015079.jpg",
+      "media/2f5436/homeshoes-1-1.jpg",
+      "media/311d1e/1020921.jpg",
+      "media/3186f3/1009542.jpg",
+      "media/3f6690/shearling-lutry-1-1.jpg",
+      "media/4065b6/43691.jpg",
+      "media/42c6f4/1030808.jpg",
+      "media/49c76b/560771.jpg",
+      "media/4a3b08/gifting-arizona-silver.jpg",
+      "media/4acf10/660471.jpg",
+      "media/4e8911/men-highwood-1-1.jpg",
+      "media/516dc7/560771.jpg",
+      "media/5df5fb/maria-1-1.jpg",
+      "media/5f9824/951303.jpg",
+      "media/690a46/1028287.jpg",
+      "media/6e23a8/lss-boston-desktop.jpg",
+      "media/7086cb/1032920.jpg",
+      "media/7454d3/maria-1-1.jpg",
+      "media/77d5f3/1032242.jpg",
+      "media/79126d/1032620.jpg",
+      "media/7a2e2e/1017499.jpg",
+      "media/7b81ed/1029672.jpg",
+      "media/7d4965/tokio-shearling-desktop.jpg",
+      "media/7e0899/1031507.jpg",
+      "media/824efc/1029617.jpg",
+      "media/8486d8/women-clp-1-1-winter.jpg",
+      "media/85eaae/43751.jpg",
+      "media/870c60/1033166.jpg",
+      "media/871b54/1031485.jpg",
+      "media/8a4082/flag-de.svg",
+      "media/8dce99/1024721.jpg",
+      "media/926c82/winter-women-1-1.jpg",
+      "media/9645b6/1028327.jpg",
+      "media/97ae12/40391.jpg",
+      "media/992478/1032796.jpg",
+      "media/9df6b1/1017723.jpg",
+      "media/a6daeb/1774-9-banner-candems-ml.jpg",
+      "media/aaf913/ls-boston-2-mobile.jpg",
+      "media/ac4399/chelsea-boot.jpg",
+      "media/acd424/1030263.jpg",
+      "media/b7ec12/660461.jpg",
+      "media/b86d38/plus.svg",
+      "media/ba40eb/homeshoes-1-1.jpg",
+      "media/bb6ff6/43753.jpg",
+      "media/bcf305/1032644.jpg",
+      "media/c0d23b/1030789.jpg",
+      "media/c22556/1001140.jpg",
+      "media/c3ef3a/newsletter-auto-header-image.jpg",
+      "media/c46b95/1033166.jpg",
+      "media/c6994e/1025957.jpg",
+      "media/c84a6d/1022732.jpg",
+      "media/c8a005/1032516.jpg",
+      "media/d3370a/1001140.jpg",
+      "media/d4cf52/shearling-sandals-1-1.jpg",
+      "media/d71a0e/860131.jpg",
+      "media/d991fb/1032516.jpg",
+      "media/da00a6/1032620.jpg",
+      "media/ddff11/1031485.jpg",
+      "media/e83e19/1021318.jpg",
+      "media/ea3b15/1029675.jpg",
+      "media/ea678f/1032808.jpg",
+      "media/ea6816/1026010.jpg",
+      "media/ebe2ad/951301.jpg",
+      "media/edc4ae/1031605.jpg",
+      "media/f60bd4/1033166.jpg",
+      "media/fa916a/1033333.jpg"
+    ],
+    "pages": [
+      {
+        "slug": "de",
+        "file": "stardust/migrated/de/index.html",
+        "assetsBundled": 97
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-15T11:10:02Z",
+      "rendered": [
+        "de"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

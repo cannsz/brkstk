@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-15T13:09:57.058Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.birkenstock.com/de",
+    "liveHost": "main--ed40dc10--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 2,
+    "prototyped": 2,
+    "deployed": 2,
+    "optimised": 0
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 2,
+    "optimised": 0
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "stage": "deployed",
+      "templateId": "de",
+      "isTemplate": false,
+      "openFindings": 3
+    },
+    {
+      "slug": "de",
+      "path": "/de",
+      "stage": "deployed",
+      "templateId": "de",
+      "isTemplate": true,
+      "openFindings": 3
+    }
+  ],
+  "templates": [
+    {
+      "id": "de",
+      "archetype": "de",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 2,
+        "optimised": 0
+      }
+    }
+  ],
+  "blocks": {
+    "total": 4,
+    "converted": 4
+  },
+  "quality": {
+    "overall": 83,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": null,
+      "content-conversion": null,
+      "ai-search": 80,
+      "cross-page": 86
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 3,
+      "P3": 1
+    },
+    "history": [
+      83
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "platform-migration": 2,
+      "design-pass": 2
+    },
+    "byAutofix": {
+      "pending": 3
+    }
+  }
+}

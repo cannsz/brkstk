@@ -1,0 +1,2161 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-15T09:55:24.753Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "de",
+  "url": "https://www.birkenstock.com/de",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-15T09:55:24.753Z",
+  "finalUrl": "https://www.birkenstock.com/de",
+  "title": "Sandalen, Schuhe & Clogs | BIRKENSTOCK Deutschland",
+  "description": "Entdecke BIRKENSTOCK Sandalen, Schuhe & Clogs in Deutschland. Zeitloses Design, unvergleichlicher Komfort und höchste Qualität. Jetzt im offiziellen Online-Shop einkaufen.",
+  "og": {
+    "title": "Sandalen, Schuhe & Clogs | BIRKENSTOCK Deutschland",
+    "description": "Entdecken Sie BIRKENSTOCK Sandalen, Schuhe & Clogs in Deutschland. Zeitloses Design, unvergleichlicher Komfort und höchste Qualität. Jetzt im offiziellen Online-Shop einkaufen.",
+    "image": "https://www.birkenstock.com/on/demandware.static/-/Library-Sites-birkenstock-emea/default/dwb40da7cd/images/hp/og-image.png",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "WEIHNACHTS-COUNTDOWN"
+    },
+    {
+      "tag": "h2",
+      "text": "NACH KATEGORIE SHOPPEN"
+    },
+    {
+      "tag": "h2",
+      "text": "NUR FÜR DICH AUSGEWÄHLT"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Lammfell"
+    },
+    {
+      "tag": "h3",
+      "text": "Zermatt Premium Shearling"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Lammfell"
+    },
+    {
+      "tag": "h3",
+      "text": "Ersatzfußbett Lammfell Zermatt / Andermatt"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Weichbettung"
+    },
+    {
+      "tag": "h3",
+      "text": "Naples Wrapped"
+    },
+    {
+      "tag": "h3",
+      "text": "Ersatzfußbett Shearling"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Weichbettung"
+    },
+    {
+      "tag": "h3",
+      "text": "Arizona"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Weichbettung"
+    },
+    {
+      "tag": "h3",
+      "text": "Tokio Shearling"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Weichbettung"
+    },
+    {
+      "tag": "h3",
+      "text": "Arizona"
+    },
+    {
+      "tag": "h3",
+      "text": "Arizona Weichbettung"
+    },
+    {
+      "tag": "h3",
+      "text": "Naples Wrapped"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Lammfell"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston"
+    },
+    {
+      "tag": "h3",
+      "text": "Zermatt Premium"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Weichbettung"
+    },
+    {
+      "tag": "h3",
+      "text": "Naples Wrapped"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Soft Footbed"
+    },
+    {
+      "tag": "h3",
+      "text": "Arizona"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Lammfell"
+    },
+    {
+      "tag": "h2",
+      "text": "LAST SEASONS"
+    },
+    {
+      "tag": "h2",
+      "text": "MUST-HAVES DER SAISON"
+    },
+    {
+      "tag": "h3",
+      "text": "DIE ZEIT DES SCHENKENS IST DA"
+    },
+    {
+      "tag": "h3",
+      "text": "BÜROLOOKS"
+    },
+    {
+      "tag": "h3",
+      "text": "KOMFORT, DER BLEIBT"
+    },
+    {
+      "tag": "h3",
+      "text": "NEUE WINTERKOLLEKTION"
+    },
+    {
+      "tag": "h2",
+      "text": "MEMBER EXCLUSIVES"
+    },
+    {
+      "tag": "h2",
+      "text": "UNSERE BESTSELLER"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Lammfell"
+    },
+    {
+      "tag": "h3",
+      "text": "Amsterdam Wrapped"
+    },
+    {
+      "tag": "h3",
+      "text": "Uppsala Mid"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston Weichbettung"
+    },
+    {
+      "tag": "h3",
+      "text": "Gizeh"
+    },
+    {
+      "tag": "h3",
+      "text": "Madrid"
+    },
+    {
+      "tag": "h3",
+      "text": "Arizona"
+    },
+    {
+      "tag": "h3",
+      "text": "Gizeh"
+    },
+    {
+      "tag": "h3",
+      "text": "Boston"
+    },
+    {
+      "tag": "h2",
+      "text": "INSPIRATION & NEUHEITEN"
+    },
+    {
+      "tag": "h3",
+      "text": "LAMMFELL"
+    },
+    {
+      "tag": "h3",
+      "text": "SHOP THE LOOK"
+    },
+    {
+      "tag": "h3",
+      "text": "1774"
+    },
+    {
+      "tag": "h3",
+      "text": "THYME"
+    },
+    {
+      "tag": "h1",
+      "text": "BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE KOMFORT UND DESIGN VEREINEN"
+    },
+    {
+      "tag": "h4",
+      "text": "Erhalte €10 Rabatt auf deinen nächsten Einkauf."
+    },
+    {
+      "tag": "h3",
+      "text": "Newsletter"
+    },
+    {
+      "tag": "h2",
+      "text": "Filiale finden"
+    },
+    {
+      "tag": "h2",
+      "text": "Zahlungsmethoden¹"
+    },
+    {
+      "tag": "h2",
+      "text": "Versand mit"
+    },
+    {
+      "tag": "h3",
+      "text": "Über BIRKENSTOCK Über BIRKENSTOCK"
+    },
+    {
+      "tag": "h3",
+      "text": "Wissenswertes Wissenswertes"
+    },
+    {
+      "tag": "h3",
+      "text": "Service & Hilfe Service & Hilfe"
+    },
+    {
+      "tag": "h3",
+      "text": "Rechtliches Rechtliches"
+    },
+    {
+      "tag": "h3",
+      "text": "Geschenkgutschein Geschenkgutschein"
+    },
+    {
+      "tag": "h3",
+      "text": "BIRKENSTOCK folgen auf"
+    }
+  ],
+  "body": [
+    "–20 % mit dem Code XMAS20 ²",
+    "Veloursleder",
+    "Dark Tea",
+    "Veloursleder",
+    "Lavender Sky",
+    "Veloursleder",
+    "Velvet Gray",
+    "Wolle",
+    "Weiß",
+    "Veloursleder",
+    "Taupe",
+    "Veloursleder",
+    "Taupe",
+    "Wolle",
+    "Sandshell/Creme",
+    "Veloursleder",
+    "Schwarz",
+    "Birko-Flor Nubuk",
+    "Mocca",
+    "Veloursleder",
+    "Mocca",
+    "Veloursleder",
+    "Taupe",
+    "Veloursleder",
+    "Oyster Tonal",
+    "Synthetik",
+    "SYN Leo Grey Taupe",
+    "Veloursleder",
+    "Taupe",
+    "Veloursleder",
+    "Concrete Gray",
+    "Veloursleder",
+    "Thyme",
+    "Veloursleder",
+    "Mink",
+    "Naturleder Geölt",
+    "Habana",
+    "Veloursleder",
+    "Gray Taupe",
+    "Veloursleder",
+    "Mink",
+    "Veloursleder",
+    "Carafe",
+    "Veloursleder",
+    "Concrete Gray",
+    "Birko-Flor",
+    "Dunkelbraun",
+    "Veloursleder",
+    "Taupe",
+    "Bis zu 30 % Rabatt. Nur für Member.",
+    "Mach dieses Weihnachtsfest unvergesslich.",
+    "Für mehr Gelassenheit. Und Halt.",
+    "Anziehen. Zu Hause fühlen.",
+    "Stark im Stil. Stark im Alltag.",
+    "Veloursleder",
+    "Charcoal",
+    "Veloursleder",
+    "Mink",
+    "Veloursleder",
+    "Taupe",
+    "Naturleder",
+    "Carafe",
+    "Veloursleder",
+    "Schwarz",
+    "Birko-Flor Nubuk",
+    "Mocca",
+    "Birko-Flor",
+    "Dunkelbraun",
+    "Birko-Flor",
+    "Dunkelbraun",
+    "Birko-Flor",
+    "Schwarz",
+    "Veloursleder",
+    "Thyme",
+    "Melde dich an und erhalte jede Woche spannende Neuigkeiten und erfahre vor allen anderen von unseren neuesten Kollektionen."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Weiter zum Inhalt",
+      "href": "#maincontent"
+    },
+    {
+      "label": "Weiter zum Fußtext",
+      "href": "#footercontent"
+    },
+    {
+      "label": "Suche",
+      "href": null
+    },
+    {
+      "label": "Stores Stores",
+      "href": "https://www.birkenstock.com/de/storelocator/"
+    },
+    {
+      "label": "Anmelden Anmelden",
+      "href": "https://www.birkenstock.com/de/login/"
+    },
+    {
+      "label": "Wunschliste Wunschliste <span aria-hidden=\"true\" class=\"{{#hasItems}}b-minicart_icon-qty{{/hasItems}}\" data-qty=\"{{qty}}\" data-ref=\"wishlistQty\" data-tau=\"header_wishlist_icon_qty\"> {{#hasItems}}{{qty}}{{/hasItems}} </span>",
+      "href": "https://www.birkenstock.com/de/wishlist/"
+    },
+    {
+      "label": "Warenkorb Warenkorb",
+      "href": "https://www.birkenstock.com/de/warenkorb/"
+    },
+    {
+      "label": "Geschenkideen",
+      "href": "/de/geschenkideen/"
+    },
+    {
+      "label": "Neu",
+      "href": "https://www.birkenstock.com/de/neue-kollektion/"
+    },
+    {
+      "label": "Damen",
+      "href": "/de/damen/"
+    },
+    {
+      "label": "Herren",
+      "href": "/de/herren/"
+    },
+    {
+      "label": "Kinder",
+      "href": "/de/kinder/"
+    },
+    {
+      "label": "Last Seasons",
+      "href": "/de/last-seasons/"
+    },
+    {
+      "label": "Berufe",
+      "href": "/de/professional/"
+    },
+    {
+      "label": "Care Essentials",
+      "href": "/de/care-essentials/"
+    },
+    {
+      "label": "1774",
+      "href": "/de/1774/"
+    },
+    {
+      "label": "Journal",
+      "href": "/de/journal/"
+    },
+    {
+      "label": "60-Tage-Rückgaberecht bis 14.12.",
+      "href": "https://www.birkenstock.com/de/service-returns.html"
+    },
+    {
+      "label": "FÜR DAMEN",
+      "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-women-XMAS20"
+    },
+    {
+      "label": "FÜR HERREN",
+      "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-men-XMAS20"
+    },
+    {
+      "label": "DAMEN",
+      "href": "https://www.birkenstock.com/de/search/?cgid=women"
+    },
+    {
+      "label": "HERREN",
+      "href": "https://www.birkenstock.com/de/search/?cgid=men"
+    },
+    {
+      "label": "SANDALEN",
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-sandals"
+    },
+    {
+      "label": "SCHUHE",
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes"
+    },
+    {
+      "label": "Boston Lammfell",
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html"
+    },
+    {
+      "label": "Zermatt Premium Shearling",
+      "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html"
+    },
+    {
+      "label": "Boston Lammfell",
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html"
+    },
+    {
+      "label": "Ersatzfußbett Lammfell Zermatt / Andermatt",
+      "href": "/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html"
+    },
+    {
+      "label": "Boston Weichbettung",
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html"
+    },
+    {
+      "label": "Naples Wrapped",
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_27.html"
+    },
+    {
+      "label": "Ersatzfußbett Shearling",
+      "href": "/de/replacement-footbed-shearling-wool/bsfb-feltwool-wool-0-latex-w_10865.html"
+    },
+    {
+      "label": "Boston Weichbettung",
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html"
+    },
+    {
+      "label": "Arizona",
+      "href": "/de/arizona-birko-flor-nubuck/arizona-core-birkoflornubuck-0-eva-u_650.html"
+    },
+    {
+      "label": "Boston Weichbettung",
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_90.html"
+    },
+    {
+      "label": "Tokio Shearling",
+      "href": "/de/tokio-shearling-suede-leather/tokio-265619-suedeleatherfur-0-eva-u_27.html"
+    },
+    {
+      "label": "Boston Weichbettung",
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_12168.html"
+    },
+    {
+      "label": "Arizona",
+      "href": "/de/arizona-synthetik/arizonabs-birkoflorptint-0-S004930-eva-w_12287.html"
+    },
+    {
+      "label": "Arizona Weichbettung",
+      "href": "/de/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html"
+    },
+    {
+      "label": "Naples Wrapped",
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_1547.html"
+    },
+    {
+      "label": "Boston",
+      "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html"
+    },
+    {
+      "label": "Boston Lammfell",
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"
+    },
+    {
+      "label": "Boston",
+      "href": "/de/boston-natural-leather-oiled/boston-core-oiledleather-0-eva-u_5326.html"
+    },
+    {
+      "label": "Zermatt Premium",
+      "href": "/de/zermatt-premium-suede-leather/zermattsuede-premiumhome-suedeleather-0-rubber-u_1702.html"
+    },
+    {
+      "label": "Boston Weichbettung",
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_491.html"
+    },
+    {
+      "label": "Naples Wrapped",
+      "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_11795.html"
+    },
+    {
+      "label": "Boston Soft Footbed",
+      "href": "/de/boston-soft-footbed-suede-leather/bostonbs-suede-suedeleather-softfootbed-S001265-u_1547.html"
+    },
+    {
+      "label": "Arizona",
+      "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html"
+    },
+    {
+      "label": "Boston Lammfell",
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_46.html"
+    },
+    {
+      "label": "EINLOGGEN & SHOPPEN",
+      "href": "https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175"
+    },
+    {
+      "label": "GESCHENKIDEEN ENTDECKEN",
+      "href": "https://www.birkenstock.com/de/search/?cgid=gift-ideas"
+    },
+    {
+      "label": "SCHUHE & CLOGS",
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes-collection"
+    },
+    {
+      "label": "HAUSSCHUHE",
+      "href": "https://www.birkenstock.com/de/search/?cgid=products-slippers"
+    },
+    {
+      "label": "JETZT ENTDECKEN",
+      "href": "https://www.birkenstock.com/de/search/?cgid=themes-new-collection"
+    },
+    {
+      "label": "Alle Produkte entdecken",
+      "href": "https://www.birkenstock.com/de/search/?cgid=member-exclusive"
+    },
+    {
+      "label": "Boston LammfellVelourslederVelvet Gray195,00 €",
+      "href": "https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329"
+    },
+    {
+      "label": "Birmingham MocNaturleder GeöltRoast350,00 €",
+      "href": "https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577"
+    },
+    {
+      "label": "Boston",
+      "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html"
+    },
+    {
+      "label": "Boston Lammfell",
+      "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"
+    },
+    {
+      "label": "Amsterdam Wrapped",
+      "href": "/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html"
+    },
+    {
+      "label": "Uppsala Mid",
+      "href": "/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html"
+    },
+    {
+      "label": "Boston Weichbettung",
+      "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html"
+    },
+    {
+      "label": "Gizeh",
+      "href": "/de/gizeh-birko-flor-nubuck/gizeh-core-birkoflornubuck-0-eva-u_650.html"
+    },
+    {
+      "label": "Madrid",
+      "href": "/de/madrid-birko-flor/madrid-core-birkoflor-0-eva-u_10.html"
+    },
+    {
+      "label": "Arizona",
+      "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html"
+    },
+    {
+      "label": "Gizeh",
+      "href": "/de/gizeh-birko-flor/gizeh-core-birkoflor-0-eva-u_79.html"
+    },
+    {
+      "label": "Boston",
+      "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html"
+    },
+    {
+      "label": "Jetzt einkuscheln",
+      "href": "https://www.birkenstock.com/de/search/?cgid=materials-shearling"
+    },
+    {
+      "label": "Für Ihn",
+      "href": "https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look"
+    },
+    {
+      "label": "Camden 's Clubs",
+      "href": "https://www.birkenstock.com/c/1774-camdens-clubs"
+    },
+    {
+      "label": "Alle Produkte entdecken",
+      "href": "https://www.birkenstock.com/de/search/?cgid=colour-trends-green"
+    },
+    {
+      "label": "Mehr erfahren",
+      "href": "javascript: homeSeoShowmore();"
+    },
+    {
+      "label": "NEWSLETTER ANMELDUNG",
+      "href": null
+    },
+    {
+      "label": "Datenschutzerklärung",
+      "href": "https://www.birkenstock.com/de/privacy-policy.html"
+    },
+    {
+      "label": "Mehr lesen",
+      "href": null
+    },
+    {
+      "label": "Hier klicken",
+      "href": null
+    },
+    {
+      "label": "FriendlyCaptcha ⇗",
+      "href": "https://friendlycaptcha.com/"
+    },
+    {
+      "label": "Hol dir den Rabatt",
+      "href": null
+    },
+    {
+      "label": "Ich bin bereits angemeldet",
+      "href": null
+    },
+    {
+      "label": "Zur Filial-Suche",
+      "href": "https://www.birkenstock.com/de/storelocator/"
+    },
+    {
+      "label": "Unternehmen",
+      "href": "https://www.birkenstock.com/de/unternehmen/about-us-company/"
+    },
+    {
+      "label": "Geschichte",
+      "href": "https://www.birkenstock.com/de/journal/heritage/"
+    },
+    {
+      "label": "Marken",
+      "href": "https://www.birkenstock.com/de/marken/about-us-brands/"
+    },
+    {
+      "label": "Verantwortung",
+      "href": "https://www.birkenstock.com/de/verantwortung/about-us-responsibility/"
+    },
+    {
+      "label": "Karriere Opens in a new tab",
+      "href": "https://careers.birkenstock-group.com/de/de"
+    },
+    {
+      "label": "Presse Opens in a new tab",
+      "href": "https://www.birkenstock-group.com/de/en/press/"
+    },
+    {
+      "label": "Materialien",
+      "href": "https://www.birkenstock.com/de/wissenswertes/materialien/"
+    },
+    {
+      "label": "Passform",
+      "href": "https://www.birkenstock.com/de/things-to-know/fit-guide/"
+    },
+    {
+      "label": "Fußbett",
+      "href": "https://www.birkenstock.com/de/wissenswertes/fussbett/"
+    },
+    {
+      "label": "Schuhpflege",
+      "href": "https://www.birkenstock.com/de/wissenswertes/schuhpflege/"
+    },
+    {
+      "label": "Langlebigkeit",
+      "href": "https://www.birkenstock.com/de/wissenswertes/langlebigkeit/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.birkenstock.com/de/service-contact/"
+    },
+    {
+      "label": "Zahlungsarten",
+      "href": "https://www.birkenstock.com/de/zahlungsarten/customer-service-payment/"
+    },
+    {
+      "label": "Versand & Lieferung",
+      "href": "https://www.birkenstock.com/de/versand/customer-service-shipping/"
+    },
+    {
+      "label": "Rücksendung",
+      "href": "https://www.birkenstock.com/de/service-returns.html"
+    },
+    {
+      "label": "Häufige Fragen (FAQ)",
+      "href": "https://www.birkenstock.com/de/faq-main/"
+    },
+    {
+      "label": "Erklärung zur Barrierefreiheit",
+      "href": "https://www.birkenstock.com/de/accessibility-statement.html"
+    },
+    {
+      "label": "Impressum",
+      "href": "https://www.birkenstock.com/de/impressum/legal-imprint.html"
+    },
+    {
+      "label": "Datenschutzerklärung",
+      "href": "https://www.birkenstock.com/de/datenschutz/legal-privacy.html"
+    },
+    {
+      "label": "AGB",
+      "href": "https://www.birkenstock.com/de/agb/legal-terms-and-conditions.html"
+    },
+    {
+      "label": "Widerrufsbelehrung",
+      "href": "https://www.birkenstock.com/de/agb/legal-terms-and-conditions.html#revocation"
+    }
+  ],
+  "links": [
+    "https://www.birkenstock.com/de#maincontent",
+    "https://www.birkenstock.com/de#footercontent",
+    "https://www.birkenstock.com/de",
+    "https://www.birkenstock.com/de/storelocator/",
+    "https://www.birkenstock.com/de/login/",
+    "https://www.birkenstock.com/de/login/?register=true",
+    "https://www.birkenstock.com/de/wishlist/",
+    "https://www.birkenstock.com/de/warenkorb/",
+    "https://www.birkenstock.com/de/geschenkideen/",
+    "https://www.birkenstock.com/de/geschenkideen/fuer-sie/",
+    "https://www.birkenstock.com/de/geschenkideen/fuer-ihn/",
+    "https://www.birkenstock.com/de/set/",
+    "https://www.birkenstock.com/de/gutschein-kaufen/",
+    "https://www.birkenstock.com/de/neue-kollektion/",
+    "https://www.birkenstock.com/de/damen/neuheiten/",
+    "https://www.birkenstock.com/de/herren/neuheiten/",
+    "https://www.birkenstock.com/de/neue-kollektion/lookbook/",
+    "https://www.birkenstock.com/de/membership/",
+    "https://www.birkenstock.com/de/member-exclusive/",
+    "https://www.birkenstock.com/de/modelle/",
+    "https://www.birkenstock.com/de/modelle/boston/",
+    "https://www.birkenstock.com/de/modelle/naples/",
+    "https://www.birkenstock.com/de/modelle/maria/",
+    "https://www.birkenstock.com/de/modelle/utti/",
+    "https://www.birkenstock.com/de/modelle/bend/",
+    "https://www.birkenstock.com/de/modelle/zermatt/",
+    "https://www.birkenstock.com/de/modelle/arizona/",
+    "https://www.birkenstock.com/de/modelle/madrid/",
+    "https://www.birkenstock.com/de/modelle/gizeh/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/animal-print/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/beige/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/schwarz/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/braun/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/gruen/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/metallic/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/pink/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/lila/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/rot/",
+    "https://www.birkenstock.com/de/campaign/trendfarben/weiss/",
+    "https://www.birkenstock.com/de/schlafen/",
+    "https://www.birkenstock.com/de/storelocator-sleepsystems/",
+    "https://www.birkenstock.com/de/modelle/tokio/",
+    "https://www.birkenstock.com/de/modelle/kyoto/",
+    "https://www.birkenstock.com/de/modelle/zuerich/",
+    "https://www.birkenstock.com/de/modelle/highwood/",
+    "https://www.birkenstock.com/de/modelle/milano/",
+    "https://www.birkenstock.com/de/modelle/london/",
+    "https://www.birkenstock.com/de/modelle/lutry/",
+    "https://www.birkenstock.com/de/material/lammfell/",
+    "https://www.birkenstock.com/de/damen/",
+    "https://www.birkenstock.com/de/damen/jetzt-im-trend/",
+    "https://www.birkenstock.com/de/kollektion/zeitlose-klassiker/",
+    "https://www.birkenstock.com/de/damen/shop-the-look/",
+    "https://www.birkenstock.com/de/kollektion/papillio/",
+    "https://www.birkenstock.com/de/kollektion/rivets/",
+    "https://www.birkenstock.com/de/kollektion/braided/",
+    "https://www.birkenstock.com/de/kollektion/klett/",
+    "https://www.birkenstock.com/de/kollektion/weichbettung/",
+    "https://www.birkenstock.com/de/kollektion/vegan/",
+    "https://www.birkenstock.com/de/damen/sandalen/",
+    "https://www.birkenstock.com/de/damen/sandalen/einriemer/",
+    "https://www.birkenstock.com/de/damen/sandalen/zweiriemer/",
+    "https://www.birkenstock.com/de/damen/sandalen/mehrriemer/",
+    "https://www.birkenstock.com/de/damen/sandalen/fersenriemer/",
+    "https://www.birkenstock.com/de/damen/sandalen/zehentrenner/",
+    "https://www.birkenstock.com/de/damen/sandalen/badesandalen/",
+    "https://www.birkenstock.com/de/damen/schuhe/",
+    "https://www.birkenstock.com/de/damen/schuhe/clogs/",
+    "https://www.birkenstock.com/de/damen/schuhe/stiefel/",
+    "https://www.birkenstock.com/de/damen/schuhe/sneaker/",
+    "https://www.birkenstock.com/de/damen/schuhe/ballerinas/",
+    "https://www.birkenstock.com/de/damen/schuhe/loafer-mokassins/",
+    "https://www.birkenstock.com/de/damen/hausschuhe/",
+    "https://www.birkenstock.com/de/accessoires/",
+    "https://www.birkenstock.com/de/damen/zubehoer/socken-fuer-damen/",
+    "https://www.birkenstock.com/de/schuheinlagen/einlegesohlen/",
+    "https://www.birkenstock.com/de/schuheinlagen/ersatzfussbetten/",
+    "https://www.birkenstock.com/de/schuhpflege/",
+    "https://www.birkenstock.com/de/last-seasons/damen/",
+    "https://www.birkenstock.com/de/herren/",
+    "https://www.birkenstock.com/de/herren/jetzt-im-trend/",
+    "https://www.birkenstock.com/de/herren/shop-the-look/",
+    "https://www.birkenstock.com/de/kollektion/outdoor/",
+    "https://www.birkenstock.com/de/herren/sandalen/",
+    "https://www.birkenstock.com/de/herren/sandalen/einriemer/",
+    "https://www.birkenstock.com/de/herren/sandalen/zweiriemer/",
+    "https://www.birkenstock.com/de/herren/sandalen/fersenriemer/",
+    "https://www.birkenstock.com/de/herren/sandalen/zehentrenner/",
+    "https://www.birkenstock.com/de/herren/sandalen/badesandalen/",
+    "https://www.birkenstock.com/de/herren/schuhe/",
+    "https://www.birkenstock.com/de/herren/schuhe/clogs/",
+    "https://www.birkenstock.com/de/herren/schuhe/stiefel/",
+    "https://www.birkenstock.com/de/herren/schuhe/sneaker/",
+    "https://www.birkenstock.com/de/herren/schuhe/loafer-mokassins/",
+    "https://www.birkenstock.com/de/herren/hausschuhe/",
+    "https://www.birkenstock.com/de/herren/zubehoer/socken-fuer-herren/",
+    "https://www.birkenstock.com/de/last-seasons/herren/",
+    "https://www.birkenstock.com/de/kinder/",
+    "https://www.birkenstock.com/de/kinder/sandalen/",
+    "https://www.birkenstock.com/de/kinder/sandalen/badesandalen/",
+    "https://www.birkenstock.com/de/kinder/sandalen/riemensandalen/",
+    "https://www.birkenstock.com/de/kinder/sandalen/zehentrenner/",
+    "https://www.birkenstock.com/de/kinder/schuhe/",
+    "https://www.birkenstock.com/de/kinder/hausschuhe/",
+    "https://www.birkenstock.com/de/last-seasons/",
+    "https://www.birkenstock.com/de/professional/",
+    "https://www.birkenstock.com/de/professional/alle/",
+    "https://www.birkenstock.com/de/berufe/medizin-pflegeberufe/",
+    "https://www.birkenstock.com/de/berufe/kueche-gastronomie/",
+    "https://www.birkenstock.com/de/berufe/industrie/",
+    "https://www.birkenstock.com/de/berufe/garten/",
+    "https://www.birkenstock.com/de/professional/eigenschaften/",
+    "https://www.birkenstock.com/de/berufe/esd/",
+    "https://www.birkenstock.com/de/berufe/rutschhemmend/",
+    "https://www.birkenstock.com/de/berufe/stahlkappe/",
+    "https://www.birkenstock.com/de/modelle/super-birki/",
+    "https://www.birkenstock.com/de/modelle/arizona-pro/",
+    "https://www.birkenstock.com/de/modelle/boston-pro/",
+    "https://www.birkenstock.com/de/modelle/tokio-pro/",
+    "https://www.birkenstock.com/de/modelle/qo-700/",
+    "https://www.birkenstock.com/de/modelle/kay/",
+    "https://www.birkenstock.com/de/professional/partner-werden/",
+    "https://www.birkenstock.com/de/modelle/qo-series/",
+    "https://www.birkenstock.com/de/modelle/qs-series/",
+    "https://www.birkenstock.com/de/care-essentials/",
+    "https://www.birkenstock.com/de/care-essentials/alle-produkte/",
+    "https://www.birkenstock.com/de/care-essentials/alle-produkte/fusspflege/",
+    "https://www.birkenstock.com/de/care-essentials/alle-produkte/naegel/",
+    "https://www.birkenstock.com/de/care-essentials/all-products/body-care/",
+    "https://www.birkenstock.com/de/care-essentials/alle-produkte/sets/",
+    "https://www.birkenstock.com/de/care-essentials/all-products/seasonal-essentials/",
+    "https://www.birkenstock.com/de/care-essentials/unsere-philosophie/",
+    "https://www.birkenstock.com/de/care-essentials/unsere-philosophie/ueber-uns/",
+    "https://www.birkenstock.com/de/care-essentials/unsere-philosophie/faq-care-essentials/",
+    "https://www.birkenstock.com/de/care-essentials/unsere-philosophie/unser-versprechen/",
+    "https://www.birkenstock.com/de/care-essentials/unser-versprechen/ueber-unsere-nagellackkollektion/",
+    "https://www.birkenstock.com/de/care-essentials/unsere-philosophie/cosmos-zertifizierung/",
+    "https://www.birkenstock.com/de/care-essentials/unsere-philosophie/verpackung/",
+    "https://www.birkenstock.com/de/care-essentials/unsere-philosophie/inhaltsstoff-glossar/",
+    "https://www.birkenstock.com/de/care-essentials/care-journal/",
+    "https://www.birkenstock.com/de/1774/",
+    "https://www.birkenstock.com/de/1774/collections/",
+    "https://www.birkenstock.com/de/1774/camdens-clubs/",
+    "https://www.birkenstock.com/de/1774/pont-des-arts/",
+    "https://www.birkenstock.com/de/1774/holiday/",
+    "https://www.birkenstock.com/de/1774/thibo-denis/",
+    "https://www.birkenstock.com/de/1774/northeast-providence/",
+    "https://www.birkenstock.com/de/1774/romanticismo/",
+    "https://www.birkenstock.com/de/1774/matterandshape/",
+    "https://www.birkenstock.com/de/1774/berlin-celebration/",
+    "https://www.birkenstock.com/de/1774/collaborations/",
+    "https://www.birkenstock.com/de/1774/kith/",
+    "https://www.birkenstock.com/de/1774/cole-bennett/",
+    "https://www.birkenstock.com/de/1774/etro/",
+    "https://www.birkenstock.com/de/1774/ader-error/",
+    "https://www.birkenstock.com/de/1774/repetto/",
+    "https://www.birkenstock.com/de/1774/sacai/",
+    "https://www.birkenstock.com/de/1774/song-for-the-mute/",
+    "https://www.birkenstock.com/de/1774/danielle-frankel/",
+    "https://www.birkenstock.com/de/1774/maharishi/",
+    "https://www.birkenstock.com/de/1774/shop/",
+    "https://www.birkenstock.com/de/1774/about/",
+    "https://www.birkenstock.com/de/journal/",
+    "https://www.birkenstock.com/de/blog/",
+    "https://www.birkenstock.com/de/blog/sind-barfussschuhe-gut-fuer-deine-fuesse/",
+    "https://www.birkenstock.com/de/blog/weihnachtsgeschenkideen/",
+    "https://www.birkenstock.com/de/blog/so-stylt-man-den-boston/",
+    "https://www.birkenstock.com/de/blog/wie-man-birkenstocks-mit-socken-stylt/",
+    "https://www.birkenstock.com/de/blog/guide-fuer-schuhe-mit-breiter-weite/",
+    "https://www.birkenstock.com/de/journal/function/",
+    "https://www.birkenstock.com/de/wissenswertes/fussbett/",
+    "https://www.birkenstock.com/de/journal/funktion/naturgewolltes-gehen/",
+    "https://www.birkenstock.com/de/journal/function/childrens-feet/",
+    "https://www.birkenstock.com/de/journal/quality/",
+    "https://www.birkenstock.com/de/journal/qualitaet/vom-kork-zur-sandale/",
+    "https://www.birkenstock.com/de/journal/qualitaet/50-haende/",
+    "https://www.birkenstock.com/de/wissenswertes/materialien/",
+    "https://www.birkenstock.com/de/journal/heritage/",
+    "https://www.birkenstock.com/de/journal/news/",
+    "https://www.birkenstock.com/de/birkenstock-x-nyc/",
+    "https://www.birkenstock.com/de/journal/people/",
+    "https://www.birkenstock.com/de/grounded/seb-redgrove/",
+    "https://www.birkenstock.com/de/grounded/keith-brymer-jones/",
+    "https://www.birkenstock.com/de/journal/menschen/lael-wilcox/",
+    "https://www.birkenstock.com/de/magazine/birkenstories/",
+    "https://www.birkenstock.com/de/magazine/birkenstories/cole-bennett/",
+    "https://www.birkenstock.com/de/birkenstories/pat-tenore/",
+    "https://www.birkenstock.com/de/birkenstories/jean-victor-mackie/",
+    "https://www.birkenstock.com/de/birkenstories/shelly-glasgow/",
+    "https://www.birkenstock.com/de/birkenstories/leonardo-padura/",
+    "https://www.birkenstock.com/de/birkenstories/apollonia-poilane/",
+    "https://www.birkenstock.com/de/birkenstories/melinda-gabriel/",
+    "https://www.birkenstock.com/de/birkenstories/kruger-brothers/",
+    "https://www.birkenstock.com/de/sandalen/einriemer/",
+    "https://www.birkenstock.com/de/sandalen/zweiriemer/",
+    "https://www.birkenstock.com/de/sandalen/fersenriemer/",
+    "https://www.birkenstock.com/de/sandalen/zehentrenner/",
+    "https://www.birkenstock.com/de/schuhe/clogs/",
+    "https://www.birkenstock.com/de/sandalen/badesandalen/",
+    "https://www.birkenstock.com/de/schuhe/sneakers/",
+    "https://www.birkenstock.com/de/order-status.html",
+    "https://www.birkenstock.com/de/service-contact/",
+    "https://www.birkenstock.com/de/member-sale/",
+    "https://www.birkenstock.com/de/service-returns.html",
+    "https://www.birkenstock.com/de/search/?cgid=member-sale-XMAS20",
+    "https://www.birkenstock.com/de/search/?cgid=member-sale-women-XMAS20",
+    "https://www.birkenstock.com/de/search/?cgid=member-sale-men-XMAS20",
+    "https://www.birkenstock.com/de/search/?cgid=women",
+    "https://www.birkenstock.com/de/search/?cgid=men",
+    "https://www.birkenstock.com/de/search/?cgid=products-sandals",
+    "https://www.birkenstock.com/de/search/?cgid=products-shoes",
+    "https://www.birkenstock.com/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html",
+    "https://www.birkenstock.com/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html",
+    "https://www.birkenstock.com/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html",
+    "https://www.birkenstock.com/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html",
+    "https://www.birkenstock.com/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html",
+    "https://www.birkenstock.com/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_27.html",
+    "https://www.birkenstock.com/de/replacement-footbed-shearling-wool/bsfb-feltwool-wool-0-latex-w_10865.html",
+    "https://www.birkenstock.com/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html",
+    "https://www.birkenstock.com/de/arizona-birko-flor-nubuck/arizona-core-birkoflornubuck-0-eva-u_650.html",
+    "https://www.birkenstock.com/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_90.html",
+    "https://www.birkenstock.com/de/tokio-shearling-suede-leather/tokio-265619-suedeleatherfur-0-eva-u_27.html",
+    "https://www.birkenstock.com/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_12168.html",
+    "https://www.birkenstock.com/de/arizona-synthetik/arizonabs-birkoflorptint-0-S004930-eva-w_12287.html",
+    "https://www.birkenstock.com/de/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
+    "https://www.birkenstock.com/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_1547.html",
+    "https://www.birkenstock.com/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html",
+    "https://www.birkenstock.com/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html",
+    "https://www.birkenstock.com/de/boston-natural-leather-oiled/boston-core-oiledleather-0-eva-u_5326.html",
+    "https://www.birkenstock.com/de/zermatt-premium-suede-leather/zermattsuede-premiumhome-suedeleather-0-rubber-u_1702.html",
+    "https://www.birkenstock.com/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_491.html",
+    "https://www.birkenstock.com/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_11795.html",
+    "https://www.birkenstock.com/de/boston-soft-footbed-suede-leather/bostonbs-suede-suedeleather-softfootbed-S001265-u_1547.html",
+    "https://www.birkenstock.com/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html",
+    "https://www.birkenstock.com/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_46.html",
+    "https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175",
+    "https://www.birkenstock.com/de/search/?cgid=gift-ideas",
+    "https://www.birkenstock.com/de/search/?cgid=products-shoes-collection",
+    "https://www.birkenstock.com/de/search/?cgid=products-slippers",
+    "https://www.birkenstock.com/de/search/?cgid=themes-new-collection",
+    "https://www.birkenstock.com/de/search/?cgid=member-exclusive",
+    "https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329",
+    "https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577",
+    "https://www.birkenstock.com/de/product/?pid=zermattpremium-smu-suedeleather-0-rubber-u_12347",
+    "https://www.birkenstock.com/de/product/?pid=napleswrapped-suede-suedeleathernubuck-S005554-evarubber-w_7158",
+    "https://www.birkenstock.com/de/product/?pid=bendlow-cupsole-naturalleather-S004840-rubber-w_12423",
+    "https://www.birkenstock.com/de/product/?pid=londonshearling-heritage-suedeleather-0-eva-u_650",
+    "https://www.birkenstock.com/de/product/?pid=uttilace-snugglessuede-suedeleather-0-rubber-u_12347",
+    "https://www.birkenstock.com/de/product/?pid=bostonrivet-suederivets-suedeleather-S004786-eva-w_12281",
+    "https://www.birkenstock.com/de/product/?pid=blair-oiledleather-naturalleatheroiled-0-eva-w_1",
+    "https://www.birkenstock.com/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html",
+    "https://www.birkenstock.com/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html",
+    "https://www.birkenstock.com/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html",
+    "https://www.birkenstock.com/de/gizeh-birko-flor-nubuck/gizeh-core-birkoflornubuck-0-eva-u_650.html",
+    "https://www.birkenstock.com/de/madrid-birko-flor/madrid-core-birkoflor-0-eva-u_10.html",
+    "https://www.birkenstock.com/de/gizeh-birko-flor/gizeh-core-birkoflor-0-eva-u_79.html",
+    "https://www.birkenstock.com/de/search/?cgid=materials-shearling",
+    "https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look",
+    "https://www.birkenstock.com/c/1774-camdens-clubs",
+    "https://www.birkenstock.com/de/search/?cgid=colour-trends-green",
+    "javascript: homeSeoShowmore();",
+    "javascript: showless();",
+    "https://www.birkenstock.com/de/privacy-policy.html",
+    "mailto:privacy@birkenstock.com?subject=BIRKENSTOCK%20Digital%20Newsletter%20Privacy",
+    "https://friendlycaptcha.com/",
+    "https://www.birkenstock.com/de#page-body",
+    "https://www.instagram.com/birkenstock/",
+    "https://x.com/BIRKENSTOCKUSA/",
+    "https://www.facebook.com/birkenstock/",
+    "https://de.pinterest.com/birkenstockeurope/",
+    "https://www.youtube.com/birkenstocktv",
+    "https://www.birkenstock.com/de/unternehmen/about-us-company/",
+    "https://www.birkenstock.com/de/marken/about-us-brands/",
+    "https://www.birkenstock.com/de/verantwortung/about-us-responsibility/",
+    "https://careers.birkenstock-group.com/de/de",
+    "https://www.birkenstock-group.com/de/en/press/",
+    "https://www.birkenstock.com/de/things-to-know/fit-guide/",
+    "https://www.birkenstock.com/de/wissenswertes/schuhpflege/",
+    "https://www.birkenstock.com/de/wissenswertes/langlebigkeit/",
+    "https://www.birkenstock.com/de/zahlungsarten/customer-service-payment/",
+    "https://www.birkenstock.com/de/versand/customer-service-shipping/",
+    "https://www.birkenstock.com/de/faq-main/",
+    "https://www.birkenstock.com/de/accessibility-statement.html",
+    "https://www.birkenstock.com/de/impressum/legal-imprint.html",
+    "https://www.birkenstock.com/de/datenschutz/legal-privacy.html",
+    "https://www.birkenstock.com/de/agb/legal-terms-and-conditions.html",
+    "https://www.birkenstock.com/de/agb/legal-terms-and-conditions.html#revocation",
+    "https://www.birkenstock.com/de/service-contact/?preselected=orderCancellation",
+    "https://www.birkenstock.com/de/balancecheck/",
+    "https://www.birkenstock.com/de#rdl"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/560771/560771.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Boston",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1029617/1029617.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Naples",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1028287/1028287.jpg",
+        "alt": "Maria",
+        "w": 2000,
+        "h": 2000
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1030808/1030808.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Utti",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1017723/1017723.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Bend",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1014932/1014932.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Zermatt",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/951303/951303.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Arizona",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/40391/40391.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Madrid",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/43753/43753.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Gizeh",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1025957/1025957.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Super Birki 2.0",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1025975/1025975.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Arizona Pro",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1026010/1026010.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Boston Pro",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1018228/1018228.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Tokio Pro",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/1020921/1020921.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "QO 700",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9f885b97/582634/582634.jpg?sw=240&sh=240&sm=fit&q=65",
+        "alt": "Kay Pro",
+        "w": 240,
+        "h": 240
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-11-cut-off-promo/tokio-shearling-desktop.jpg?format=webp&width=1600&quality=80",
+        "alt": "Tokio Shearling Taupe",
+        "w": 1440,
+        "h": 612
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-10-22-winter-collection/winter-women-1-1.jpg?format=webp&width=400&quality=80",
+        "alt": "Highwood Mid Wire Buckle Black",
+        "w": 360,
+        "h": 360
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-10-22-winter-collection/men-highwood-1-1.jpg?format=webp&width=400&quality=80",
+        "alt": "Highwood Chelsea Velvet grey",
+        "w": 360,
+        "h": 360
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-10-22-winter-collection/shearling-sandals-1-1.jpg?format=webp&width=400&quality=80",
+        "alt": "Arizona Big Buckle Shearling Habana",
+        "w": 360,
+        "h": 360
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/chelsea-boot.jpg?format=webp&width=400&quality=80",
+        "alt": "Highwood Chelsea Chocolate",
+        "w": 360,
+        "h": 360
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw96afec3e/1032440/1032440.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Boston Lammfell Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dwafc36caa/1032620/1032620.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Zermatt Premium Shearling Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9e08ecd6/1033166/1033166.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Boston Lammfell Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dwebd723d5/1015079/1015079.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Ersatzfußbett Lammfell Zermatt / Andermatt Wolle - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dwe9d6a33a/560771/560771.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Boston Weichbettung Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw66606e05/1029675/1029675.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Naples Wrapped Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dwf64d8606/1022732/1022732.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Ersatzfußbett Shearling Wolle - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw4c9e918b/660471/660471.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Boston Weichbettung Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw0434c4a3/1001140/1001140.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Boston Lammfell Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/lss-boston-desktop.jpg?format=webp&width=1600&quality=80",
+        "alt": "Boston Soft Footbed Concrete Gray",
+        "w": 1440,
+        "h": 450
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/gifting-arizona-silver.jpg?format=webp&width=768&quality=80",
+        "alt": "Arizona Big Buckle Metallic Silver",
+        "w": 719,
+        "h": 719
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/maria-1-1.jpg?format=webp&width=768&quality=80",
+        "alt": "Maria Carafe",
+        "w": 719,
+        "h": 719
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/homeshoes-1-1.jpg?format=webp&width=768&quality=80",
+        "alt": "Zermatt Shearling Dark Blue",
+        "w": 719,
+        "h": 719
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/women-clp-1-1-winter.jpg?format=webp&width=768&quality=80",
+        "alt": "Prescott Tabacco Brown",
+        "w": 719,
+        "h": 719
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/boston-shearling-desktop.jpg?format=webp&width=1280&quality=80",
+        "alt": "Boston Shearling Velvet Gray",
+        "w": 1189,
+        "h": 891
+      },
+      {
+        "src": "https://stg.birkenstock.com/on/demandware.static/-/Sites-master-catalog-emea/default/dw85fc5f86/1033166/1033166.jpg?sw=300",
+        "alt": "Boston Shearling Suede Leather",
+        "w": 2000,
+        "h": 2000
+      },
+      {
+        "src": "https://stg.birkenstock.com/on/demandware.static/-/Sites-master-catalog-emea/default/dw82dc1fba/1032644/1032644.jpg?sw=300",
+        "alt": "Birmingham Moc Natural Leather Oiled",
+        "w": 2000,
+        "h": 2000
+      },
+      {
+        "src": "https://stg.birkenstock.com/on/demandware.static/-/Sites-master-catalog-emea/default/dw848699a0/1032620/1032620.jpg?sw=300",
+        "alt": "Zermatt Premium Shearling Suede Leather",
+        "w": 2000,
+        "h": 2000
+      },
+      {
+        "src": "https://stg.birkenstock.com/on/demandware.static/-/Sites-master-catalog-emea/default/dw12ff2f65/1032121/1032121.jpg?sw=300",
+        "alt": "Naples Wrapped Suede Leather Nubuck",
+        "w": 2000,
+        "h": 2000
+      },
+      {
+        "src": "https://stg.birkenstock.com/on/demandware.static/-/Sites-master-catalog-emea/default/dwe734a940/1030263/1030263.jpg?sw=300",
+        "alt": "Bend Low Natural Leather",
+        "w": 2000,
+        "h": 2000
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw81e57169/1031485/1031485.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Boston Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw0434c4a3/1001140/1001140.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Boston Lammfell Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw0fb309a0/1032516/1032516.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Amsterdam Wrapped Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw031bbec8/1032796/1032796.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Uppsala Mid Naturleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw4c9e918b/660471/660471.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Boston Weichbettung Veloursleder - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dwbc38527a/43751/43751.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Gizeh Birko-Flor Nubuk - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw93e066dc/40391/40391.jpg?sw=490&sh=490&sm=fit&q=65",
+        "alt": "Madrid Birko-Flor - main image",
+        "w": 490,
+        "h": 490
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-11-cut-off-promo/shearling-lutry-1-1.jpg?format=webp&width=400&quality=80",
+        "alt": "Lutry Premium Shearling Taupe",
+        "w": 360,
+        "h": 360
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/fitting.room.junkie_2026-10-31_4367324397.jpg?format=webp&width=400&quality=80",
+        "alt": "Utti Lace Rust",
+        "w": 360,
+        "h": 360
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/1774-9-banner-candems-ml.jpg?format=webp&width=400&quality=80",
+        "alt": "1774 Arizona Spikes Black",
+        "w": 360,
+        "h": 360
+      },
+      {
+        "src": "https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/arizona-thyme.jpg?format=webp&width=400&quality=80",
+        "alt": "Arizona Droplet Buckle High-Shine Thyme",
+        "w": 360,
+        "h": 360
+      },
+      {
+        "src": "https://www.birkenstock.com/on/demandware.static/-/Library-Sites-birkenstock-emea/default/dw1720b821/images/newsletter/nl-flyin-teaser.png",
+        "alt": "",
+        "w": 408,
+        "h": 686
+      },
+      {
+        "src": "https://www.birkenstock.com/on/demandware.static/-/Library-Sites-birkenstock-emea/default/dw3e529a59/images/newsletter/newsletter-auto-header-image.jpg",
+        "alt": "newsletter subscription banner",
+        "w": 1600,
+        "h": 681
+      },
+      {
+        "src": "https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/default/dw9174d940/images/icons/flag-de.svg",
+        "alt": "",
+        "w": 32,
+        "h": 22
+      },
+      {
+        "src": "https://chatbot-hybrid.bsicrm.arvato-scm.net/assets/botForge/61de86a59a5ff46ed1f0d5ec/customer_service.svg",
+        "alt": "Chat Button",
+        "w": 72,
+        "h": 72
+      }
+    ],
+    "allImgCount": 102,
+    "cssBackgrounds": [],
+    "modals": [
+      "NEWSLETTER ANMELDUNG JETZT ANMELDEN UND EXKLUSIVE EINBLICKE ERHALTEN 10 € Willkommens-Gutschein* für deinen nächsten Einkauf auf birkenstock.com Jede Menge Inspiration, aktuelle Trends & persönliche Empfehlungen Informationen und Neues aus der Welt von BIRKENSTOCK Pflichtfelder * E-Mail-Adresse eingeben * Vorname (Optional) * Nachname (Optional) * * Ja, ich möchte den BIRKENSTOCK Newsletter abonnieren. Ich weiß, dass ich mein Einverständnis jederzeit widerrufen und mich jederzeit vom Newsletter abmelden kann. Ich habe die Datenschutzerklärung gelesen und verstanden. Mehr lesen Ich erkläre mich hiermit einverstanden, dass die Birkenstock Europe GmbH, Burg Ockenfels, 53545 Linz am Rhein, Deutschland, mich unter Nutzung der von mir zur Verfügung gestellten E-Mail-Adresse über ihre im Onlineshop unter https://www.birkenstock.com/de angebotenen Produkte sowie über neue Produktaktionen, exklusive Angebote, Lifestyle- und Modetrends und Kooperation informiert. Ich bin auch damit einverstanden, dass der Newsletter auf der Grundlage meiner Interaktionen mit dem Newsletter personalisiert wird. Darüber hinaus erkläre ich mich damit einverstanden, dass meine Daten zu Marketingzwecken verwendet werden, einschließlich der Nutzung der von Meta und Google bereitgestellten Dienste, um personalisierte Marketinginhalte und Werbung in Bezug auf BIRKENSTOCK Produkte und Angebote zu versenden bzw. anzuzeigen. Ich erteile mein Einverständnis freiwillig. Ich kann mein Einverständnis jederzeit mit Wirkung für die Zukunft widerrufen (z. B. über den Abmelde-Link im Newsletter, per E-Mail an privacy@birkenstock.com oder schriftlich an die oben angegebene Adresse der Birkenstock Europe GmbH). Die Datenschutzrichtlinie der Birkenstock Europe GmbH enthält weitere Informationen. Weniger lesen Anti-Roboter-Verifizierung Hier klicken FriendlyCaptcha ⇗ Jetzt anmelden Vielen Dank! Du hast Post! Bitte klicke auf den Bestätigungslink in deiner E-Mail, um deine Anmeldung zu bestätigen. Bereits abonniert Es sieht so aus, als ob Sie unseren Newsletter bereits abonniert haben. Vielen Dank für Ihr Interesse!",
+      "Erhalte €10 Rabatt auf deinen nächsten Einkauf. Melde dich an und erhalte jede Woche spannende Neuigkeiten und erfahre vor allen anderen von unseren neuesten Kollektionen. Pflichtfelder * E-Mail-Adresse eingeben * * Ja, ich möchte den BIRKENSTOCK Newsletter abonnieren. Ich weiß, dass ich mein Einverständnis jederzeit widerrufen und mich jederzeit vom Newsletter abmelden kann. Ich habe die Datenschutzerklärung gelesen und verstanden. Mehr lesen Ich erkläre mich hiermit einverstanden, dass die Birkenstock Europe GmbH, Burg Ockenfels, 53545 Linz am Rhein, Deutschland, mich unter Nutzung der von mir zur Verfügung gestellten E-Mail-Adresse über ihre im Onlineshop unter https://www.birkenstock.com/de angebotenen Produkte sowie über neue Produktaktionen, exklusive Angebote, Lifestyle- und Modetrends und Kooperation informiert. Ich bin auch damit einverstanden, dass der Newsletter auf der Grundlage meiner Interaktionen mit dem Newsletter personalisiert wird. Darüber hinaus erkläre ich mich damit einverstanden, dass meine Daten zu Marketingzwecken verwendet werden, einschließlich der Nutzung der von Meta und Google bereitgestellten Dienste, um personalisierte Marketinginhalte und Werbung in Bezug auf BIRKENSTOCK Produkte und Angebote zu versenden bzw. anzuzeigen. Ich erteile mein Einverständnis freiwillig. Ich kann mein Einverständnis jederzeit mit Wirkung für die Zukunft widerrufen (z. B. über den Abmelde-Link im Newsletter, per E-Mail an privacy@birkenstock.com oder schriftlich an die oben angegebene Adresse der Birkenstock Europe GmbH). Die Datenschutzrichtlinie der Birkenstock Europe GmbH enthält weitere Informationen. Weniger lesen Anti-Roboter-Verifizierung Hier klicken FriendlyCaptcha ⇗ Hol dir den Rabatt Ich bin bereits angemeldet Schließen",
+      "<div role=\"none\" class=\"b-suggestions-inner\" data-ref=\"listboxInner\" > <!-- dwMarker=\"content\" dwContentID=\"a67a2ae47168f6da6b4f74214c\" --> <div role=\"none\" class=\"b-popular_searches\" data-tau=\"search_initial_suggestions\" > <div role=\"none\" class=\"b-popular_searches-title\"> Beliebte Suchbegriffe </div> <a role=\"option\" aria-label=\"Boston\" id=\"result-item-0\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/modelle/boston/\" data-ref=\"result-item-0\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"Boston\" data-tau=\"search_initial_suggestions_item\" > Boston </a> <a role=\"option\" aria-label=\" Arizona\" id=\"result-item-1\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/modelle/arizona/\" data-ref=\"result-item-1\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"Arizona\" data-tau=\"search_initial_suggestions_item\" > Arizona </a> <a role=\"option\" aria-label=\" Big Buckle\" id=\"result-item-2\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/kollektion/big-buckle/\" data-ref=\"result-item-2\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"Big Buckle\" data-tau=\"search_initial_suggestions_item\" > Big Buckle </a> <a role=\"option\" aria-label=\" EVA\" id=\"result-item-2\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/material/eva/\" data-ref=\"result-item-2\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"EVA\" data-tau=\"search_initial_suggestions_item\" > EVA </a> <a role=\"option\" aria-label=\" Vegan\" id=\"result-item-2\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/kollektion/vegan/\" data-ref=\"result-item-2\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"Vegan\" data-tau=\"search_initial_suggestions_item\" > Vegan </a> </div> </div> <div role=\"none\" class=\"b-suggestions-inner\" data-ref=\"listboxInner\" data-tau=\"search_suggestions\" > {{#suggestions.product.phrases}} {{^exactMatch}} <div role=\"none\" class=\"b-suggestions-section m-guess\"> <div role=\"none\" class=\"b-suggestions-option b-suggestions_guess\"> Meinten Sie - <a role=\"option\" aria-label=\"Completion selected: Meinen Sie '{{value}}'\" id=\"result-item-{{posinset}}\" class=\"b-suggestions_guess-link\" href=\"/de/suche/?q={{value}}\" data-ref=\"result-item-{{posinset}}\" data-event-keydown=\"selectItem\" data-event-click=\"clickSuggestion\" data-gtm-search-type=\"query\" data-suggestion-value=\"{{value}}\" data-tau=\"search_suggestions_guess\" > <span class=\"b-suggestions_guess-correction_wrap\"> <q class=\"b-suggestions_guess-correction\">{{value}}</q> </span> </a> ? </div> </div> {{/exactMatch}} {{/suggestions.product.phrases}} <div class=\"b-suggestions-container\"> <div class=\"b-suggestions-container_scroll {{^suggestions.product.available}}m-products_empty{{/suggestions.product.available}}\"> <div class=\"b-suggestions-sidebar\"> {{#suggestions.category.available}} <div role=\"none\" class=\"b-suggestions-section m-categories\" data-tau=\"search_suggestions_categories\"> <h4 role=\"none\" class=\"b-suggestions-title\"> Kategorien </h4> {{#suggestions.category.categories}} <div class=\"b-suggestions-option b-suggestions_category\"> <a role=\"option\" aria-label=\"Completion selected: Kategorien '{{name}}'\" id=\"result-item-{{posinset}}\" class=\"b-suggestions_category-link\" href=\"{{url}}\" data-ref=\"result-item-{{posinset}}\" data-event-keydown=\"selectItem\" data-event-click=\"clickSuggestion\" data-gtm-search-type=\"category_link\" data-suggestion-value=\"{{name}}\" data-tau-category-id=\"{{id}}\" > <span class=\"b-suggestions_category-title\">{{name}}</span> </a> {{#parentID}} <span class=\"b-suggestions_category-parent_title\"> in {{parentName}} </span> {{/parentID}} </div> {{/suggestions.category.categories}} </div> {{/suggestions.category.available}} {{#suggestions.content.available}} <div role=\"none\" class=\"b-suggestions-section m-content\" data-tau=\"search_suggestions_content\"> <h4 role=\"none\" class=\"b-suggestions-title\"> Artikel </h4> {{#suggestions.content.contents}} <a role=\"option\" aria-label=\"Completion selected: Artikel '{{name}}'\" id=\"result-item-{{posinset}}\" class=\"b-suggestions-option b-suggestions-link\" href=\"{{url}}\" data-ref=\"result-item-{{posinset}}\" data-event-keydown=\"selectItem\" data-event-click=\"clickSuggestion\" data-gtm-search-type=\"content_link\" data-suggestion-value=\"{{name}}\" data-tau=\"search_suggestions_content_item\" > {{name}} </a> {{/suggestions.content.contents}} </div> {{/suggestions.content.available}} </div> <div class=\"b-suggestions-content\"> {{#suggestions.product.available}} <div role=\"none\" class=\"b-suggestions-products\" data-tau=\"search_suggestions_products\"> {{#suggestions.product.products}} <a role=\"option\" aria-label=\"Completion selected: Product Suggestions '{{productName}}'\" id=\"result-item-{{posinset}}\" class=\"b-suggestions-option b-suggestions_product\" href=\"{{url}}\" data-ref=\"result-item-{{posinset}}\" data-event-keydown=\"selectItem\" data-suggestion-value=\"{{name}}\" data-tau-product-id=\"{{id}}\" data-event-click=\"clickSuggestion\" data-gtm-search-type=\"product\" data-list=\"suggestions\" data-analytics=\"{{gtmInfoStr}}\" > {{#images.searchsuggestion}} <div class=\"b-suggestions_product-picture_wrap\"> <picture class=\"b-suggestions_product-picture\"> <img src=\"{{images.searchsuggestion.0.url}}\" srcset=\"{{images.searchsuggestion.0.sources.0.srcset}}\" alt=\"{{images.searchsuggestion.0.title}}\" /> </picture> </div> {{/images.searchsuggestion}} <div class=\"b-suggestions_product-info\"> <h3 class=\"b-suggestions_product-title\">{{productModelName}}</h3> <p class=\"b-suggestions_product-aux_name\"> <span class=\"b-suggestions_product-attribute\">{{shortName}}</span> {{#isCareEssentialsProduct}} <p class=\"\">{{netContent}}</p> {{/isCareEssentialsProduct}} {{^isCareEssentialsProduct}} <span data-ref=\"productColor\" data-color-title=\"{{colorName}}\" class=\"b-suggestions_product-attribute\">{{colorName}}</span> {{/isCareEssentialsProduct}} </p> <div class=\"b-price b-suggestions_product-price\" {{#priceRange}}data-tau=\"price_range\"{{/priceRange}} {{^priceRange}}data-tau=\"product_price\"{{/priceRange}} > {{#priceRange}} {{#price.isFromPriceDisplayFormat}} {{#minPrice}} <span class=\"b-price-item\"> Von </span> {{#listPrice}} <span class=\"b-price-item\">{{{listPrice}}}</span> {{/listPrice}} <span class=\"b-price-item b-suggestions_product-price_item\">{{{salesPrice}}}</span> {{/minPrice}} {{/price.isFromPriceDisplayFormat}} {{^price.isFromPriceDisplayFormat}} {{#minPrice}} {{#listPrice}} <span class=\"b-price-item\">{{{listPrice}}}</span> {{/listPrice}} <span class=\"b-price-item b-suggestions_product-price_item\">{{{salesPrice}}}</span> {{/minPrice}} <span class=\"b-price-divider\">-</span> {{#maxPrice}} {{#listPrice}} <span class=\"b-price-item\">{{{listPrice}}}</span> {{/listPrice}} <span class=\"b-price-item b-suggestions_product-price_item\">{{{salesPrice}}}</span> {{/maxPrice}} {{/price.isFromPriceDisplayFormat}} {{/priceRange}} {{^priceRange}} {{#isProductSet}} <span class=\"b-suggestions_product-price_info\">Von </span> {{/isProductSet}} {{#listPrice}} {{#showStrikePriceAndBadge}} <span class=\"b-price-item m-old\" data-tau-price=\"old\">{{{listPrice}}}</span> {{/showStrikePriceAndBadge}} {{^showStrikePriceAndBadge}} {{#isPriceAtLowestLevel}} <span class=\"b-price-item m-old\" data-tau-price=\"old\">{{{listPrice}}}</span> {{/isPriceAtLowestLevel}} {{/showStrikePriceAndBadge}} {{/listPrice}} <span class=\"b-price-item b-suggestions_product-price_item\" {{#listPrice}} data-tau-price=\"new\" {{/listPrice}} {{^listPrice}} data-tau-price=\"list\" {{/listPrice}} > {{{salesPrice}}} </span> {{/priceRange}} {{#price.sales.discount}} {{#showStrikePriceAndBadge}} <span class=\"b-price-badge\"> -{{price.sales.discount}}&percnt; </span> {{/showStrikePriceAndBadge}} {{/price.sales.discount}} </div> {{#lowest30daysPriceMessage}} {{^isPriceAtLowestLevel}} <div class=\"b-product_best-price\"> {{{lowest30daysPriceMessage}}} </div> {{/isPriceAtLowestLevel}} {{/lowest30daysPriceMessage}} </div> </a> {{/suggestions.product.products}} </div> {{/suggestions.product.available}} {{#suggestions.meaningfulTotal}} <div role=\"none\" class=\"b-suggestions-section m-total\"> <a class=\"b-button m-outline b-suggestions-view_results\" role=\"option\" id=\"result-item-{{suggestions.viewAllResultsPosinset}}\" data-ref=\"result-item-{{suggestions.viewAllResultsPosinset}}\" href=\"/de/suche/?q={{suggestions.searchPhrase}}\" data-event-keydown=\"selectItem\" data-event-click=\"clickViewAll\" data-suggestion-value=\"Alle Ergebnisse anzeigen\" data-tau=\"search_suggestions_viewResult\" > Alle Ergebnisse anzeigen </a> </div> {{/suggestions.meaningfulTotal}} </div> </div> </div> </div> <div role=\"alert\" class=\"b-suggestions-inner m-empty\" data-ref=\"listboxInner\" > <div class=\"b-suggestions-inner_content\"> <div class=\"b-content_asset m-search-incorrect\"> <!-- dwMarker=\"content\" dwContentID=\"e217f4c770ac1f3739ad1d16e2\" --> <section class=\"b-search_incorrect\" aria-labelledby=\"search-tips-title\" id=\"noresult-search-tips\"> <h2 class=\"b-search_incorrect-title\" id=\"search-tips-title\">Leider gibt es keine Vorschläge für Ihre Suche.</h2> <ul class=\"b-search_incorrect-list\"> <li class=\"b-search_incorrect-item\">Bitte überprüfen Sie Ihre Schreibweise.</li> <li class=\"b-search_incorrect-item\">Versuchen Sie es mit alternativen Begriffen oder Kombinationen.</li> <li class=\"b-search_incorrect-item\">Versuchen Sie es mit einer Suche nach Produkttyp, Modell oder Farbe.</li> </ul> </div> </div> <!-- dwMarker=\"content\" dwContentID=\"a67a2ae47168f6da6b4f74214c\" --> <div role=\"none\" class=\"b-popular_searches\" data-tau=\"search_initial_suggestions\" > <div role=\"none\" class=\"b-popular_searches-title\"> Beliebte Suchbegriffe </div> <a role=\"option\" aria-label=\"Boston\" id=\"result-item-0\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/modelle/boston/\" data-ref=\"result-item-0\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"Boston\" data-tau=\"search_initial_suggestions_item\" > Boston </a> <a role=\"option\" aria-label=\" Arizona\" id=\"result-item-1\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/modelle/arizona/\" data-ref=\"result-item-1\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"Arizona\" data-tau=\"search_initial_suggestions_item\" > Arizona </a> <a role=\"option\" aria-label=\" Big Buckle\" id=\"result-item-2\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/kollektion/big-buckle/\" data-ref=\"result-item-2\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"Big Buckle\" data-tau=\"search_initial_suggestions_item\" > Big Buckle </a> <a role=\"option\" aria-label=\" EVA\" id=\"result-item-2\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/material/eva/\" data-ref=\"result-item-2\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"EVA\" data-tau=\"search_initial_suggestions_item\" > EVA </a> <a role=\"option\" aria-label=\" Vegan\" id=\"result-item-2\" class=\"b-popular_searches-option\" href=\"https://www.birkenstock.com/de/kollektion/vegan/\" data-ref=\"result-item-2\" data-event-click=\"clickSuggestion\" data-event-keydown=\"selectItem\" data-gtm-search-type=\"popular_searches\" data-suggestion-value=\"Vegan\" data-tau=\"search_initial_suggestions_item\" > Vegan </a> </div> </div> </div>"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--font-heading-condensed": "'Birkentype', Arial, Helvetica, sans-serif",
+    "--font-heading": "'Birkentype', Arial, Helvetica, sans-serif",
+    "--font-body": "'Geist', Arial, Helvetica, sans-serif",
+    "--page_visibility": "visible",
+    "--header-height": "122px"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 44,
+    "mainTextLen": 127426,
+    "realImageCount": 55,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 7269
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "v1.api.service.cmp.usercentrics.eu",
+        "path": "/latest/core/mheHIkD5enwm3-",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 618,
+        "hits": 1,
+        "example": "https://v1.api.service.cmp.usercentrics.eu/latest/core/mheHIkD5enwm3-",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "v1.api.service.cmp.usercentrics.eu",
+        "path": "/latest/{n}/cmp/de/GDPR/mheHIkD5enwm3-/244.91.468/244.91.468",
+        "query": [
+          "isOutsideRegion"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 10002,
+        "hits": 1,
+        "example": "https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/de/GDPR/mheHIkD5enwm3-/244.91.468/244.91.468",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "chatbot-hybrid.bsicrm.arvato-scm.net",
+        "path": "/v4/client-status",
+        "query": [
+          "botId"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 168,
+        "hits": 1,
+        "example": "https://chatbot-hybrid.bsicrm.arvato-scm.net/v4/client-status",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.birkenstock.com",
+        "path": "/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent",
+        "query": [
+          "ajax",
+          "consent"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 115,
+        "hits": 2,
+        "example": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "_tu",
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gap.gtb",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtb",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "consent-api.service.consent.usercentrics.eu",
+        "path": "/consent/uw/{n}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 201,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://consent-api.service.consent.usercentrics.eu/consent/uw/3",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "ct.pinterest.com",
+        "path": "/user/",
+        "query": [
+          "cb",
+          "dep",
+          "pd",
+          "tid"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 243,
+        "hits": 2,
+        "example": "https://ct.pinterest.com/user/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.birkenstock.com",
+        "path": "/c4b7a1f9e2/g/collect",
+        "query": [
+          "_eu",
+          "_fplc",
+          "_p",
+          "_s",
+          "_tu",
+          "cid",
+          "cu",
+          "dl",
+          "dma",
+          "dr",
+          "dt",
+          "ecid",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtb",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "richsstsse",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "sst.gch",
+          "sst.lpc",
+          "sst.navt",
+          "sst.rnd",
+          "sst.sw_exp",
+          "sst.tft",
+          "sst.ude",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "uid",
+          "ul",
+          "ur",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 1001,
+        "hits": 2,
+        "example": "https://www.birkenstock.com/c4b7a1f9e2/g/collect",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ct.pinterest.com",
+        "path": "/v3/",
+        "query": [
+          "ad",
+          "cb",
+          "event",
+          "pd",
+          "tid"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 35,
+        "hits": 2,
+        "example": "https://ct.pinterest.com/v3/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.birkenstock.com",
+        "path": "/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 17337,
+        "hits": 2,
+        "example": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/CQRecomm-Start",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "a6.pinterest.com",
+        "path": "/pcv/v1/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 76,
+        "hits": 1,
+        "example": "https://a6.pinterest.com/pcv/v1/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvars",
+          "cvt",
+          "cw",
+          "dh",
+          "dr",
+          "dt",
+          "dw",
+          "ex",
+          "fvt",
+          "fvurl",
+          "happid",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "t",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://c.az.contentsquare.net/pageview",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageEvent",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvt",
+          "fvt",
+          "fvurl",
+          "happid",
+          "isCustomHashId",
+          "isETR",
+          "pid",
+          "pn",
+          "r",
+          "sh",
+          "sn",
+          "sw",
+          "t",
+          "url",
+          "uu",
+          "v",
+          "value"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://c.az.contentsquare.net/pageEvent",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "c.az.contentsquare.net",
+        "path": "/dvar",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvt",
+          "dv",
+          "fvt",
+          "fvurl",
+          "happid",
+          "pid",
+          "pn",
+          "r",
+          "sh",
+          "sn",
+          "sw",
+          "t",
+          "url",
+          "uu",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://c.az.contentsquare.net/dvar",
+        "sameSite": false
+      },
+      {
+        "method": "HEAD",
+        "host": "js.smct.io",
+        "path": "/csp/csp.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://js.smct.io/csp/csp.js",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "eu.logx.optimizely.com",
+        "path": "/v1/events",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://eu.logx.optimizely.com/v1/events",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "k-eu1.az.contentsquare.net",
+        "path": "/v2/recording",
+        "query": [
+          "ct",
+          "let",
+          "pid",
+          "pn",
+          "ri",
+          "rst",
+          "rt",
+          "sn",
+          "uu",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 3,
+        "example": "https://k-eu1.az.contentsquare.net/v2/recording",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "cognito-identity.eu-west-1.amazonaws.com",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-amz-json-1.1",
+        "status": 200,
+        "bytes": 1768,
+        "hits": 2,
+        "example": "https://cognito-identity.eu-west-1.amazonaws.com/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "app.helpmechoose.ai",
+        "path": "/api/live-urls/hmc",
+        "query": [
+          "project-id",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://app.helpmechoose.ai/api/live-urls/hmc",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "firehose.eu-west-1.amazonaws.com",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-amz-json-1.1",
+        "status": 200,
+        "bytes": 280,
+        "hits": 3,
+        "example": "https://firehose.eu-west-1.amazonaws.com/",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "web.cmp.usercentrics.eu",
+        "count": 8
+      },
+      {
+        "host": "gum.criteo.com",
+        "count": 4
+      },
+      {
+        "host": "js.smct.io",
+        "count": 4
+      },
+      {
+        "host": "e.cquotient.com",
+        "count": 3
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "count": 3
+      },
+      {
+        "host": "smct.co",
+        "count": 3
+      },
+      {
+        "host": "chatbot-hybrid.bsicrm.arvato-scm.net",
+        "count": 2
+      },
+      {
+        "host": "cdn-widgetsrepository.yotpo.com",
+        "count": 2
+      },
+      {
+        "host": "s.pinimg.com",
+        "count": 2
+      },
+      {
+        "host": "sc-static.net",
+        "count": 2
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "t.contentsquare.net",
+        "count": 2
+      },
+      {
+        "host": "p.cquotient.com",
+        "count": 2
+      },
+      {
+        "host": "cdn.iintf.co",
+        "count": 2
+      },
+      {
+        "host": "cdn.optimizely.com",
+        "count": 1
+      },
+      {
+        "host": "unpkg.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.cquotient.com",
+        "count": 1
+      },
+      {
+        "host": "js.monitor.azure.com",
+        "count": 1
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      },
+      {
+        "host": "tr.snapchat.com",
+        "count": 1
+      },
+      {
+        "host": "ct.pinterest.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "vue"
+    ],
+    "forms": [
+      {
+        "action": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 2,
+        "fieldNames": [
+          "dwfrm_emailsubscribe_email",
+          "dwfrm_emailsubscribe_agreeToPrivacy"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 4,
+        "fieldNames": [
+          "dwfrm_emailsubscribe_email",
+          "dwfrm_emailsubscribe_firstName",
+          "dwfrm_emailsubscribe_lastName",
+          "dwfrm_emailsubscribe_agreeToPrivacy"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 1,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/geschenkideen/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/geschenkideen/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/geschenkideen/fuer-sie/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/geschenkideen/fuer-sie/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/geschenkideen/fuer-sie/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/geschenkideen/fuer-ihn/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/geschenkideen/fuer-ihn/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/geschenkideen/fuer-ihn/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/set/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/set/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/set/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/gutschein-kaufen/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/gutschein-kaufen/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/gutschein-kaufen/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/neue-kollektion/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/neue-kollektion/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/neue-kollektion/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/neue-kollektion/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/damen/neuheiten/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/herren/neuheiten/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/neue-kollektion/lookbook/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/neue-kollektion/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/membership/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/membership/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/membership/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/member-exclusive/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "/de/membership/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/boston/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/naples/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/maria/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/utti/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/bend/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/zermatt/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/arizona/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/madrid/"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.birkenstock.com/de/modelle/gizeh/"
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 3,
+      "thirdPartyEndpoints": 18,
+      "thirdPartyScriptHosts": 21,
+      "inlineDataBlobs": 0,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/de.png",
+  "renderedHtml": "pages/de.html"
+}

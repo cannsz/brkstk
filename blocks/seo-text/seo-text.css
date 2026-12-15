@@ -1,0 +1,49 @@
+/* seo-text — source SEO text; values from stardust/prototypes/de-proposed.css (SEO text) */
+
+/* section style carried by this block until C-final moves it into styles.css
+   (stardust/rollout/foundation-requests.md) */
+main > .section.seo {
+  margin: 32px 0 12px;
+}
+
+.seo-text {
+  text-align: center;
+}
+
+.seo-text .seo-box {
+  width: 90%;
+  margin: 0 auto;
+  padding: 43.52px 0;
+}
+
+.seo-text .seo-title {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24.48px;
+}
+
+.seo-text .seo-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.seo-text .seo-copy {
+  font-size: 16px;
+  line-height: 21.76px;
+  text-align: justify;
+}
+
+.seo-text .seo-copy strong {
+  font-weight: 700;
+}
+
+.seo-text .seo-more {
+  margin-top: 21.76px;
+}
+
+@media (width >= 768px) {
+  main > .section.seo {
+    margin: 64px 0 65px;
+  }
+}

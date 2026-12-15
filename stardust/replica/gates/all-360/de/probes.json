@@ -1,0 +1,144 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-15T12:51:11.228Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/de-360/live-snapshot.json",
+  "capturedAt": "2026-12-15T10:39:30.568Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 0,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 15,
+   "offPage": 278,
+   "textNodes": 287,
+   "controls": 173,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.rail-track",
+    "path": "div.rail-track > div.tile > div.tile-aux > p",
+    "text": "veloursleder",
+    "cutMin": 44,
+    "cutMax": 50
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.product-rail.block > div.rail-track > div.tile > a.tile-image",
+    "text": "",
+    "cutMin": 226,
+    "cutMax": 226
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling > a",
+    "text": "zermatt premium shearling",
+    "cutMin": 218,
+    "cutMax": 218
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling > a",
+    "text": "zermatt premium shearling",
+    "cutMin": 83,
+    "cutMax": 160
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-price > p > strong",
+    "text": "180,00 €",
+    "cutMin": 21,
+    "cutMax": 21
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.spot-track",
+    "path": "a.pcard > div.pcard-details > div.pcard-headline > p",
+    "text": "birmingham moc",
+    "cutMin": 6,
+    "cutMax": 15
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-badges > ul > li",
+    "text": "member exclusive",
+    "cutMin": 72,
+    "cutMax": 72
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.spot-track",
+    "path": "div.spot-track > div.spot-list > div.spot-slide > a.pcard",
+    "text": "birmingham mocnaturleder geöltroast350,00 €",
+    "cutMin": 108,
+    "cutMax": 108
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 15,
+   "offPage": 276,
+   "textNodes": 287,
+   "controls": 174,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

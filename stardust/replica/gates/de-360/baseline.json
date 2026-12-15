@@ -1,0 +1,74 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-15T10:41:30.262Z",
+  "url": "https://www.birkenstock.com/de",
+  "width": 360,
+  "vh": 900,
+  "height": 9434,
+  "settle": true,
+  "chunks": 11,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 20,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 15,
+    "intervals": 10,
+    "chains": 5,
+    "delays": [
+      2000,
+      5000,
+      8000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 9434,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    9434,
+    9434
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-15T10:42:18.589Z",
+  "flags": {
+    "consent": null,
+    "dismiss": ".b-newsletter_flyin_auto .b-drawer-close[aria-label=\"Close\"]",
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-15T10:39:30.568Z",
+    "contentHash": "sha256:870882014758d45303c6465aafbcb4aea94a6027db8a035b378c8a196337cce9"
+  }
+}

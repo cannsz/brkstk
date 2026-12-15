@@ -1,0 +1,630 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T10:00:46.500Z",
+  "url": "https://www.birkenstock.com/de",
+  "width": 1440,
+  "main": "main.l-hp",
+  "locale": "de-DE"
+ },
+ "page": {
+  "url": "https://www.birkenstock.com/de",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 7309,
+  "scrollWidth": 1440,
+  "root": "main.l-hp",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Geist, Arial, Helvetica, sans-serif",
+    "n": 158
+   },
+   {
+    "stack": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+    "n": 6
+   },
+   {
+    "stack": "Birkentype, Arial, Helvetica, sans-serif",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "Birkentype 700 normal",
+   "Geist 400 normal",
+   "Geist 600 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/19.04 400 Geist",
+    "fontSize": 14,
+    "lineHeight": 19.04,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 33,
+    "roles": {
+     "p": 23,
+     "link": 6,
+     "label": 1,
+     "span": 1,
+     "field": 1,
+     "button": 1
+    },
+    "sample": "Veloursleder"
+   },
+   {
+    "key": "16/21.76 400 Geist",
+    "fontSize": 16,
+    "lineHeight": 21.76,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 30,
+    "roles": {
+     "p": 4,
+     "div": 1,
+     "link": 24,
+     "a": 1
+    },
+    "sample": "Mach dieses Weihnachtsfest unvergesslich."
+   },
+   {
+    "key": "14/19.04 600 Geist",
+    "fontSize": 14,
+    "lineHeight": 19.04,
+    "fontWeight": "600",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "link": 13
+    },
+    "sample": "Geschenkideen"
+   },
+   {
+    "key": "12/16.32 400 Geist",
+    "fontSize": 12,
+    "lineHeight": 16.32,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "span": 11,
+     "p": 1
+    },
+    "sample": "Neu"
+   },
+   {
+    "key": "16/17.92 700 Geist",
+    "fontSize": 16,
+    "lineHeight": 17.92,
+    "fontWeight": "700",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "link": 11
+    },
+    "sample": "FÜR DAMEN"
+   },
+   {
+    "key": "16/18.4 600 Geist",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "600",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "h3": 10
+    },
+    "sample": "Boston Lammfell"
+   },
+   {
+    "key": "14/23 600 Geist",
+    "fontSize": 14,
+    "lineHeight": 23,
+    "fontWeight": "600",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "span": 10
+    },
+    "sample": "195,00 €"
+   },
+   {
+    "key": "14/19.04 600 Geist uppercase",
+    "fontSize": 14,
+    "lineHeight": 19.04,
+    "fontWeight": "600",
+    "fontFamily": "Geist",
+    "textTransform": "uppercase",
+    "n": 10,
+    "roles": {
+     "h3": 7,
+     "h2": 3
+    },
+    "sample": "Newsletter"
+   },
+   {
+    "key": "40/46 700 Birkentype",
+    "fontSize": 40,
+    "lineHeight": 46,
+    "fontWeight": "700",
+    "fontFamily": "Birkentype",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h2": 8
+    },
+    "sample": "WEIHNACHTS-COUNTDOWN"
+   },
+   {
+    "key": "20/20.4 700 Geist",
+    "fontSize": 20,
+    "lineHeight": 20.4,
+    "fontWeight": "700",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h3": 8
+    },
+    "sample": "DIE ZEIT DES SCHENKENS IST DA"
+   },
+   {
+    "key": "16/30.4 400 Geist",
+    "fontSize": 16,
+    "lineHeight": 30.4,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Alle Produkte entdecken"
+   },
+   {
+    "key": "10/13.6 400 Geist",
+    "fontSize": 10,
+    "lineHeight": 13.6,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Stores"
+   },
+   {
+    "key": "16/20.8 600 Geist",
+    "fontSize": 16,
+    "lineHeight": 20.8,
+    "fontWeight": "600",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Boston Lammfell"
+   },
+   {
+    "key": "20/27.2 400 Geist",
+    "fontSize": 20,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "–20 % mit dem Code XMAS20 ²"
+   },
+   {
+    "key": "18/24.48 700 Geist",
+    "fontSize": 18,
+    "lineHeight": 24.48,
+    "fontWeight": "700",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE KOMFORT UND DESIGN VEREINEN"
+   },
+   {
+    "key": "16/19.2 400 Geist",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "NUR FÜR MEMBER"
+   },
+   {
+    "key": "16/49 600 Geist uppercase",
+    "fontSize": 16,
+    "lineHeight": 49,
+    "fontWeight": "600",
+    "fontFamily": "Geist",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Zur Filial-Suche"
+   },
+   {
+    "key": "16/21.76 700 Geist",
+    "fontSize": 16,
+    "lineHeight": 21.76,
+    "fontWeight": "700",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Vertrag widerrufen"
+   },
+   {
+    "key": "14/40 400 Geist",
+    "fontSize": 14,
+    "lineHeight": 40,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Suche"
+   },
+   {
+    "key": "14/23 400 Geist",
+    "fontSize": 14,
+    "lineHeight": 23,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "230,00 €"
+   },
+   {
+    "key": "14/19.04 400 Geist capitalize",
+    "fontSize": 14,
+    "lineHeight": 19.04,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "capitalize",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Deutsch"
+   },
+   {
+    "key": "12/12 400 Geist",
+    "fontSize": 12,
+    "lineHeight": 12,
+    "fontWeight": "400",
+    "fontFamily": "Geist",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "-30%"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(40, 39, 39)",
+    "n": 113
+   },
+   {
+    "color": "rgb(96, 96, 106)",
+    "n": 32
+   },
+   {
+    "color": "rgb(0, 20, 137)",
+    "n": 12
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 8
+   },
+   {
+    "color": "rgb(208, 29, 27)",
+    "n": 1
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.54)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 40,
+   "right": 33,
+   "content": 1367,
+   "leftCommon": {
+    "x": 40,
+    "n": 22
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":122,"background":"rgb(255, 255, 255)","paddingTop":1,"paddingBottom":1,"selectorHint":"header#headercontent.l-header","firstText":"Suche"},
+  {"i":1,"region":"main","y":162,"h":1185,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.l-section.m-full_bleed","firstText":"NUR FÜR MEMBER"},
+  {"i":2,"region":"main","y":1411,"h":526,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.l-section","firstText":"NUR FÜR DICH AUSGEWÄHLT"},
+  {"i":3,"region":"main","y":2000,"h":2932,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.l-section","firstText":"LAST SEASONS"},
+  {"i":4,"region":"main","y":4996,"h":507,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.l-section","firstText":"UNSERE BESTSELLER"},
+  {"i":5,"region":"main","y":5567,"h":553,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.l-section","firstText":"INSPIRATION & NEUHEITEN"},
+  {"i":6,"region":"main","y":6184,"h":198,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.l-section","firstText":"BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE KOMFORT UND DESIGN VE…"},
+  {"i":7,"region":"footer","y":6447,"h":862,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#footercontent.l-page-footer.b-footer","firstText":"Newsletter"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Suche","x":40,"y":21,"w":240,"h":40,"fontFamily":"Geist","fontSize":14,"lineHeight":40,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.54)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":260,"y":29,"w":20,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":640,"y":28,"w":160,"h":26,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":1156,"y":22,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.birkenstock.com/de/storelocator/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"link","text":"Stores","x":1149,"y":46,"w":33,"h":14,"fontFamily":"Geist","fontSize":10,"lineHeight":13.6,"fontWeight":"400","letterSpacing":0.7,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/storelocator/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":1217,"y":20,"w":20,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.birkenstock.com/de/login/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"link","text":"Anmelden","x":1201,"y":46,"w":51,"h":14,"fontFamily":"Geist","fontSize":10,"lineHeight":13.6,"fontWeight":"400","letterSpacing":0.7,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/login/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":1288,"y":20,"w":20,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.birkenstock.com/de/wishlist/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"link","text":"Wunschliste","x":1267,"y":46,"w":63,"h":14,"fontFamily":"Geist","fontSize":10,"lineHeight":13.6,"fontWeight":"400","letterSpacing":0.7,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/wishlist/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":1362,"y":20,"w":20,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.birkenstock.com/de/warenkorb/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"link","text":"Warenkorb","x":1345,"y":46,"w":55,"h":14,"fontFamily":"Geist","fontSize":10,"lineHeight":13.6,"fontWeight":"400","letterSpacing":0.7,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/warenkorb/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Geschenkideen","x":257,"y":61,"w":140,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1,"href":"/de/geschenkideen/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Neu","x":397,"y":61,"w":54,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/neue-kollektion/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Damen","x":451,"y":61,"w":76,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/damen/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Herren","x":527,"y":61,"w":75,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/herren/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Kinder","x":602,"y":61,"w":74,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/kinder/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Last Seasons","x":675,"y":61,"w":126,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/last-seasons/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Berufe","x":801,"y":61,"w":75,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/professional/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Care Essentials","x":876,"y":61,"w":142,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/care-essentials/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"1774","x":1019,"y":61,"w":57,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/1774/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Journal","x":1102,"y":61,"w":82,"h":59,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/journal/","scroll":"sticky 0"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Tokio Shearling Taupe","x":0,"y":162,"w":1440,"h":613,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,612],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-11-cut-off-promo/tokio-shearling-desktop.jpg?format=webp&width=1600&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=member-sale-XMAS20"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"NUR FÜR MEMBER","x":64,"y":370,"w":184,"h":21,"fontFamily":"Geist","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":3.2,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"WEIHNACHTS-COUNTDOWN","x":64,"y":402,"w":380,"h":46,"fontFamily":"Birkentype","fontSize":40,"lineHeight":46,"fontWeight":"700","letterSpacing":-0.8,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"–20 % mit dem Code XMAS20 ²","x":64,"y":472,"w":380,"h":27,"fontFamily":"Geist","fontSize":20,"lineHeight":27.2,"fontWeight":"400","letterSpacing":1.4,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"FÜR DAMEN","x":64,"y":523,"w":153,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=member-sale-women-XMAS20"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"FÜR HERREN","x":227,"y":523,"w":162,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=member-sale-men-XMAS20"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"NACH KATEGORIE SHOPPEN","x":40,"y":859,"w":1360,"h":46,"fontFamily":"Birkentype","fontSize":40,"lineHeight":46,"fontWeight":"700","letterSpacing":-0.8,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Highwood Mid Wire Buckle Black","x":40,"y":937,"w":334,"h":334,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,360],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-10-22-winter-collection/winter-women-1-1.jpg?format=webp&width=400&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=women"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"DAMEN","x":40,"y":1287,"w":113,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=women"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Highwood Chelsea Velvet grey","x":382,"y":937,"w":334,"h":334,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,360],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-10-22-winter-collection/men-highwood-1-1.jpg?format=webp&width=400&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=men"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"HERREN","x":382,"y":1287,"w":121,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=men"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Arizona Big Buckle Shearling Habana","x":724,"y":937,"w":334,"h":334,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,360],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-10-22-winter-collection/shearling-sandals-1-1.jpg?format=webp&width=400&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=products-sandals"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"SANDALEN","x":724,"y":1287,"w":144,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=products-sandals"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Highwood Chelsea Chocolate","x":1066,"y":937,"w":334,"h":334,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,360],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/chelsea-boot.jpg?format=webp&width=400&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=products-shoes"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"SCHUHE","x":1066,"y":1287,"w":123,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=products-shoes"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"NUR FÜR DICH AUSGEWÄHLT","x":40,"y":1411,"w":416,"h":46,"fontFamily":"Birkentype","fontSize":40,"lineHeight":46,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1330,"y":1422,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1370,"y":1422,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Boston Lammfell Veloursleder - main image","x":40,"y":1489,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw96afec3e/1032440/1032440.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Boston Lammfell","x":40,"y":1818,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Veloursleder","x":40,"y":1844,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Dark Tea","x":40,"y":1863,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"195,00 €","x":40,"y":1890,"w":68,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":325,"y":1496,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Neu","x":48,"y":1497,"w":39,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zermatt Premium Shearling Veloursleder - main image","x":365,"y":1489,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dwafc36caa/1032620/1032620.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Zermatt Premium Shearling","x":365,"y":1818,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Veloursleder","x":365,"y":1844,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Lavender Sky","x":365,"y":1863,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"180,00 €","x":365,"y":1890,"w":68,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":650,"y":1496,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Member Exclusive","x":373,"y":1497,"w":126,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Neu","x":503,"y":1497,"w":39,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Boston Lammfell Veloursleder - main image","x":690,"y":1489,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw9e08ecd6/1033166/1033166.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Boston Lammfell","x":690,"y":1818,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Veloursleder","x":690,"y":1844,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Velvet Gray","x":690,"y":1863,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"195,00 €","x":690,"y":1890,"w":68,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":974,"y":1496,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Member Exclusive","x":698,"y":1497,"w":126,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Neu","x":828,"y":1497,"w":39,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Ersatzfußbett Lammfell Zermatt / Andermatt Wolle - main image","x":1014,"y":1489,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dwebd723d5/1015079/1015079.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Ersatzfußbett Lammfell Zermatt / Andermatt","x":1014,"y":1818,"w":317,"h":37,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":2,"href":"/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Wolle","x":1014,"y":1862,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Weiß","x":1014,"y":1881,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"60,00 €","x":1014,"y":1908,"w":61,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1299,"y":1496,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Boston Weichbettung Veloursleder - main image","x":1339,"y":1489,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dwe9d6a33a/560771/560771.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Boston Weichbettung","x":1339,"y":1818,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Veloursleder","x":1339,"y":1844,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Taupe","x":1339,"y":1863,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"165,00 €","x":1339,"y":1890,"w":68,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Boston Soft Footbed Concrete Gray","x":0,"y":2000,"w":1440,"h":450,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,450],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/lss-boston-desktop.jpg?format=webp&width=1600&quality=80","href":"https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"LAST SEASONS","x":64,"y":2143,"w":376,"h":46,"fontFamily":"Birkentype","fontSize":40,"lineHeight":46,"fontWeight":"700","letterSpacing":-0.8,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Bis zu 30 % Rabatt. Nur für Member.","x":64,"y":2213,"w":376,"h":27,"fontFamily":"Geist","fontSize":20,"lineHeight":27.2,"fontWeight":"400","letterSpacing":1.4,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"EINLOGGEN & SHOPPEN","x":64,"y":2264,"w":258,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"MUST-HAVES DER SAISON","x":40,"y":2534,"w":1360,"h":46,"fontFamily":"Birkentype","fontSize":40,"lineHeight":46,"fontWeight":"700","letterSpacing":-0.8,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Arizona Big Buckle Metallic Silver","x":40,"y":2612,"w":676,"h":676,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[719,719],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/gifting-arizona-silver.jpg?format=webp&width=768&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=gift-ideas"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"DIE ZEIT DES SCHENKENS IST DA","x":40,"y":3304,"w":676,"h":20,"fontFamily":"Geist","fontSize":20,"lineHeight":20.4,"fontWeight":"700","letterSpacing":-0.4,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Mach dieses Weihnachtsfest unvergesslich.","x":40,"y":3335,"w":676,"h":22,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"GESCHENKIDEEN ENTDECKEN","x":40,"y":3381,"w":309,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=gift-ideas"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Maria Carafe","x":724,"y":2612,"w":676,"h":676,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[719,719],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/maria-1-1.jpg?format=webp&width=768&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=products-shoes-collection"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"BÜROLOOKS","x":724,"y":3304,"w":676,"h":20,"fontFamily":"Geist","fontSize":20,"lineHeight":20.4,"fontWeight":"700","letterSpacing":-0.4,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Für mehr Gelassenheit. Und Halt.","x":724,"y":3335,"w":676,"h":22,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"SCHUHE & CLOGS","x":724,"y":3381,"w":205,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=products-shoes-collection"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zermatt Shearling Dark Blue","x":40,"y":3525,"w":676,"h":676,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[719,719],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/homeshoes-1-1.jpg?format=webp&width=768&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=products-slippers"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"KOMFORT, DER BLEIBT","x":40,"y":4217,"w":676,"h":20,"fontFamily":"Geist","fontSize":20,"lineHeight":20.4,"fontWeight":"700","letterSpacing":-0.4,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Anziehen. Zu Hause fühlen.","x":40,"y":4247,"w":676,"h":22,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"HAUSSCHUHE","x":40,"y":4293,"w":172,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=products-slippers"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Prescott Tabacco Brown","x":724,"y":3525,"w":676,"h":676,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[719,719],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/women-clp-1-1-winter.jpg?format=webp&width=768&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=themes-new-collection"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"NEUE WINTERKOLLEKTION","x":724,"y":4217,"w":676,"h":20,"fontFamily":"Geist","fontSize":20,"lineHeight":20.4,"fontWeight":"700","letterSpacing":-0.4,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Stark im Stil. Stark im Alltag.","x":724,"y":4247,"w":676,"h":22,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"JETZT ENTDECKEN","x":724,"y":4293,"w":214,"h":44,"fontFamily":"Geist","fontSize":16,"lineHeight":17.92,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=themes-new-collection"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Boston Shearling Velvet Gray","x":40,"y":4405,"w":692,"h":518,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1189,891],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/boston-shearling-desktop.jpg?format=webp&width=1280&quality=80"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"MEMBER EXCLUSIVES","x":764,"y":4429,"w":540,"h":46,"fontFamily":"Birkentype","fontSize":40,"lineHeight":46,"fontWeight":"700","letterSpacing":-0.8,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Alle Produkte entdecken","x":764,"y":4495,"w":204,"h":32,"fontFamily":"Geist","fontSize":16,"lineHeight":30.4,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"center","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=member-exclusive"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Boston Shearling Suede Leather","x":764,"y":4559,"w":263,"h":263,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[2000,2000],"src":"https://stg.birkenstock.com/on/demandware.static/-/Sites-master-catalog-emea/default/dw85fc5f86/1033166/1033166.jpg?sw=300","href":"https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Boston Lammfell","x":764,"y":4834,"w":263,"h":21,"fontFamily":"Geist","fontSize":16,"lineHeight":20.8,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Veloursleder","x":764,"y":4863,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Velvet Gray","x":764,"y":4882,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"195,00 €","x":764,"y":4909,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Birmingham Moc Natural Leather Oiled","x":1035,"y":4559,"w":263,"h":263,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[2000,2000],"src":"https://stg.birkenstock.com/on/demandware.static/-/Sites-master-catalog-emea/default/dw82dc1fba/1032644/1032644.jpg?sw=300","href":"https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Birmingham Moc","x":1035,"y":4834,"w":263,"h":21,"fontFamily":"Geist","fontSize":16,"lineHeight":20.8,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Naturleder Geölt","x":1035,"y":4863,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Roast","x":1035,"y":4882,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"350,00 €","x":1035,"y":4909,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zermatt Premium Shearling Suede Leather","x":1306,"y":4559,"w":263,"h":263,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[2000,2000],"src":"https://stg.birkenstock.com/on/demandware.static/-/Sites-master-catalog-emea/default/dw848699a0/1032620/1032620.jpg?sw=300","href":"https://www.birkenstock.com/de/product/?pid=zermattpremium-smu-suedeleather-0-rubber-u_12347"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Zermatt Premium Shearling","x":1306,"y":4834,"w":263,"h":21,"fontFamily":"Geist","fontSize":16,"lineHeight":20.8,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=zermattpremium-smu-suedeleather-0-rubber-u_12347"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Veloursleder","x":1306,"y":4863,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=zermattpremium-smu-suedeleather-0-rubber-u_12347"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Lavender Sky","x":1306,"y":4882,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=zermattpremium-smu-suedeleather-0-rubber-u_12347"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"180,00 €","x":1306,"y":4909,"w":263,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/product/?pid=zermattpremium-smu-suedeleather-0-rubber-u_12347"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1342,"y":4499,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1376,"y":4499,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"UNSERE BESTSELLER","x":40,"y":4996,"w":302,"h":46,"fontFamily":"Birkentype","fontSize":40,"lineHeight":46,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1330,"y":5007,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":4,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1370,"y":5007,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"Boston Veloursleder - main image","x":40,"y":5074,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw81e57169/1031485/1031485.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h3","text":"Boston","x":40,"y":5403,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Veloursleder","x":40,"y":5429,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Charcoal","x":40,"y":5448,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"230,00 €","x":40,"y":5475,"w":68,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"161,00 €","x":116,"y":5475,"w":64,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"-30%","x":188,"y":5476,"w":47,"h":22,"fontFamily":"Geist","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":5},
+  {"section":4,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":325,"y":5082,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"Member Offer","x":48,"y":5082,"w":100,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"-30%","x":152,"y":5082,"w":47,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"Boston Lammfell Veloursleder - main image","x":365,"y":5074,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw0434c4a3/1001140/1001140.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h3","text":"Boston Lammfell","x":365,"y":5403,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Veloursleder","x":365,"y":5429,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Mink","x":365,"y":5448,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"195,00 €","x":365,"y":5475,"w":68,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":650,"y":5082,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"Amsterdam Wrapped Veloursleder - main image","x":690,"y":5074,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw0fb309a0/1032516/1032516.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h3","text":"Amsterdam Wrapped","x":690,"y":5403,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Veloursleder","x":690,"y":5429,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Taupe","x":690,"y":5448,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"145,00 €","x":690,"y":5475,"w":68,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":974,"y":5082,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"Neu","x":698,"y":5082,"w":39,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"Uppsala Mid Naturleder - main image","x":1014,"y":5074,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw031bbec8/1032796/1032796.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h3","text":"Uppsala Mid","x":1014,"y":5403,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Naturleder","x":1014,"y":5429,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Carafe","x":1014,"y":5448,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"170,00 €","x":1014,"y":5475,"w":67,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1299,"y":5082,"w":24,"h":25,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"Nur bei BIRKENSTOCK","x":1022,"y":5082,"w":151,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"Neu","x":1178,"y":5082,"w":39,"h":24,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"start","color":"rgb(0, 20, 137)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":"link","text":"Boston Weichbettung Veloursleder - main image","x":1339,"y":5074,"w":317,"h":317,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[490,490],"src":"https://www.birkenstock.com/dw/image/v2/BLFX_PRD/on/demandware.static/-/Sites-master-catalog-emea/default/dw4c9e918b/660471/660471.jpg?sw=490&sh=490&sm=fit&q=65","href":"/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h3","text":"Boston Weichbettung","x":1339,"y":5403,"w":317,"h":18,"fontFamily":"Geist","fontSize":16,"lineHeight":18.4,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Veloursleder","x":1339,"y":5429,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Schwarz","x":1339,"y":5448,"w":317,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"165,00 €","x":1339,"y":5475,"w":68,"h":23,"fontFamily":"Geist","fontSize":14,"lineHeight":23,"fontWeight":"600","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"INSPIRATION & NEUHEITEN","x":40,"y":5599,"w":1360,"h":46,"fontFamily":"Birkentype","fontSize":40,"lineHeight":46,"fontWeight":"700","letterSpacing":-0.8,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Lutry Premium Shearling Taupe","x":40,"y":5677,"w":334,"h":334,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,360],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-11-cut-off-promo/shearling-lutry-1-1.jpg?format=webp&width=400&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=materials-shearling"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"LAMMFELL","x":40,"y":6027,"w":334,"h":20,"fontFamily":"Geist","fontSize":20,"lineHeight":20.4,"fontWeight":"700","letterSpacing":-0.4,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Jetzt einkuscheln","x":40,"y":6072,"w":151,"h":32,"fontFamily":"Geist","fontSize":16,"lineHeight":30.4,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=materials-shearling"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Utti Lace Rust","x":382,"y":5677,"w":334,"h":334,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,360],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/fitting.room.junkie_2026-10-31_4367324397.jpg?format=webp&width=400&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"SHOP THE LOOK","x":382,"y":6027,"w":334,"h":20,"fontFamily":"Geist","fontSize":20,"lineHeight":20.4,"fontWeight":"700","letterSpacing":-0.4,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Für Ihn","x":382,"y":6072,"w":59,"h":32,"fontFamily":"Geist","fontSize":16,"lineHeight":30.4,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"1774 Arizona Spikes Black","x":724,"y":5677,"w":334,"h":334,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,360],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-12-1-christmas/1774-9-banner-candems-ml.jpg?format=webp&width=400&quality=80","href":"https://www.birkenstock.com/c/1774-camdens-clubs"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"1774","x":724,"y":6027,"w":334,"h":20,"fontFamily":"Geist","fontSize":20,"lineHeight":20.4,"fontWeight":"700","letterSpacing":-0.4,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Camden 's Clubs","x":724,"y":6072,"w":140,"h":32,"fontFamily":"Geist","fontSize":16,"lineHeight":30.4,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/c/1774-camdens-clubs"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":"link","text":"Arizona Droplet Buckle High-Shine Thyme","x":1066,"y":5677,"w":334,"h":334,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,360],"src":"https://dxp-global.birkenstock.com/globalassets/regional-content-eu/01-eu-home/2026/26-11-02-update/arizona-thyme.jpg?format=webp&width=400&quality=80","href":"https://www.birkenstock.com/de/search/?cgid=colour-trends-green"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"THYME","x":1066,"y":6027,"w":334,"h":20,"fontFamily":"Geist","fontSize":20,"lineHeight":20.4,"fontWeight":"700","letterSpacing":-0.4,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Alle Produkte entdecken","x":1066,"y":6072,"w":204,"h":32,"fontFamily":"Geist","fontSize":16,"lineHeight":30.4,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"left","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/search/?cgid=colour-trends-green"},
+  {"section":6,"region":"main","kind":"text","tag":"h1","role":"h1","text":"BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE KOMFORT UND DESIGN VEREINEN","x":108,"y":6228,"w":1224,"h":24,"fontFamily":"Geist","fontSize":18,"lineHeight":24.48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"-webkit-center","color":"rgb(40, 39, 39)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":null,"text":"Willkommen bei BIRKENSTOCK, wo Premium-Schuhe zu Hause sind. Mit einer Traditio…","x":108,"y":6252,"w":1224,"h":87,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(40, 39, 39)","lines":4},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr erfahren","x":478,"y":6317,"w":101,"h":21,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(40, 39, 39)","lines":1,"href":"javascript: homeSeoShowmore();"},
+  {"section":7,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Newsletter","x":40,"y":6495,"w":380,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Jetzt BIRKENSTOCK Newsletter abonnieren und 10 € Gutschein sichern","x":40,"y":6522,"w":380,"h":38,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":2},
+  {"section":7,"region":"footer","kind":"text","tag":"label","role":null,"text":"E-Mail-Adresse eingeben","x":56,"y":6603,"w":191,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":null,"text":"*","x":238,"y":6603,"w":7,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(208, 29, 27)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"input","role":"field","text":"dwfrm_emailsubscribe_email","x":40,"y":6589,"w":380,"h":48,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Filiale finden","x":520,"y":6495,"w":400,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Finde eine BIRKENSTOCK Filiale","x":520,"y":6522,"w":400,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Zur Filial-Suche","x":520,"y":6589,"w":400,"h":48,"fontFamily":"Geist","fontSize":16,"lineHeight":49,"fontWeight":"600","letterSpacing":1.12,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1,"href":"https://www.birkenstock.com/de/storelocator/"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":621,"y":6601,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.birkenstock.com/de/storelocator/"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Zahlungsmethoden¹","x":1000,"y":6495,"w":400,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"Visa","x":1000,"y":6530,"w":36,"h":24,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"MasterCard","x":1044,"y":6530,"w":36,"h":24,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"American Express","x":1088,"y":6530,"w":36,"h":24,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"PayPal","x":1132,"y":6530,"w":36,"h":24,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"ApplePay","x":1176,"y":6530,"w":36,"h":24,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"Klarna","x":1220,"y":6530,"w":36,"h":24,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Versand mit","x":1000,"y":6578,"w":400,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"DHL","x":1000,"y":6613,"w":36,"h":24,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"Hermes","x":1044,"y":6613,"w":36,"h":24,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":"h3","text":"Über BIRKENSTOCK","x":40,"y":6736,"w":154,"h":18,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Unternehmen","x":40,"y":6764,"w":110,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/unternehmen/about-us-company/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Geschichte","x":40,"y":6797,"w":92,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/journal/heritage/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Marken","x":40,"y":6831,"w":61,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/marken/about-us-brands/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Verantwortung","x":40,"y":6865,"w":121,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/verantwortung/about-us-responsibility/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":40,"y":6899,"w":89,"h":32,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":5,"href":"https://careers.birkenstock-group.com/de/de"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":105,"y":6903,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://careers.birkenstock-group.com/de/de"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Presse","x":40,"y":6935,"w":80,"h":32,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":5,"href":"https://www.birkenstock-group.com/de/en/press/"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":96,"y":6939,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.birkenstock-group.com/de/en/press/"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":"h3","text":"Wissenswertes","x":263,"y":6736,"w":134,"h":18,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Materialien","x":263,"y":6764,"w":92,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/wissenswertes/materialien/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Passform","x":263,"y":6797,"w":77,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/things-to-know/fit-guide/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fußbett","x":263,"y":6831,"w":64,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/wissenswertes/fussbett/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Schuhpflege","x":263,"y":6865,"w":104,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/wissenswertes/schuhpflege/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Langlebigkeit","x":263,"y":6899,"w":112,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/wissenswertes/langlebigkeit/"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":"h3","text":"Service & Hilfe","x":486,"y":6736,"w":128,"h":18,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Kontakt","x":486,"y":6764,"w":64,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/service-contact/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Zahlungsarten","x":486,"y":6797,"w":118,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/zahlungsarten/customer-service-payment/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Versand & Lieferung","x":486,"y":6831,"w":166,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/versand/customer-service-shipping/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Rücksendung","x":486,"y":6865,"w":111,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/service-returns.html"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Häufige Fragen (FAQ)","x":486,"y":6899,"w":173,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/faq-main/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Erklärung zur Barrierefreiheit","x":486,"y":6932,"w":203,"h":52,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":2,"href":"https://www.birkenstock.com/de/accessibility-statement.html"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":"h3","text":"Rechtliches","x":709,"y":6736,"w":106,"h":18,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":709,"y":6764,"w":90,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/impressum/legal-imprint.html"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutzerklärung","x":709,"y":6797,"w":183,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/datenschutz/legal-privacy.html"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":null,"text":"Cookie-Einstellungen","x":709,"y":6831,"w":176,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"AGB","x":709,"y":6865,"w":35,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/agb/legal-terms-and-conditions.html"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Widerrufsbelehrung","x":709,"y":6899,"w":162,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/agb/legal-terms-and-conditions.html#revocation"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vertrag widerrufen","x":709,"y":6932,"w":165,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"700","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/service-contact/?preselected=orderCancellation"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":"h3","text":"Geschenkgutschein","x":932,"y":6736,"w":172,"h":18,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Geschenkgutschein kaufen","x":932,"y":6764,"w":203,"h":52,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":2,"href":"https://www.birkenstock.com/de/gutschein-kaufen/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Guthaben prüfen","x":932,"y":6819,"w":138,"h":30,"fontFamily":"Geist","fontSize":16,"lineHeight":21.76,"fontWeight":"400","letterSpacing":1.12,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":1,"href":"https://www.birkenstock.com/de/balancecheck/"},
+  {"section":7,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"BIRKENSTOCK folgen auf","x":1155,"y":6734,"w":245,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"600","letterSpacing":0.98,"textTransform":"uppercase","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Es gibt immer was Neues zu entdecken","x":1155,"y":6761,"w":245,"h":38,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(96, 96, 106)","lines":2},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":"link","text":"","x":1155,"y":6814,"w":33,"h":33,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg","href":"https://www.instagram.com/birkenstock/"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":"link","text":"","x":1208,"y":6814,"w":33,"h":33,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg","href":"https://x.com/BIRKENSTOCKUSA/"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":"link","text":"","x":1261,"y":6814,"w":33,"h":33,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg","href":"https://www.facebook.com/birkenstock/"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":"link","text":"","x":1314,"y":6814,"w":33,"h":33,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg","href":"https://de.pinterest.com/birkenstockeurope/"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":"link","text":"","x":1367,"y":6814,"w":33,"h":33,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg","href":"https://www.youtube.com/birkenstocktv"},
+  {"section":7,"region":"footer","kind":"image","tag":"img","role":"button","text":"","x":60,"y":7041,"w":24,"h":17,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[32,22],"src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/default/dw9174d940/images/icons/flag-de.svg"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":"button","text":"Deutschland","x":98,"y":7030,"w":130,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"none","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":"button","text":"Deutsch","x":98,"y":7049,"w":130,"h":19,"fontFamily":"Geist","fontSize":14,"lineHeight":19.04,"fontWeight":"400","letterSpacing":0.98,"textTransform":"capitalize","textAlign":"start","color":"rgb(40, 39, 39)","lines":1},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"button","text":"","x":228,"y":7037,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"","x":680,"y":7009,"w":80,"h":80,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"image","tag":"i","role":null,"text":"","x":1317,"y":7033,"w":83,"h":32,"bg":true,"fit":"auto","src":"https://www.birkenstock.com/on/demandware.static/Sites-EU-Site/-/de_DE/v1797257711493/images/footer-icons.svg"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":null,"text":"© 2026 BIRKENSTOCK Europe GmbH","x":0,"y":7121,"w":1440,"h":16,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"center","color":"rgb(96, 96, 106)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"1 Die BIRKENSTOCK Europe GmbH behält sich das Recht vor, im Einzelfall bestimmt…","x":144,"y":7157,"w":1152,"h":152,"fontFamily":"Geist","fontSize":12,"lineHeight":16.32,"fontWeight":"400","letterSpacing":0.84,"textTransform":"none","textAlign":"center","color":"rgb(96, 96, 106)","lines":5}
+ ]
+}

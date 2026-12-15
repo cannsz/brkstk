@@ -1,27 +1,178 @@
-.cards > ul {
-  list-style: none;
-  margin: 0;
+/* cards — source distribution grids; values: stardust/prototypes/de-proposed.css (card grids) */
+
+/* section style carried by this block until C-final moves it into styles.css
+   (stardust/rollout/foundation-requests.md): the inspiration section runs edge to edge */
+main > .section.insp > div {
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(257px, 1fr));
-  gap: 24px;
 }
 
-.cards > ul > li {
-  border: 1px solid #dadada;
-  background-color: var(--background-color);
+main > .section.insp {
+  margin-bottom: 32px;
 }
 
-.cards .cards-card-body {
-  margin: 16px;
+.cards {
+  margin-top: 32px;
+  padding: 0;
 }
 
-.cards .cards-card-image {
-  line-height: 0;
+.cards .cards-heading {
+  padding: 24px 16px;
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36.8px;
+  letter-spacing: -0.02em;
 }
 
-.cards > ul > li img {
+.cards .cards-heading :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+
+.cards .cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.cards.mcol .cards-grid {
+  flex-flow: row wrap;
+  gap: 16px 8px;
+}
+
+.cards .card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cards.mcol .card {
+  flex: 0 0 calc(50% - 4px);
+}
+
+.cards .card-media {
+  display: block;
+}
+
+.cards .card-media picture {
+  display: block;
+}
+
+.cards .card-media img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
+  aspect-ratio: 1;
   object-fit: cover;
+}
+
+.cards .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 9.6px;
+  padding: 16px;
+}
+
+.cards.mcol .card-body {
+  gap: 10.4px;
+}
+
+.cards .card-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 10.6px;
+  align-self: stretch;
+}
+
+.cards .card-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 20.4px;
+  letter-spacing: -0.02em;
+}
+
+.cards .card-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+
+.cards .card-text {
+  font-size: 16px;
+  line-height: 21.76px;
+  letter-spacing: var(--ls);
+}
+
+.cards .card-cta a.button.primary {
+  display: flex;
+  width: 100%;
+}
+
+.cards .card-cta.is-link {
+  align-self: flex-start;
+  border: 1px solid transparent;
+  line-height: 30.4px;
+}
+
+.cards .card-cta a.button.secondary {
+  display: inline;
+  padding: 0 0 0.15em;
+  border: 0;
+  font-weight: 400;
+  line-height: 30.4px;
+  text-decoration: none;
+  background-image: linear-gradient(currentcolor, currentcolor);
+  background-position: 50% 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 0.0625em;
+  transition: background-size 0.15s ease;
+}
+
+.cards .card-cta a.button.secondary:hover {
+  background-color: transparent;
+  background-size: 0 0.0625em;
+}
+
+@media (width >= 768px) {
+  main > .section.insp {
+    margin-bottom: 64px;
+  }
+
+  .cards {
+    margin-top: 52px;
+    padding: 32px var(--gutter) 0;
+  }
+
+  .cards .cards-heading {
+    margin-bottom: 32px;
+    padding: 0;
+    font-size: 40px;
+    line-height: 46px;
+  }
+
+  .cards .cards-grid,
+  .cards.mcol .cards-grid {
+    flex-flow: row nowrap;
+    gap: 8px;
+  }
+
+  .cards .card,
+  .cards.mcol .card {
+    flex: 1 1 0;
+  }
+
+  .cards .card-body,
+  .cards.mcol .card-body {
+    align-items: flex-start;
+    gap: 24px;
+    padding: 16px 0;
+  }
+
+  .cards .card-cta a.button.primary {
+    display: inline-flex;
+    width: auto;
+  }
 }

@@ -1,0 +1,114 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-15T12:49:47.463Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/de-1440/live-snapshot.json",
+  "capturedAt": "2026-12-15T10:22:51.371Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 1,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 1,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 225,
+   "textNodes": 321,
+   "controls": 198,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.product-rail.block > div.rail-track > div.tile > a.tile-image",
+    "text": "",
+    "cutMin": 216,
+    "cutMax": 216
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-title > h3#boston-weichbettung > a",
+    "text": "boston weichbettung",
+    "cutMin": 216,
+    "cutMax": 216
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-title > h3#boston-weichbettung > a",
+    "text": "boston weichbettung",
+    "cutMin": 65,
+    "cutMax": 65
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.spot-track",
+    "path": "div.spot-track > div.spot-list > div.spot-slide > a.pcard",
+    "text": "zermatt premium shearlingvelourslederlavender sky180,00 €",
+    "cutMin": 129,
+    "cutMax": 129
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.spot-track",
+    "path": "a.pcard > div.pcard-details > div.pcard-headline > p",
+    "text": "zermatt premium shearling",
+    "cutMin": 74,
+    "cutMax": 74
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 224,
+   "textNodes": 322,
+   "controls": 201,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

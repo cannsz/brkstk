@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.birkenstock.com/de",
+  "width": 1440,
+  "at": "2026-12-15T10:25:01.625Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-15T10:25:01.625Z",
+    "height": 7309
+  }
+}

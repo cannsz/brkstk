@@ -1,0 +1,33 @@
+{
+  "_provenance": { "writtenBy": "stardust:replica", "writtenAt": "2026-12-15T11:08:19Z" },
+  "pageTypes": {
+    "home": {
+      "slug": "de",
+      "url": "https://www.birkenstock.com/de",
+      "prototype": "stardust/prototypes/de-proposed.html",
+      "status": "approved",
+      "approvedBy": "hands-off",
+      "gates": {
+        "1440": { "rounds": 3, "decision": "accept-residual", "pixelAligned": 0.23, "pixelUnaligned": 0.92, "offsets": "4 steps, 4px (+1 y4251, -1 y6079, +1 y6321, +1 y7309)", "heightDelta": -2, "contentDiff": "0 red / 0 nothing-lost", "visualDiff": 0, "chromeParity": "quiet", "headerCrop": "99.65%", "footerCrop": "99.13%", "clipped": 0, "overflow": "none" },
+        "360": { "rounds": 3, "decision": "accept-residual", "pixelAligned": 0.43, "pixelUnaligned": 1.44, "offsets": "3 steps, 3px (+1 y6558, +1 y8716, -1 y8774)", "heightDelta": -1, "contentDiff": "0 red / 0 nothing-lost", "visualDiff": 0, "chromeParity": "quiet", "headerCrop": "99.46%", "footerCrop": "98.68%", "clipped": 0, "overflow": "none" },
+        "capProbe": "PASS at 2560 (sections capped 1920px)"
+      },
+      "residuals": [
+        { "kind": "subpixel-offset", "detail": "1px offset steps from fractional line positions (1440: 4, 360: 3), within the 8px bound", "permanent": false },
+        { "kind": "box-width", "detail": "360: hero-1 heading/text box 328 vs 322 px wide; text identical, one line both sides; no pixel effect", "permanent": true },
+        { "kind": "capture-state", "detail": "promo line rotates on live (timers held at capture); captured slide 2 of 3 shown at rest", "permanent": true }
+      ],
+      "captureState": [
+        { "what": "promo line carousel", "frozenAs": "slide 2 (60-Tage-Rückgaberecht)", "restoreAtDelivery": "rotates every 5 s with prev/next (implemented in de-proposed.js)" },
+        { "what": "newsletter flyin (auto drawer)", "frozenAs": "dismissed", "restoreAtDelivery": "auto-opening newsletter drawer — static-snapshot row 6 in dynamic-features.md, undecided" },
+        { "what": "product rails", "frozenAs": "settled DOM snapshot of recommendations", "restoreAtDelivery": "static-snapshot row 3 (catalogue stays on commerce platform)" }
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/de.json",
+        "compare": "stardust/replica/motion/de-compare.json",
+        "implemented": ["cta hover invert 200ms", "product-tile hover title colour", "menu-link hover background", "mega-menu flyout open on hover (opacity/visibility 150ms)", "back-to-top reveal on scroll (150ms)", "promo line rotation"],
+        "dead": ["header scroll classes m-header-scroll_up/down (header static, no visual morph)", "transition width 0ms (no visible change)", "transition bottom 150ms (back-to-top offset vs chat button, third-party chat not carried)"]
+      }
+    }
+  }
+}

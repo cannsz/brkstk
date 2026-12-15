@@ -1,0 +1,33 @@
+{
+  "frozenAt": "2026-12-15T12:48:30.710Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "aced2d9e72e2c3912535c938f58aa1e57b03eadbae949f828c5f80ad567627f5",
+    "blocks/footer/footer.js": "edf860b03c8e65c9cd25fd1cd1c68c48c591641a1fc2ba1b9bd499079a086e86",
+    "blocks/header/header.css": "642bb3ac8a2c00cb9510e9cb3f8edd3f21a4ac4ec5525e2fa672682a4ef2e0ff",
+    "blocks/header/header.js": "02cde3b8757267906e642735f1b022ad84f35e7815314b755fa41a4a41f89992",
+    "fonts/LICENSING.md": "310d1749cddc57a8e063d8f9f5bcecbfcadf9f7370e65438691c3a1e32f6fcf2",
+    "fonts/birkentype-regular.woff2": "8e822a3f54378cb59c7ad602038d0e724f181d2ef986b804443c5c6d611bd338",
+    "fonts/geist-light.woff2": "c626e1e72b0345a1739a0f59d385312995d4261a65bfa2a413b6f00a130ecf27",
+    "fonts/geist-medium.woff2": "304ab42ab90b360898b0e5f1ee4d3c53f56299e03a5a65d9544bf31cc14bb83e",
+    "fonts/geist-semibold.woff2": "1eb4dde7ee690823f210890cf5d2c8da0bd4a44dc9f88d640db3d7cc110ba172",
+    "head.html": "1d175962ac77d9e464232b024f926b91bf6e2cc60e650070331dc6dc572656e9",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "16eb4ff15d77d64ec96e8054e97beb84ba19f825b2d67b2fd2de1eadb78d26e6",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "b7cccc259dbaec62a82866ec144b7fb790659ecca77280d1ff58356b2c5c8dae",
+    "scripts/scripts.js": "c0ff66881434d58ec9d4ba340b908a6c731cd48fe2b425b54a60809adee228b5",
+    "styles/fonts.css": "99debc4e8b5f9d648ae2db6f45c3484994b5f42baea6fbf0e343b6615f87221d",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "02419d6ac210bfcbb5a776288cdaee5fb180f6dd0927683006601e833686a181",
+    "styles/tokens.css": "4c1cd2097d5be04c08b1f79a90a4f52cc272f3006214335601db3c5d8156bb14"
+  }
+}

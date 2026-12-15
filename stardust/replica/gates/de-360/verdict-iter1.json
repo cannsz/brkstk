@@ -1,0 +1,118 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/de-360/diff-iter1.png",
+    "json": "stardust/replica/gates/de-360/pixel-iter1.json",
+    "pct": 2.17,
+    "alignedPct": 0.51,
+    "alignedUsed": true,
+    "totalShift": 16,
+    "steps": [
+      {
+        "y": 3083,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 4674,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 5703,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 7426,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 7488,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 7681,
+        "shift": 1,
+        "cumulative": 3
+      },
+      {
+        "y": 8444,
+        "shift": -1,
+        "cumulative": 2
+      },
+      {
+        "y": 8822,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 9029,
+        "shift": 2,
+        "cumulative": 2
+      },
+      {
+        "y": 9077,
+        "shift": 1,
+        "cumulative": 3
+      },
+      {
+        "y": 9356,
+        "shift": -2,
+        "cumulative": 1
+      },
+      {
+        "y": 9433,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "offsets: 12 step(s), 16px total — +1px at y=3083, +1px at y=4674, −2px at y=5703, +1px at y=7426, +1px at y=7488, +1px at y=7681, … 6 more (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T10:41:30.262Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/de-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-360/clip-iter1.txt"
+    },
+    "header-contract": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/de-360/header-contract-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/de-360/live-snapshot.json",
+    "capturedAt": "2026-12-15T10:39:30.568Z",
+    "contentHash": "sha256:870882014758d45303c6465aafbcb4aea94a6027db8a035b378c8a196337cce9"
+  },
+  "structural": 3,
+  "nothingLost": 1,
+  "at": "2026-12-15T10:43:08.599Z"
+}

@@ -1,0 +1,17 @@
+{
+  "accepted": [
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Suche", "root": "header", "reason": "EW7: authored text may not live in a <button>; the trigger box is the wrapper, label is an authored <p> (crop-compare header 1440 99.60% / 360 98.98%)" },
+    { "probe": "chrome-parity", "kind": "ICON", "root": "header", "reason": "icon technique: <img> of the harvested live vector (icons/*.svg) instead of inline <svg>; same artwork, crop-compare header bands pass" },
+    { "probe": "chrome-parity", "kind": "ICON", "root": "footer", "reason": "icon technique: <img> of the harvested live vector / DA media instead of inline <svg>; crop-compare footer bands pass (1440 99.40% / 360 98.60%)" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "E-Mail-Adresse eingeben", "root": "footer", "reason": "EW: authored placeholder text is a <p> slotted over the input, not a <label>; 9px narrower text box, no visible delta" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "*", "root": "footer", "reason": "2px x offset of the required marker; within crop-compare footer band pass" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Über BIRKENSTOCK", "root": "footer", "reason": "EW7: accordion head is an authored <h3> filling the 328x56 row the source <button> occupies; text renders at the same place (footer 360 crop 98.60%)" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Wissenswertes", "root": "footer", "reason": "EW7 accordion head as authored <h3> (see Über BIRKENSTOCK)" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Service & Hilfe", "root": "footer", "reason": "EW7 accordion head as authored <h3> (see Über BIRKENSTOCK)" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Rechtliches", "root": "footer", "reason": "EW7 accordion head as authored <em> (open-by-default marker); row box on the wrapper" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Geschenkgutschein", "root": "footer", "reason": "EW7 accordion head as authored <h3> (see Über BIRKENSTOCK)" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Vertrag widerrufen", "root": "footer", "reason": "authored link inside <strong>; the source <b> row box sits on the wrapper; radius has no painted background" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Deutschland", "root": "footer", "reason": "EW7: locale selector label is an authored <p>; the 220/328x48 box is the wrapper" },
+    { "probe": "chrome-parity", "kind": "PAIR", "text": "Deutsch", "root": "footer", "reason": "EW7: locale selector label is an authored <p>; the box is the wrapper; capitalize applied via CSS" }
+  ]
+}

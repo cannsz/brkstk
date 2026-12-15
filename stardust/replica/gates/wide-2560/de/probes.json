@@ -1,0 +1,114 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-15T12:52:38.458Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 15,
+   "offPage": 224,
+   "textNodes": 321,
+   "controls": 198,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.spot-track",
+    "path": "a.pcard > div.pcard-details > div.pcard-headline > p",
+    "text": "bend low",
+    "cutMin": 3,
+    "cutMax": 79
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.spot-track",
+    "path": "a.pcard > div.pcard-details > div.pcard-headline > p",
+    "text": "london lammfell",
+    "cutMin": 0,
+    "cutMax": 11
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.product-rail.block > div.rail-track > div.tile > a.tile-image",
+    "text": "",
+    "cutMin": 397,
+    "cutMax": 397
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-title > h3#ersatzfußbett-lammfell-zermatt--andermatt > a",
+    "text": "ersatzfußbett lammfell zermatt / andermatt",
+    "cutMin": 397,
+    "cutMax": 397
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-title > h3#ersatzfußbett-lammfell-zermatt--andermatt > a",
+    "text": "ersatzfußbett lammfell zermatt / andermatt",
+    "cutMin": 174,
+    "cutMax": 174
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.spot-track",
+    "path": "div.spot-track > div.spot-list > div.spot-slide > a.pcard",
+    "text": "bend lownaturlederwhite/metallic silver160,00 €",
+    "cutMin": 191,
+    "cutMax": 191
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.spot-track",
+    "path": "div.spot-track > div.spot-list > div.spot-slide > a.pcard",
+    "text": "london lammfellveloursledermocca200,00 €",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.spot-track",
+    "path": "div.pcard-details > div.pcard-price > p > strong",
+    "text": "200,00 €",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.rail-track",
+    "path": "div.tile > div.tile-badges > ul > li",
+    "text": "neu",
+    "cutMin": 0,
+    "cutMax": 0
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

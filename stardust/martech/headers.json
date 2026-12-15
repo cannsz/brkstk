@@ -1,0 +1,12 @@
+{
+ "cache-control": "no-cache, no-store, must-revalidate",
+ "content-security-policy": "frame-ancestors 'self'",
+ "permissions-policy": "autoplay=(self 'https://player.vimeo.com')",
+ "server": "cloudflare",
+ "x-content-type-options": "nosniff",
+ "x-dw-request-base-id": "vV0SCTb8H2sBAAB_",
+ "x-frame-options": "SAMEORIGIN",
+ "x-sf-cc-requestlocale": "de_DE",
+ "x-sf-cc-siteid": "EU",
+ "x-xss-protection": "0"
+}

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "block",
+      "class": "block"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".header .hdr",
+      "description": "Sticky top row: search, logo, account icons; menu row below it at 1180+"
+    },
+    {
+      "part": "search",
+      "selector": ".header .hdr-search",
+      "description": "Search toggle (authored label) opening the search overlay"
+    },
+    {
+      "part": "logo",
+      "selector": ".header .hdr-middle a",
+      "description": "Brand link with the :birkenstock-logo: icon"
+    },
+    {
+      "part": "tools",
+      "selector": ".header .hdr-right li",
+      "repeats": true,
+      "description": "Icon links (Stores, Anmelden, Wunschliste, Warenkorb); Stores and Wunschliste hide below 768"
+    },
+    {
+      "part": "menu-item",
+      "selector": ".header .hdr-menu-item",
+      "repeats": true,
+      "description": "Top-level category; hover flyout at 1180+, drawer row with sub panel below"
+    },
+    {
+      "part": "flyout",
+      "selector": ".header .hdr-flyout",
+      "description": "Mega-menu panel: columns of groups, Top-Styles strip"
+    },
+    {
+      "part": "flyout-group",
+      "selector": ".header .hdr-group",
+      "repeats": true,
+      "description": "Column: is-head (bold lead, authored in <strong>), is-plain, is-models (text lead)"
+    },
+    {
+      "part": "promo",
+      "selector": ".header .promo",
+      "description": "Promotion line carousel, rotates every 5 s, prev/next"
+    },
+    {
+      "part": "drawer",
+      "selector": ".header .hdr-panel",
+      "description": "Below 1180 the menu panel opens as a full-screen drawer from the burger"
+    },
+    {
+      "part": "drawer-foot",
+      "selector": ".header .hdr-panel-foot",
+      "description": "Drawer-only category icons and account links"
+    },
+    {
+      "part": "search-panel",
+      "selector": ".header .hdr-search-panel",
+      "description": "Search overlay with popular terms"
+    }
+  ],
+  "properties": [
+    {
+      "name": "brand",
+      "type": "link",
+      "required": true,
+      "part": "logo",
+      "description": "Section 1: one link with :birkenstock-logo: and its accessible text"
+    },
+    {
+      "name": "menu",
+      "type": "list",
+      "required": true,
+      "part": "menu-item",
+      "description": "Section 2: top-level list; an <em> lead is the accent item; nested lists are the flyout",
+      "of": [
+        {
+          "name": "category",
+          "type": "link"
+        },
+        {
+          "name": "flyout",
+          "type": "list",
+          "of": [
+            {
+              "name": "entry",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "menu-extra",
+      "type": "list",
+      "part": "menu-item",
+      "description": "Section 3: editorial list after the separator (Journal)",
+      "of": [
+        {
+          "name": "category",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "tools",
+      "type": "list",
+      "required": true,
+      "part": "tools",
+      "description": "Section 4: icon links, :icon-name: then the label",
+      "of": [
+        {
+          "name": "tool",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "search",
+      "type": "richtext",
+      "part": "search",
+      "description": "Section 5: label paragraph, popular-terms label, list of term links"
+    },
+    {
+      "name": "promo",
+      "type": "list",
+      "part": "promo",
+      "description": "Section 6: promotion links, first one shown first",
+      "of": [
+        {
+          "name": "message",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "categories",
+      "type": "richtext",
+      "part": "drawer-foot",
+      "description": "Section 7: heading paragraph + list of :cat-*: icon links"
+    },
+    {
+      "name": "account",
+      "type": "list",
+      "part": "drawer-foot",
+      "description": "Section 8: drawer account links with icons",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

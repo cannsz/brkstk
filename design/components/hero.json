@@ -1,0 +1,98 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero",
+  "title": "Hero",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "tall",
+      "class": "tall"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".hero .hero-media",
+      "description": "Linked campaign image; desktop picture, mobile picture below 768px"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".hero .heading-over",
+      "description": "Letter-spaced overline above the headline"
+    },
+    {
+      "part": "headline",
+      "selector": ".hero .heading-title",
+      "description": "Display headline (Birkentype 40/46, 32/36.8 on phones)"
+    },
+    {
+      "part": "text",
+      "selector": ".hero .heading-text",
+      "description": "Offer line below the headline"
+    },
+    {
+      "part": "ctas",
+      "selector": ".hero .hero-ctas",
+      "description": "Outline buttons; white on the image at 768+, dark stacked on phones"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "media",
+      "description": "Row 1 cell 1: desktop picture"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "required": false,
+      "part": "media",
+      "description": "Row 1 cell 2: art-directed picture below 768px"
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "required": false,
+      "part": "media",
+      "description": "Row 2: bare URL link — the image click target (never displayed)"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "required": false,
+      "part": "eyebrow",
+      "description": "Row 3: <p> before the heading"
+    },
+    {
+      "name": "headline",
+      "type": "text",
+      "required": true,
+      "part": "headline",
+      "description": "Row 3: the <h2>"
+    },
+    {
+      "name": "text",
+      "type": "text",
+      "required": false,
+      "part": "text",
+      "description": "Row 3: <p> after the heading"
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "required": false,
+      "part": "ctas",
+      "description": "Row 3: <strong><a> paragraphs",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

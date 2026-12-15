@@ -1,0 +1,4378 @@
+{
+ "source": "http://127.0.0.1:8791/prototypes/de-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "NUR FÜR MEMBER"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "WEIHNACHTS-COUNTDOWN"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "–20 % mit dem Code XMAS20 ²"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "FÜR DAMEN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-women-XMAS20"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "FÜR HERREN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-men-XMAS20"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "cards",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "NACH KATEGORIE SHOPPEN"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "DAMEN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=women"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "HERREN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=men"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "SANDALEN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=products-sandals"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "SCHUHE",
+     "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.card",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "rail",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "NUR FÜR DICH AUSGEWÄHLT"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Boston Lammfell",
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Dark Tea"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 24,
+     "text": "Zermatt Premium Shearling",
+     "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Lavender Sky"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "180,00 €"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "180,00 €"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "180,00 €"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "180,00 €"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 39,
+     "text": "Boston Lammfell",
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Velvet Gray"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 46,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 47,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 48,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 49,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 50,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 51,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 52,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 53,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 54,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 56,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 57,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 58,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 59,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 60,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 61,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 62,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 63,
+     "text": "Ersatzfußbett Lammfell Zermatt / Andermatt",
+     "href": "/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html"
+    },
+    {
+     "role": "body",
+     "order": 64,
+     "text": "Wolle"
+    },
+    {
+     "role": "body",
+     "order": 65,
+     "text": "Weiß"
+    },
+    {
+     "role": "body",
+     "order": 66,
+     "text": "60,00 €"
+    },
+    {
+     "role": "body",
+     "order": 67,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 68,
+     "text": "60,00 €"
+    },
+    {
+     "role": "body",
+     "order": 69,
+     "text": "Price:"
+    },
+    {
+     "role": "cta",
+     "order": 70,
+     "text": "Boston Weichbettung",
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html"
+    },
+    {
+     "role": "body",
+     "order": 71,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 72,
+     "text": "Taupe"
+    },
+    {
+     "role": "body",
+     "order": 73,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 74,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 75,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 76,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 77,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 78,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 79,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 80,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 81,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 82,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 83,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 84,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 85,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 86,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 87,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 88,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 89,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 90,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 91,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 92,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 93,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 94,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "cta",
+     "order": 95,
+     "text": "Naples Wrapped",
+     "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_27.html"
+    },
+    {
+     "role": "body",
+     "order": 96,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 97,
+     "text": "Taupe"
+    },
+    {
+     "role": "body",
+     "order": 98,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 99,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 100,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 101,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 102,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 103,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 104,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 105,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 106,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 107,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 108,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 109,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 110,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 111,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 112,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 113,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 114,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 115,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 116,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 117,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 118,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 119,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 120,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 121,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 122,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 123,
+     "text": "Ersatzfußbett Shearling",
+     "href": "/de/replacement-footbed-shearling-wool/bsfb-feltwool-wool-0-latex-w_10865.html"
+    },
+    {
+     "role": "body",
+     "order": 124,
+     "text": "Wolle"
+    },
+    {
+     "role": "body",
+     "order": 125,
+     "text": "Sandshell/Creme"
+    },
+    {
+     "role": "body",
+     "order": 126,
+     "text": "60,00 €"
+    },
+    {
+     "role": "body",
+     "order": 127,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 128,
+     "text": "60,00 €"
+    },
+    {
+     "role": "body",
+     "order": 129,
+     "text": "Price:"
+    },
+    {
+     "role": "cta",
+     "order": 130,
+     "text": "Boston Weichbettung",
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html"
+    },
+    {
+     "role": "body",
+     "order": 131,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 132,
+     "text": "Schwarz"
+    },
+    {
+     "role": "body",
+     "order": 133,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 134,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 135,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 136,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 137,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 138,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 139,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 140,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 141,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 142,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 143,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 144,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 145,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 146,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 147,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 148,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 149,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 150,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 151,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 152,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 153,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 154,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "cta",
+     "order": 155,
+     "text": "Arizona",
+     "href": "/de/arizona-birko-flor-nubuck/arizona-core-birkoflornubuck-0-eva-u_650.html"
+    },
+    {
+     "role": "body",
+     "order": 156,
+     "text": "Birko-Flor Nubuk"
+    },
+    {
+     "role": "body",
+     "order": 157,
+     "text": "Mocca"
+    },
+    {
+     "role": "body",
+     "order": 158,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 159,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 160,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 161,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 162,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 163,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 164,
+     "text": "90,00 €"
+    },
+    {
+     "role": "body",
+     "order": 165,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 166,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 167,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 168,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 169,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 170,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 171,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 172,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 173,
+     "text": "70,00 €"
+    },
+    {
+     "role": "body",
+     "order": 174,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 175,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 176,
+     "text": "90,00 €"
+    },
+    {
+     "role": "body",
+     "order": 177,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 178,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 179,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 180,
+     "text": "-30%"
+    },
+    {
+     "role": "cta",
+     "order": 181,
+     "text": "Boston Weichbettung",
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_90.html"
+    },
+    {
+     "role": "body",
+     "order": 182,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 183,
+     "text": "Mocca"
+    },
+    {
+     "role": "body",
+     "order": 184,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 185,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 186,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 187,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 188,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 189,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 190,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 191,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 192,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 193,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 194,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 195,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 196,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 197,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 198,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 199,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 200,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 201,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 202,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 203,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 204,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 205,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 206,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "cta",
+     "order": 207,
+     "text": "Tokio Shearling",
+     "href": "/de/tokio-shearling-suede-leather/tokio-265619-suedeleatherfur-0-eva-u_27.html"
+    },
+    {
+     "role": "body",
+     "order": 208,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 209,
+     "text": "Taupe"
+    },
+    {
+     "role": "body",
+     "order": 210,
+     "text": "200,00 €"
+    },
+    {
+     "role": "body",
+     "order": 211,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 212,
+     "text": "200,00 €"
+    },
+    {
+     "role": "body",
+     "order": 213,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 214,
+     "text": "200,00 €"
+    },
+    {
+     "role": "body",
+     "order": 215,
+     "text": "Price:"
+    },
+    {
+     "role": "cta",
+     "order": 216,
+     "text": "Boston Weichbettung",
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_12168.html"
+    },
+    {
+     "role": "body",
+     "order": 217,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 218,
+     "text": "Oyster Tonal"
+    },
+    {
+     "role": "body",
+     "order": 219,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 220,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 221,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 222,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 223,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 224,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 225,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 226,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 227,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 228,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 229,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 230,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 231,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 232,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 233,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 234,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 235,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 236,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 237,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 238,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 239,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 240,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 241,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "cta",
+     "order": 242,
+     "text": "Arizona",
+     "href": "/de/arizona-synthetik/arizonabs-birkoflorptint-0-S004930-eva-w_12287.html"
+    },
+    {
+     "role": "body",
+     "order": 243,
+     "text": "Synthetik"
+    },
+    {
+     "role": "body",
+     "order": 244,
+     "text": "SYN Leo Grey Taupe"
+    },
+    {
+     "role": "body",
+     "order": 245,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 246,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 247,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 248,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 249,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 250,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 251,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 252,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 253,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 254,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 255,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 256,
+     "text": "Arizona Weichbettung",
+     "href": "/de/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html"
+    },
+    {
+     "role": "body",
+     "order": 257,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 258,
+     "text": "Taupe"
+    },
+    {
+     "role": "body",
+     "order": 259,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 260,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 261,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 262,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 263,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 264,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 265,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 266,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 267,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 268,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 269,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 270,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 271,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 272,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 273,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 274,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 275,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 276,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 277,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 278,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 279,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 280,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 281,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 282,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 283,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 284,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 285,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 286,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 287,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 288,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 289,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 290,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 291,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 292,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 293,
+     "text": "135,00 €"
+    },
+    {
+     "role": "body",
+     "order": 294,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 295,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 296,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 297,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 298,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 299,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 300,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 301,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 302,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 303,
+     "text": "Naples Wrapped",
+     "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_1547.html"
+    },
+    {
+     "role": "body",
+     "order": 304,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 305,
+     "text": "Concrete Gray"
+    },
+    {
+     "role": "body",
+     "order": 306,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 307,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 308,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 309,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 310,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 311,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 312,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 313,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 314,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 315,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 316,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 317,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 318,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 319,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 320,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 321,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 322,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 323,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 324,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 325,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 326,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 327,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 328,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 329,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 330,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 331,
+     "text": "Boston",
+     "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html"
+    },
+    {
+     "role": "body",
+     "order": 332,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 333,
+     "text": "Thyme"
+    },
+    {
+     "role": "body",
+     "order": 334,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 335,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 336,
+     "text": "108,50 €"
+    },
+    {
+     "role": "body",
+     "order": 337,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 338,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 339,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 340,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 341,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 342,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 343,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 344,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 345,
+     "text": "108,50 €"
+    },
+    {
+     "role": "body",
+     "order": 346,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 347,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 348,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 349,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 350,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 351,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 352,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 353,
+     "text": "-30%"
+    },
+    {
+     "role": "cta",
+     "order": 354,
+     "text": "Boston Lammfell",
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"
+    },
+    {
+     "role": "body",
+     "order": 355,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 356,
+     "text": "Mink"
+    },
+    {
+     "role": "body",
+     "order": 357,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 358,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 359,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 360,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 361,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 362,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 363,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 364,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 365,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 366,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 367,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 368,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 369,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 370,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 371,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 372,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 373,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 374,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 375,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 376,
+     "text": "Boston",
+     "href": "/de/boston-natural-leather-oiled/boston-core-oiledleather-0-eva-u_5326.html"
+    },
+    {
+     "role": "body",
+     "order": 377,
+     "text": "Naturleder Geölt"
+    },
+    {
+     "role": "body",
+     "order": 378,
+     "text": "Habana"
+    },
+    {
+     "role": "body",
+     "order": 379,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 380,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 381,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 382,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 383,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 384,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 385,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 386,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 387,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 388,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 389,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 390,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 391,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 392,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 393,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 394,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 395,
+     "text": "Zermatt Premium",
+     "href": "/de/zermatt-premium-suede-leather/zermattsuede-premiumhome-suedeleather-0-rubber-u_1702.html"
+    },
+    {
+     "role": "body",
+     "order": 396,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 397,
+     "text": "Gray Taupe"
+    },
+    {
+     "role": "body",
+     "order": 398,
+     "text": "150,00 €"
+    },
+    {
+     "role": "body",
+     "order": 399,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 400,
+     "text": "150,00 €"
+    },
+    {
+     "role": "body",
+     "order": 401,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 402,
+     "text": "150,00 €"
+    },
+    {
+     "role": "body",
+     "order": 403,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 404,
+     "text": "150,00 €"
+    },
+    {
+     "role": "body",
+     "order": 405,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 406,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 407,
+     "text": "Boston Weichbettung",
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_491.html"
+    },
+    {
+     "role": "body",
+     "order": 408,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 409,
+     "text": "Mink"
+    },
+    {
+     "role": "body",
+     "order": 410,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 411,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 412,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 413,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 414,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 415,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 416,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 417,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 418,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 419,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 420,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 421,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 422,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 423,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 424,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 425,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 426,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 427,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 428,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 429,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 430,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 431,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 432,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "cta",
+     "order": 433,
+     "text": "Naples Wrapped",
+     "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_11795.html"
+    },
+    {
+     "role": "body",
+     "order": 434,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 435,
+     "text": "Carafe"
+    },
+    {
+     "role": "body",
+     "order": 436,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 437,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 438,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 439,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 440,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 441,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 442,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 443,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 444,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 445,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 446,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 447,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 448,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 449,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 450,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 451,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 452,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 453,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 454,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 455,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 456,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 457,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 458,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 459,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 460,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 461,
+     "text": "Boston Soft Footbed",
+     "href": "/de/boston-soft-footbed-suede-leather/bostonbs-suede-suedeleather-softfootbed-S001265-u_1547.html"
+    },
+    {
+     "role": "body",
+     "order": 462,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 463,
+     "text": "Concrete Gray"
+    },
+    {
+     "role": "body",
+     "order": 464,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 465,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 466,
+     "text": "115,50 €"
+    },
+    {
+     "role": "body",
+     "order": 467,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 468,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 469,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 470,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 471,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 472,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 473,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 474,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 475,
+     "text": "115,50 €"
+    },
+    {
+     "role": "body",
+     "order": 476,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 477,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 478,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 479,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 480,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 481,
+     "text": "115,50 €"
+    },
+    {
+     "role": "body",
+     "order": 482,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 483,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 484,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 485,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 486,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 487,
+     "text": "115,50 €"
+    },
+    {
+     "role": "body",
+     "order": 488,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 489,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 490,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 491,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 492,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 493,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 494,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 495,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 496,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 497,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 498,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 499,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 500,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 501,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 502,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 503,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 504,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 505,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 506,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 507,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 508,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 509,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 510,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 511,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 512,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 513,
+     "text": "Arizona",
+     "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html"
+    },
+    {
+     "role": "body",
+     "order": 514,
+     "text": "Birko-Flor"
+    },
+    {
+     "role": "body",
+     "order": 515,
+     "text": "Dunkelbraun"
+    },
+    {
+     "role": "body",
+     "order": 516,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 517,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 518,
+     "text": "70,00 €"
+    },
+    {
+     "role": "body",
+     "order": 519,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 520,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 521,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 522,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 523,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 524,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 525,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 526,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 527,
+     "text": "70,00 €"
+    },
+    {
+     "role": "body",
+     "order": 528,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 529,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 530,
+     "text": "90,00 €"
+    },
+    {
+     "role": "body",
+     "order": 531,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 532,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 533,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 534,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 535,
+     "text": "-30%"
+    },
+    {
+     "role": "cta",
+     "order": 536,
+     "text": "Boston Lammfell",
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_46.html"
+    },
+    {
+     "role": "body",
+     "order": 537,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 538,
+     "text": "Taupe"
+    },
+    {
+     "role": "body",
+     "order": 539,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 540,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 541,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 542,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 543,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 544,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 545,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 546,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 547,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 548,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 549,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 550,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 551,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 552,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 553,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 554,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 555,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 556,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 557,
+     "text": "Neu"
+    }
+   ],
+   "imgCount": 24,
+   "editableTexts": 73,
+   "repeats": [
+    {
+     "unitSelector": "DIV.tile",
+     "count": 24,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 23
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "hero",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "LAST SEASONS"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Bis zu 30 % Rabatt. Nur für Member."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "EINLOGGEN & SHOPPEN",
+     "href": "https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "cards",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "MUST-HAVES DER SAISON"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "DIE ZEIT DES SCHENKENS IST DA"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Mach dieses Weihnachtsfest unvergesslich."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "GESCHENKIDEEN ENTDECKEN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=gift-ideas"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "BÜROLOOKS"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Für mehr Gelassenheit. Und Halt."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "SCHUHE & CLOGS",
+     "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes-collection"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.card",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "cards",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "KOMFORT, DER BLEIBT"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Anziehen. Zu Hause fühlen."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "HAUSSCHUHE",
+     "href": "https://www.birkenstock.com/de/search/?cgid=products-slippers"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "NEUE WINTERKOLLEKTION"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Stark im Stil. Stark im Alltag."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "JETZT ENTDECKEN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=themes-new-collection"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.card",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "spot",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "MEMBER EXCLUSIVES"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Alle Produkte entdecken",
+     "href": "https://www.birkenstock.com/de/search/?cgid=member-exclusive"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Boston Lammfell"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Velvet Gray"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Birmingham Moc"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Naturleder Geölt"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Roast"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "350,00 €"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Zermatt Premium Shearling"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Lavender Sky"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "180,00 €"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Naples Wrapped"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Veloursleder Nubuk"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Midnight"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Bend Low"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Naturleder"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "White/Metallic Silver"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "160,00 €"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "London Lammfell"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Mocca"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "200,00 €"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Utti Lace"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Lavender Sky"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Boston Rivets"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Carafe Tonal FB"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "190,00 €"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "Blair"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Naturleder Geölt"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Black"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "180,00 €"
+    }
+   ],
+   "imgCount": 10,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.spot__slide",
+     "count": 9,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 4
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "rail",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "UNSERE BESTSELLER"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Boston",
+     "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Charcoal"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "230,00 €"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "161,00 €"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "230,00 €"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "161,00 €"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "230,00 €"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "230,00 €"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "-30%"
+    },
+    {
+     "role": "cta",
+     "order": 24,
+     "text": "Boston Lammfell",
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Mink"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "195,00 €"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 46,
+     "text": "Amsterdam Wrapped",
+     "href": "/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html"
+    },
+    {
+     "role": "body",
+     "order": 47,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 48,
+     "text": "Taupe"
+    },
+    {
+     "role": "body",
+     "order": 49,
+     "text": "145,00 €"
+    },
+    {
+     "role": "body",
+     "order": 50,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 51,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 52,
+     "text": "145,00 €"
+    },
+    {
+     "role": "body",
+     "order": 53,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 54,
+     "text": "145,00 €"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 56,
+     "text": "145,00 €"
+    },
+    {
+     "role": "body",
+     "order": 57,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 58,
+     "text": "145,00 €"
+    },
+    {
+     "role": "body",
+     "order": 59,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 60,
+     "text": "145,00 €"
+    },
+    {
+     "role": "body",
+     "order": 61,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 62,
+     "text": "145,00 €"
+    },
+    {
+     "role": "body",
+     "order": 63,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 64,
+     "text": "145,00 €"
+    },
+    {
+     "role": "body",
+     "order": 65,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 66,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 67,
+     "text": "Member Exclusive"
+    },
+    {
+     "role": "body",
+     "order": 68,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 69,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 70,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 71,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 72,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 73,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 74,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 75,
+     "text": "Uppsala Mid",
+     "href": "/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html"
+    },
+    {
+     "role": "body",
+     "order": 76,
+     "text": "Naturleder"
+    },
+    {
+     "role": "body",
+     "order": 77,
+     "text": "Carafe"
+    },
+    {
+     "role": "body",
+     "order": 78,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 79,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 80,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 81,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 82,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 83,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 84,
+     "text": "170,00 €"
+    },
+    {
+     "role": "body",
+     "order": 85,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 86,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 87,
+     "text": "Neu"
+    },
+    {
+     "role": "body",
+     "order": 88,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 89,
+     "text": "Boston Weichbettung",
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html"
+    },
+    {
+     "role": "body",
+     "order": 90,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 91,
+     "text": "Schwarz"
+    },
+    {
+     "role": "body",
+     "order": 92,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 93,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 94,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 95,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 96,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 97,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 98,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 99,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 100,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 101,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 102,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 103,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 104,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 105,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 106,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 107,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 108,
+     "text": "165,00 €"
+    },
+    {
+     "role": "body",
+     "order": 109,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 110,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 111,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 112,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "body",
+     "order": 113,
+     "text": "Nur bei BIRKENSTOCK"
+    },
+    {
+     "role": "cta",
+     "order": 114,
+     "text": "Gizeh",
+     "href": "/de/gizeh-birko-flor-nubuck/gizeh-core-birkoflornubuck-0-eva-u_650.html"
+    },
+    {
+     "role": "body",
+     "order": 115,
+     "text": "Birko-Flor Nubuk"
+    },
+    {
+     "role": "body",
+     "order": 116,
+     "text": "Mocca"
+    },
+    {
+     "role": "body",
+     "order": 117,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 118,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 119,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 120,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 121,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 122,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 123,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 124,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 125,
+     "text": "Neu"
+    },
+    {
+     "role": "cta",
+     "order": 126,
+     "text": "Madrid",
+     "href": "/de/madrid-birko-flor/madrid-core-birkoflor-0-eva-u_10.html"
+    },
+    {
+     "role": "body",
+     "order": 127,
+     "text": "Birko-Flor"
+    },
+    {
+     "role": "body",
+     "order": 128,
+     "text": "Dunkelbraun"
+    },
+    {
+     "role": "body",
+     "order": 129,
+     "text": "80,00 €"
+    },
+    {
+     "role": "body",
+     "order": 130,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 131,
+     "text": "80,00 €"
+    },
+    {
+     "role": "body",
+     "order": 132,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 133,
+     "text": "80,00 €"
+    },
+    {
+     "role": "body",
+     "order": 134,
+     "text": "Price:"
+    },
+    {
+     "role": "cta",
+     "order": 135,
+     "text": "Arizona",
+     "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html"
+    },
+    {
+     "role": "body",
+     "order": 136,
+     "text": "Birko-Flor"
+    },
+    {
+     "role": "body",
+     "order": 137,
+     "text": "Dunkelbraun"
+    },
+    {
+     "role": "body",
+     "order": 138,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 139,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 140,
+     "text": "70,00 €"
+    },
+    {
+     "role": "body",
+     "order": 141,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 142,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 143,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 144,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 145,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 146,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 147,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 148,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 149,
+     "text": "70,00 €"
+    },
+    {
+     "role": "body",
+     "order": 150,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 151,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 152,
+     "text": "90,00 €"
+    },
+    {
+     "role": "body",
+     "order": 153,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 154,
+     "text": "100,00 €"
+    },
+    {
+     "role": "body",
+     "order": 155,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 156,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 157,
+     "text": "-30%"
+    },
+    {
+     "role": "cta",
+     "order": 158,
+     "text": "Gizeh",
+     "href": "/de/gizeh-birko-flor/gizeh-core-birkoflor-0-eva-u_79.html"
+    },
+    {
+     "role": "body",
+     "order": 159,
+     "text": "Birko-Flor"
+    },
+    {
+     "role": "body",
+     "order": 160,
+     "text": "Schwarz"
+    },
+    {
+     "role": "body",
+     "order": 161,
+     "text": "90,00 €"
+    },
+    {
+     "role": "body",
+     "order": 162,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 163,
+     "text": "90,00 €"
+    },
+    {
+     "role": "body",
+     "order": 164,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 165,
+     "text": "90,00 €"
+    },
+    {
+     "role": "body",
+     "order": 166,
+     "text": "Price:"
+    },
+    {
+     "role": "cta",
+     "order": 167,
+     "text": "Boston",
+     "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html"
+    },
+    {
+     "role": "body",
+     "order": 168,
+     "text": "Veloursleder"
+    },
+    {
+     "role": "body",
+     "order": 169,
+     "text": "Thyme"
+    },
+    {
+     "role": "body",
+     "order": 170,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 171,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 172,
+     "text": "108,50 €"
+    },
+    {
+     "role": "body",
+     "order": 173,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 174,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 175,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 176,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 177,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 178,
+     "text": "Vorher:"
+    },
+    {
+     "role": "body",
+     "order": 179,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 180,
+     "text": "Jetzt"
+    },
+    {
+     "role": "body",
+     "order": 181,
+     "text": "108,50 €"
+    },
+    {
+     "role": "body",
+     "order": 182,
+     "text": "-30%"
+    },
+    {
+     "role": "body",
+     "order": 183,
+     "text": "Spare"
+    },
+    {
+     "role": "body",
+     "order": 184,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 185,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 186,
+     "text": "155,00 €"
+    },
+    {
+     "role": "body",
+     "order": 187,
+     "text": "Price:"
+    },
+    {
+     "role": "body",
+     "order": 188,
+     "text": "Member Offer"
+    },
+    {
+     "role": "body",
+     "order": 189,
+     "text": "-30%"
+    }
+   ],
+   "imgCount": 10,
+   "editableTexts": 31,
+   "repeats": [
+    {
+     "unitSelector": "DIV.tile",
+     "count": 10,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 23
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "cards",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "INSPIRATION & NEUHEITEN"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "LAMMFELL"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Jetzt einkuscheln",
+     "href": "https://www.birkenstock.com/de/search/?cgid=materials-shearling"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "SHOP THE LOOK"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Für Ihn",
+     "href": "https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "1774"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Camden 's Clubs",
+     "href": "https://www.birkenstock.com/c/1774-camdens-clubs"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "THYME"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Alle Produkte entdecken",
+     "href": "https://www.birkenstock.com/de/search/?cgid=colour-trends-green"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.card",
+     "count": 4,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "seo",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE KOMFORT UND DESIGN VEREINEN"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Willkommen bei BIRKENSTOCK, wo zu Hause sind. Mit einer Tradition in der Schuhmacherkunst, die bis auf das Jahr 1774 zurückgeht, kennt sich BIRKENSTOCK mit der Herstellung hochwertiger Sandalen und Schuhe aus. Seit Jahrhunderten verstehen wir uns auf die Fertigung stilvoller und komfortabler Designs, die dir ermöglichen. Das Herzstück aller BIRKENSTOCK Modelle – von unseren legendären Sandalen und Clogs bis zu unseren Schuhen und Stiefeln – ist das ."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Premium-Schuhe"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "naturgewolltes Gehen"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Original BIRKENSTOCK Fußbett"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Mehr erfahren",
+     "href": "#homeSeoShowmore"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Unser anatomisch geformtes Fußbett unterstützt deinen Fuß in seiner natürlichen Form und bietet dir tagein, tagaus einen beispiellosen Tragekomfort. Jedes Paar BIRKENSTOCKS wird sorgfältig aus wie Natur- und Veloursleder, Jute und Kork hergestellt, und 95 % unserer Produkte sind . Dieses Bekenntnis zu Qualität, Handwerkskunst, Design und Nachhaltigkeit ist Garant dafür, dass jedes Paar BIRKENSTOCKS besonders lange hält. Ganz gleich, ob du auf der Suche nach einem zeitlos-schlichten Style bist oder Schuhe brauchst, die dich in deinem anspruchsvollen Beruf im Gesundheitswesen oder Gastgewerbe unterstützen – BIRKENSTOCK bietet für jeden Stil und Anlass das passende Modell. Im BIRKENSTOCK Onlineshop erwartet dich eine Welt, in der Tradition auf Innovation und Komfort auf Stil trifft."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "hochwertigen, nachhaltig gewonnenen Materialien"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "„Made in Germany“"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Weniger anzeigen",
+     "href": "#homeSeoShowmorelink"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  }
+ ]
+}

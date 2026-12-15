@@ -1,0 +1,54 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.birkenstock.com/de (live side from the live snapshot stardust/replica/gates/de-1440/live-snapshot.json, frozen 2026-12-15T10:22:51.371Z — no live navigation)
+  build: http://localhost:8791/de-proposed.html
+
+■ header: 7 delta(s) — 11 paired of 11/15 texts, 6/6 icons
+  region live:  header#headercontent.l-header — outermost <header>, box 0,0 1440×122; selector #headercontent
+  region build: header#headercontent.hdr — outermost <header>, box 0,0 1440×122; selector #headercontent
+  EXTRA        "Stores"  build <span> "Stores" has no live source
+  EXTRA        "Anmelden"  build <span> "Anmelden" has no live source
+  EXTRA        "Wunschliste"  build <span> "Wunschliste" has no live source
+  EXTRA        "Warenkorb"  build <span> "Warenkorb" has no live source
+  MISSING      "Kontoaktivitäten und Bestellungen"  live aria-label "Kontoaktivitäten und Bestellungen" on <nav> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Wunschliste (keine Artikel hinzugefügt)"  live aria-label "Wunschliste (keine Artikel hinzugefügt)" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  MISSING      "Warenkorb - Warenkorb mit 0 Artikel(n) a"  live aria-label "Warenkorb - Warenkorb mit 0 Artikel(n) ansehen." on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  advisory     REST STATE: 4 live / 0 build text(s) inside panels not shown at rest left out (live: aria-hidden 4; build: none) — --strict-names counts them
+
+■ footer: 32 delta(s) — 47 paired of 48/47 texts, 5/5 icons
+  region live:  footer#footercontent.l-page-footer.b-footer — outermost <footer>, box 0,6447 1440×862; selector #footercontent
+  region build: footer#footercontent.ftr — outermost <footer>, box 0,6446 1440×863; selector #footercontent
+  PAIR         "E-Mail-Adresse eingeben"  paddingRight 0px → 9px
+  PAIR         "Unternehmen"  borderRadius 4px → 0px
+  PAIR         "Geschichte"  borderRadius 4px → 0px
+  PAIR         "Marken"  borderRadius 4px → 0px
+  PAIR         "Verantwortung"  borderRadius 4px → 0px
+  PAIR         "Karriere"  borderRadius 4px → 0px
+  PAIR         "Presse"  borderRadius 4px → 0px
+  PAIR         "Materialien"  borderRadius 4px → 0px
+  PAIR         "Passform"  borderRadius 4px → 0px
+  PAIR         "Fußbett"  borderRadius 4px → 0px
+  PAIR         "Schuhpflege"  borderRadius 4px → 0px
+  PAIR         "Langlebigkeit"  borderRadius 4px → 0px
+  PAIR         "Kontakt"  borderRadius 4px → 0px
+  PAIR         "Zahlungsarten"  borderRadius 4px → 0px
+  PAIR         "Versand & Lieferung"  borderRadius 4px → 0px
+  PAIR         "Rücksendung"  borderRadius 4px → 0px
+  PAIR         "Häufige Fragen (FAQ)"  borderRadius 4px → 0px
+  PAIR         "Erklärung zur Barrierefreiheit"  borderRadius 4px → 0px
+  PAIR         "Impressum"  borderRadius 4px → 0px
+  PAIR         "Datenschutzerklärung"  borderRadius 4px → 0px
+  PAIR         "Cookie-Einstellungen"  tag <a> → <button>; borderRadius 4px → 0px
+  PAIR         "AGB"  borderRadius 4px → 0px
+  PAIR         "Widerrufsbelehrung"  borderRadius 4px → 0px
+  PAIR         "Vertrag widerrufen"  <a> borderRadius 4px → 0px
+  PAIR         "Geschenkgutschein kaufen"  borderRadius 4px → 0px
+  PAIR         "Guthaben prüfen"  borderRadius 4px → 0px
+  PAIR         "Die BIRKENSTOCK Europe GmbH behält sich "  Δy +4px (745→749)
+  PAIR         "1"  Δy +4px (742→746)
+  PAIR         "Der Rabattcode gilt bis zum 18. Dezember"  Δy +3px (781→784)
+  PAIR         "2"  Δy +3px (778→781)
+  MISSING      "*"  live <span> "*" has no build element with the same text
+  advisory     REST STATE: 0 live / 1 build text(s) inside panels not shown at rest left out (live: none; build: aria-hidden 1) — --strict-names counts them
+  ICON         "Land oder Sprache ändern, Deut"  icon #3 near "Land oder Sprache ändern, Deut": signature "flag-de.svg" → "flag-de-8a4082.svg"
+
+✗ 39 delta(s), 2 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

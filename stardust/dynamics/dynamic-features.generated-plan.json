@@ -1,0 +1,424 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-15T11:11:06.164Z",
+  "input": "stardust/.work/dynamics/fresh/_dynamics.json",
+  "target": "https://main--ed40dc10--aemcoder.aem.live",
+  "migrated": "stardust/migrated",
+  "knowledge": null,
+  "chrome": "stardust/chrome/header-contract.json"
+ },
+ "rows": [
+  {
+   "id": "a-experimentation-a-b-personalisation",
+   "class": "A",
+   "feature": "experimentation: A/B / personalisation",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "cdn.optimizely.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which experiments move to the new host"
+  },
+  {
+   "id": "a-unknown-third-party-host-chatbot-hybrid-bsicrm-arvato-scm-",
+   "class": "A",
+   "feature": "unknown third-party host chatbot-hybrid.bsicrm.arvato-scm.net",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "chatbot-hybrid.bsicrm.arvato-scm.net"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-first-party-api-post-on-demandware-store-sites-eu-site-de-",
+   "class": "A",
+   "feature": "first-party API POST /on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent",
+   "pages": 1,
+   "probed": 1,
+   "reach": {
+    "pages": 1,
+    "of": 1
+   },
+   "evidence": [
+    "POST /on/demandware.store/Sites-EU-Site/de_DE/ConsentTracking-SetConsent?ajax,consent → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-get-on-demandware-store-sites-eu-site-de-d",
+   "class": "A",
+   "feature": "first-party API GET /on/demandware.store/Sites-EU-Site/de_DE/Wishlist-GetItems",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "GET /on/demandware.store/Sites-EU-Site/de_DE/Wishlist-GetItems?ajax → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [],
+   "pattern": "read-settings",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "— (keys name endpoints, ids, vendors)"
+  },
+  {
+   "id": "cr-client-framework-vue",
+   "class": "CR",
+   "feature": "client framework vue",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "f-form-subscribe-form-origin-on-demandware-store-sites-eu-si",
+   "class": "F",
+   "feature": "form \"subscribe-form\" → origin /on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe (4 fields, tokens: frc-captcha-solution,dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution)",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "email:dwfrm_emailsubscribe_email,text:dwfrm_emailsubscribe_firstName,text:dwfrm_emailsubscribe_lastName,checkbox:dwfrm_emailsubscribe_agreeToPrivacy",
+    "frc-captcha-solution,dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-subscribe-form-origin-on-demandware-store-sites-eu-si",
+   "class": "F",
+   "feature": "form \"subscribe-form\" → origin /on/demandware.store/Sites-EU-Site/de_DE/Newsletter-Subscribe (2 fields, tokens: frc-captcha-solution,dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution)",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "email:dwfrm_emailsubscribe_email,checkbox:dwfrm_emailsubscribe_agreeToPrivacy",
+    "frc-captcha-solution,dwfrm_emailsubscribe_friendlyCaptcha_friendlyCaptchaSolution"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "i18n-locale-variants-en-ca-fr-ca-de-at-fr-be-nl-be-de-ch-fr-",
+   "class": "I18N",
+   "feature": "locale variants en-ca,fr-ca,de-at,fr-be,nl-be,de-ch,fr-ch,it-ch,de-de,en-de,da-dk,en-dk,es-es,en-es,en-fi,fr-fr,en-gb,en-gr,en-hr,hu-hu,en-hu,en-ie,it-it,en-it,fr-lu,de-lu,en-lu,nl-nl,en-nl,no-no,en-no,pt-pt,en-pt,sv-se,en-se,pl-pl,en-pl,en-cz,ja-jp,ko-kr,en-ae,ar-ae,en-bh,ar-bh,en-kw,ar-kw,en-qa,ar-qa,en-sa,ar-sa,en-om,ar-om,en-hk,en-my,en-sg,en-ph,en-us",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-div-content-div-fo",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → div:content/div:form",
+   "pages": 1,
+   "probed": 1,
+   "reach": {
+    "pages": 40,
+    "of": 1
+   },
+   "evidence": [
+    "Show navigation",
+    "Suche",
+    "https://www.birkenstock.com/de/geschenkideen/"
+   ],
+   "pattern": "chrome-interaction",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "delivered-by-capture",
+   "phase": "interactive",
+   "decision": "none (the header contract is the spec)",
+   "alreadyDelivered": "output already carries \"Show navigation\""
+  },
+  {
+   "id": "s-site-search-form-de-suche",
+   "class": "S",
+   "feature": "site search form → /de/suche/",
+   "pages": 1,
+   "probed": 1,
+   "reach": {
+    "pages": 0,
+    "of": 1
+   },
+   "evidence": [
+    "search:q"
+   ],
+   "pattern": "search-index-backed",
+   "disposition": "index-backed",
+   "target": "widget",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "search",
+   "decision": "none (corpus = the migrated pages; second corpora stay out)"
+  },
+  {
+   "id": "t-consent-usercentrics",
+   "class": "T",
+   "feature": "consent: Usercentrics",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "web.cmp.usercentrics.eu",
+    "v1.api.service.cmp.usercentrics.eu",
+    "app.usercentrics.eu",
+    "uct.service.usercentrics.eu"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "CMP domain script reuse on the new host"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-cquotient-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn.cquotient.com",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "cdn.cquotient.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-social-proof-reviews-widget",
+   "class": "T",
+   "feature": "social proof: reviews widget",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "cdn-widgetsrepository.yotpo.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-js-monitor-azure-com",
+   "class": "T",
+   "feature": "unknown third-party host js.monitor.azure.com",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "js.monitor.azure.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-e-cquotient-com",
+   "class": "T",
+   "feature": "unknown third-party host e.cquotient.com",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "e.cquotient.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "main"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "resolve the runtime src from a rendered capture"
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "https://www.birkenstock.com/de/login/",
+    "https://www.birkenstock.com/de/login/?register=true",
+    "https://www.birkenstock.com/de/accessoires/"
+   ],
+   "pattern": "decided-out",
+   "disposition": "decided-out",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "auth / commerce on the new host?"
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-1",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 1)",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [],
+   "pattern": "decided-out",
+   "disposition": "decided-out",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "auth / commerce on the new host?"
+  },
+  {
+   "id": "chrome-drawer",
+   "source": "header-contract",
+   "class": "M",
+   "feature": "header drawer: Show navigation (chrome only)",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "390 click/key"
+   ],
+   "pattern": "chrome-interaction",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none (the header contract is the spec)"
+  },
+  {
+   "id": "chrome-search",
+   "source": "header-contract",
+   "class": "S",
+   "feature": "header search: Suche (chrome only)",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "1440 click/key"
+   ],
+   "pattern": "search-index-backed",
+   "disposition": "index-backed",
+   "target": "widget",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none (results from the query index; overlay and typeahead per the contract)"
+  }
+ ]
+}

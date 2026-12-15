@@ -1,0 +1,129 @@
+{
+  "containerMaxWidth": "1920px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1920,
+      "via": "max-width",
+      "selector": "#maincontent > main.l-hp > div.l-section.m-full_bleed",
+      "pages": [
+        "https://www.birkenstock.com/de"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 444,
+      "via": "fixed",
+      "selector": "div > div > div.component-hero > div.component-hero__content.component-hero__content--left",
+      "pages": [
+        "https://www.birkenstock.com/de"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 416,
+      "via": "fixed",
+      "selector": "div > div.b-carousel.m-recently_viewed_products > div.b-carousel-header > div.b-carousel-titles",
+      "pages": [
+        "https://www.birkenstock.com/de"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 367,
+      "via": "other",
+      "selector": "div.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current",
+      "pages": [
+        "https://www.birkenstock.com/de"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 325,
+      "via": "fixed",
+      "selector": "div > div.component-hero > div.component-hero__content.component-hero__content--left > div.component-hero__link-list",
+      "pages": [
+        "https://www.birkenstock.com/de"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 302,
+      "via": "fixed",
+      "selector": "div > div.b-carousel.m-recently_viewed_products > div.b-carousel-header > div.b-carousel-titles",
+      "pages": [
+        "https://www.birkenstock.com/de"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 258,
+      "via": "fixed",
+      "selector": "div > div.component-hero > div.component-hero__content.component-hero__content--left > div.component-hero__link-list",
+      "pages": [
+        "https://www.birkenstock.com/de"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.birkenstock.com/de",
+      "section": 0,
+      "selector": "#maincontent > main.l-hp > div.l-section.m-full_bleed",
+      "px": 1920
+    },
+    {
+      "url": "https://www.birkenstock.com/de",
+      "section": 1,
+      "selector": "#maincontent > main.l-hp > div.l-section",
+      "px": 1920
+    },
+    {
+      "url": "https://www.birkenstock.com/de",
+      "section": 2,
+      "selector": "#maincontent > main.l-hp > div.l-section",
+      "px": 1920
+    },
+    {
+      "url": "https://www.birkenstock.com/de",
+      "section": 3,
+      "selector": "#maincontent > main.l-hp > div.l-section",
+      "px": 1920
+    },
+    {
+      "url": "https://www.birkenstock.com/de",
+      "section": 4,
+      "selector": "#maincontent > main.l-hp > div.l-section",
+      "px": 1920
+    },
+    {
+      "url": "https://www.birkenstock.com/de",
+      "section": 5,
+      "selector": "#maincontent > main.l-hp > div.l-section",
+      "px": 1920
+    },
+    {
+      "url": "https://www.birkenstock.com/de",
+      "section": 6,
+      "selector": "#maincontent > main.l-hp > div.b-newsletter_flyin.m-active",
+      "px": null
+    },
+    {
+      "url": "https://www.birkenstock.com/de",
+      "section": 7,
+      "selector": "#maincontent > main.l-hp > div.b-newsletter_flyin_auto",
+      "px": null
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-15T09:59:40.722Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.birkenstock.com/de"
+    ]
+  }
+}

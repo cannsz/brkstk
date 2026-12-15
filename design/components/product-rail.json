@@ -1,0 +1,105 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-rail",
+  "title": "Product rail",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "spot",
+      "class": "spot"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".product-rail :is(.rail-title, .spot-title)",
+      "description": "Rail title (display 40/46)"
+    },
+    {
+      "part": "controls",
+      "selector": ".product-rail :is(.rail-ctrls, .spot-ctrls)",
+      "description": "Prev/next scroll buttons"
+    },
+    {
+      "part": "tile",
+      "selector": ".product-rail :is(.tile, .spot-slide)",
+      "repeats": true,
+      "description": "Product tile: image, name, details, price"
+    },
+    {
+      "part": "price",
+      "selector": ".product-rail :is(.tile-price, .pcard-price)",
+      "description": "Price; sale: struck old, now, saving"
+    },
+    {
+      "part": "badges",
+      "selector": ".product-rail .tile-badges",
+      "description": "Badges over the image"
+    },
+    {
+      "part": "spot-media",
+      "selector": ".product-rail .spot-media",
+      "description": "spot: the large image left of the slider"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "Head row: the <h2>"
+    },
+    {
+      "name": "spot-image",
+      "type": "image",
+      "required": false,
+      "part": "spot-media",
+      "description": "spot head row: desktop | mobile picture"
+    },
+    {
+      "name": "spot-link",
+      "type": "link",
+      "required": false,
+      "part": "title",
+      "description": "spot head: <em><a> discover-all link"
+    },
+    {
+      "name": "products",
+      "type": "list",
+      "required": true,
+      "part": "tile",
+      "description": "One row per product: picture | name link, details, price | badges",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "name",
+          "type": "link"
+        },
+        {
+          "name": "details",
+          "type": "text"
+        },
+        {
+          "name": "price",
+          "type": "richtext"
+        },
+        {
+          "name": "badges",
+          "type": "list",
+          "of": [
+            {
+              "name": "badge",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

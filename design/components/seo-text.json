@@ -1,0 +1,50 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "seo-text",
+  "title": "Seo text",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".seo-text .seo-title",
+      "description": "The page <h1>, 18/700 centred"
+    },
+    {
+      "part": "lead",
+      "selector": ".seo-text .seo-lead",
+      "description": "Justified lead copy ending in the read-more link"
+    },
+    {
+      "part": "more",
+      "selector": ".seo-text .seo-more",
+      "description": "Further copy, hidden until read-more"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "Row 1: the <h1>"
+    },
+    {
+      "name": "lead",
+      "type": "richtext",
+      "required": true,
+      "part": "lead",
+      "description": "Row 2: lead <p> ending in a link to #…more"
+    },
+    {
+      "name": "more",
+      "type": "richtext",
+      "required": false,
+      "part": "more",
+      "description": "Row 2: further <p>s, the last ending in a link to #…less"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "variantName": "hero",
+  "baseBlock": "hero",
+  "canonicalModel": "hero",
+  "visualCharacteristics": "Full-bleed campaign image (450px tall by default, 613px with the tall option) with an overlaid heading stack: optional eyebrow, large headline, short text and outline-button CTAs. The whole image links to the campaign target; an optional second image is used below 768px.",
+  "contentPattern": "Row 1: desktop picture | optional mobile picture. Row 2 (optional): bare URL link used as the image click target. Row 3: optional eyebrow paragraph, h2 headline, optional text paragraphs, CTA paragraphs with <strong><a> (outline button).",
+  "options": [
+    {
+      "class": "tall",
+      "label": "Tall"
+    }
+  ],
+  "usage": "Campaign/teaser banners at the top of the home page and between content sections.",
+  "reuseGuidance": "Use for any single full-width image with overlaid headline and CTAs. Use the tall option for the primary campaign hero.",
+  "memberVariantIds": []
+}

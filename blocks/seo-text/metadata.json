@@ -1,0 +1,11 @@
+{
+  "variantName": "seo-text",
+  "baseBlock": "custom",
+  "canonicalModel": "seo-text",
+  "visualCharacteristics": "Centred SEO copy block with the page h1 and a lead paragraph; further paragraphs are hidden behind a read-more link and collapse again with show-less.",
+  "contentPattern": "Row 1: h1 title. Row 2: lead paragraph ending in a read-more link (href containing \"more\"), further paragraphs, the last ending in a show-less link (href containing \"less\"); <strong> marks keywords. Without the links every paragraph shows.",
+  "options": [],
+  "usage": "SEO text at the bottom of the home page.",
+  "reuseGuidance": "Use for long SEO copy with a collapsible read-more; one per page since it carries the h1.",
+  "memberVariantIds": []
+}

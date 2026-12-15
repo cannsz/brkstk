@@ -1,0 +1,896 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.birkenstock.com/de",
+ "at": "2026-12-15T10:59:28.319Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "390": {
+   "root": "#headercontent",
+   "controls": [
+    {
+     "name": "Show navigation",
+     "key": "show navigation",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#main-navigation-toggle",
+     "expanded": "false",
+     "rect": [
+      9,
+      8,
+      36,
+      44
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Geschenkideen",
+          "href": "https://www.birkenstock.com/de/geschenkideen/"
+         },
+         {
+          "text": "Neu",
+          "href": "https://www.birkenstock.com/de/neue-kollektion/"
+         },
+         {
+          "text": "Damen",
+          "href": "https://www.birkenstock.com/de/damen/"
+         },
+         {
+          "text": "Herren",
+          "href": "https://www.birkenstock.com/de/herren/"
+         },
+         {
+          "text": "Kinder",
+          "href": "https://www.birkenstock.com/de/kinder/"
+         },
+         {
+          "text": "Last Seasons",
+          "href": "https://www.birkenstock.com/de/last-seasons/"
+         },
+         {
+          "text": "Berufe",
+          "href": "https://www.birkenstock.com/de/professional/"
+         },
+         {
+          "text": "Care Essentials",
+          "href": "https://www.birkenstock.com/de/care-essentials/"
+         },
+         {
+          "text": "1774",
+          "href": "https://www.birkenstock.com/de/1774/"
+         },
+         {
+          "text": "Journal",
+          "href": "https://www.birkenstock.com/de/journal/"
+         },
+         {
+          "text": "Einriemer",
+          "href": "https://www.birkenstock.com/de/sandalen/einriemer/"
+         },
+         {
+          "text": "Zweiriemer",
+          "href": "https://www.birkenstock.com/de/sandalen/zweiriemer/"
+         },
+         {
+          "text": "Mehrriemer",
+          "href": "https://www.birkenstock.com/de/damen/sandalen/mehrriemer/"
+         }
+        ],
+        "headings": [
+         "Birkenstock Kategorien"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         8,
+         390,
+         797
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "border-top-left-radius",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-top-right-radius",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-left-radius",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-right-radius",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        }
+       ],
+       "shot": "390-001-Show-navigation-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Geschenkideen",
+          "href": "https://www.birkenstock.com/de/geschenkideen/"
+         },
+         {
+          "text": "Neu",
+          "href": "https://www.birkenstock.com/de/neue-kollektion/"
+         },
+         {
+          "text": "Damen",
+          "href": "https://www.birkenstock.com/de/damen/"
+         },
+         {
+          "text": "Herren",
+          "href": "https://www.birkenstock.com/de/herren/"
+         },
+         {
+          "text": "Kinder",
+          "href": "https://www.birkenstock.com/de/kinder/"
+         },
+         {
+          "text": "Last Seasons",
+          "href": "https://www.birkenstock.com/de/last-seasons/"
+         },
+         {
+          "text": "Berufe",
+          "href": "https://www.birkenstock.com/de/professional/"
+         },
+         {
+          "text": "Care Essentials",
+          "href": "https://www.birkenstock.com/de/care-essentials/"
+         },
+         {
+          "text": "1774",
+          "href": "https://www.birkenstock.com/de/1774/"
+         },
+         {
+          "text": "Journal",
+          "href": "https://www.birkenstock.com/de/journal/"
+         },
+         {
+          "text": "Einriemer",
+          "href": "https://www.birkenstock.com/de/sandalen/einriemer/"
+         },
+         {
+          "text": "Zweiriemer",
+          "href": "https://www.birkenstock.com/de/sandalen/zweiriemer/"
+         },
+         {
+          "text": "Mehrriemer",
+          "href": "https://www.birkenstock.com/de/damen/sandalen/mehrriemer/"
+         }
+        ],
+        "headings": [
+         "Birkenstock Kategorien"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         8,
+         390,
+         797
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0, 0.2, 0, 1)",
+         "target": "div.b-highlighter"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0, 0.2, 0, 1)",
+         "target": "div.b-highlighter"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0, 0.2, 0, 1)",
+         "target": "div.b-highlighter"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0, 0.2, 0, 1)",
+         "target": "div.b-highlighter"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-top-left-radius",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-top-right-radius",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-left-radius",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-right-radius",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 500,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "div.b-menu_panel-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0, 0.2, 0, 1)",
+         "target": "div.b-highlighter"
+        },
+        {
+         "kind": "transition",
+         "prop": "height",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0, 0.2, 0, 1)",
+         "target": "div.b-highlighter"
+        },
+        {
+         "kind": "transition",
+         "prop": "left",
+         "ms": 150,
+         "delay": 0,
+         "easing": "cubic-bezier(0, 0.2, 0, 1)",
+         "target": "div.b-highlighter"
+        }
+       ],
+       "shot": "390-002-Show-navigation-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Close",
+       "key": "close",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#main-navigation>div>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        350,
+        8,
+        24,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 15
+        },
+        "key": null
+       }
+      },
+      {
+       "name": "Geschenkideen",
+       "key": "geschenkideen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#main-menu>li:nth-of-type(1)>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        80,
+        358,
+        55
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 15,
+         "panel": {
+          "links": [
+           {
+            "text": "Alle ansehen",
+            "href": "https://www.birkenstock.com/de/geschenkideen/"
+           },
+           {
+            "text": "Für Sie",
+            "href": "https://www.birkenstock.com/de/geschenkideen/fuer-sie/"
+           },
+           {
+            "text": "Für Ihn",
+            "href": "https://www.birkenstock.com/de/geschenkideen/fuer-ihn/"
+           },
+           {
+            "text": "Sets",
+            "href": "https://www.birkenstock.com/de/set/"
+           },
+           {
+            "text": "Gutschein",
+            "href": "https://www.birkenstock.com/de/gutschein-kaufen/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Schließen"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           8,
+           390,
+           348
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 500,
+           "delay": 0,
+           "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+           "target": "div.b-menu_subpanel"
+          }
+         ],
+         "shot": "390-003-Geschenkideen-click.png"
+        },
+        "key": null
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#main-navigation>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div>button",
+         "expanded": null,
+         "rect": [
+          20,
+          8,
+          24,
+          44
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 7,
+           "panel": {
+            "links": [
+             {
+              "text": "Geschenkideen",
+              "href": "https://www.birkenstock.com/de/geschenkideen/"
+             },
+             {
+              "text": "Neu",
+              "href": "https://www.birkenstock.com/de/neue-kollektion/"
+             },
+             {
+              "text": "Damen",
+              "href": "https://www.birkenstock.com/de/damen/"
+             },
+             {
+              "text": "Herren",
+              "href": "https://www.birkenstock.com/de/herren/"
+             },
+             {
+              "text": "Kinder",
+              "href": "https://www.birkenstock.com/de/kinder/"
+             },
+             {
+              "text": "Last Seasons",
+              "href": "https://www.birkenstock.com/de/last-seasons/"
+             },
+             {
+              "text": "Berufe",
+              "href": "https://www.birkenstock.com/de/professional/"
+             },
+             {
+              "text": "Care Essentials",
+              "href": "https://www.birkenstock.com/de/care-essentials/"
+             },
+             {
+              "text": "1774",
+              "href": "https://www.birkenstock.com/de/1774/"
+             },
+             {
+              "text": "Journal",
+              "href": "https://www.birkenstock.com/de/journal/"
+             },
+             {
+              "text": "Einriemer",
+              "href": "https://www.birkenstock.com/de/sandalen/einriemer/"
+             },
+             {
+              "text": "Zweiriemer",
+              "href": "https://www.birkenstock.com/de/sandalen/zweiriemer/"
+             },
+             {
+              "text": "Mehrriemer",
+              "href": "https://www.birkenstock.com/de/damen/sandalen/mehrriemer/"
+             }
+            ],
+            "headings": [
+             "Birkenstock Kategorien"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Close"
+            ],
+            "options": 0,
+            "rect": [
+             0,
+             8,
+             390,
+             797
+            ]
+           },
+           "expanded": null,
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 500,
+             "delay": 0,
+             "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+             "target": "div.b-menu_subpanel"
+            }
+           ],
+           "shot": "390-004-Back-click.png"
+          }
+         },
+         "partial": "request-budget",
+         "returns": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 60,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 60,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 60,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 60,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 4,
+   "truncated": "request-budget",
+   "loads": 10,
+   "requests": 644,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8170,
+    "samples": 11,
+    "excluded": 1,
+    "regions": [
+     {
+      "sel": "#slider-content",
+      "rect": [
+       16,
+       60,
+       358,
+       43
+      ]
+     }
+    ]
+   }
+  },
+  "1440": {
+   "root": "#headercontent",
+   "controls": [
+    {
+     "name": "Suche",
+     "key": "suche",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#headercontent>div:nth-of-type(5)>div:nth-of-type(1)>div>div:nth-of-type(2)>button",
+     "expanded": null,
+     "rect": [
+      40,
+      21,
+      240,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Boston",
+          "href": "https://www.birkenstock.com/de/modelle/boston/"
+         },
+         {
+          "text": "Arizona",
+          "href": "https://www.birkenstock.com/de/modelle/arizona/"
+         },
+         {
+          "text": "Big Buckle",
+          "href": "https://www.birkenstock.com/de/kollektion/big-buckle/"
+         },
+         {
+          "text": "EVA",
+          "href": "https://www.birkenstock.com/de/material/eva/"
+         },
+         {
+          "text": "Vegan",
+          "href": "https://www.birkenstock.com/de/kollektion/vegan/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Abbrechen",
+         "Search"
+        ],
+        "options": 5,
+        "rect": [
+         0,
+         0,
+         1440,
+         900
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 200,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "button.b-search_input-submit"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 700,
+         "easing": "ease-out",
+         "target": "div.b-suggestions-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 200,
+         "easing": "ease-out",
+         "target": "div.b-search_dialog-inner_top_content"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 500,
+         "delay": 300,
+         "easing": "ease-out",
+         "target": "span.b-search_input-after"
+        }
+       ],
+       "shot": "1440-001-Suche-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Boston",
+          "href": "https://www.birkenstock.com/de/modelle/boston/"
+         },
+         {
+          "text": "Arizona",
+          "href": "https://www.birkenstock.com/de/modelle/arizona/"
+         },
+         {
+          "text": "Big Buckle",
+          "href": "https://www.birkenstock.com/de/kollektion/big-buckle/"
+         },
+         {
+          "text": "EVA",
+          "href": "https://www.birkenstock.com/de/material/eva/"
+         },
+         {
+          "text": "Vegan",
+          "href": "https://www.birkenstock.com/de/kollektion/vegan/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Abbrechen",
+         "Search"
+        ],
+        "options": 5,
+        "rect": [
+         0,
+         0,
+         1440,
+         900
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 200,
+         "delay": 0,
+         "easing": "cubic-bezier(0.3, 0.46, 0.45, 0.94)",
+         "target": "button.b-search_input-submit"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 700,
+         "easing": "ease-out",
+         "target": "div.b-suggestions-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 200,
+         "easing": "ease-out",
+         "target": "div.b-search_dialog-inner_top_content"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 500,
+         "delay": 300,
+         "easing": "ease-out",
+         "target": "span.b-search_input-after"
+        }
+       ],
+       "shot": "1440-002-Suche-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Abbrechen",
+       "key": "abbrechen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#page-body>div:nth-of-type(8)>div>div>div>div:nth-of-type(1)>div>div>form>button:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        155,
+        48,
+        24,
+        48
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 9
+        },
+        "key": {
+         "opened": false,
+         "hides": 9
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 122,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 122,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 122,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 122,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 2,
+   "truncated": "request-budget",
+   "loads": 11,
+   "requests": 684,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8726,
+    "samples": 12,
+    "excluded": 1,
+    "regions": [
+     {
+      "sel": "#slider-content",
+      "rect": [
+       40,
+       122,
+       1360,
+       40
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "probe": null
+}

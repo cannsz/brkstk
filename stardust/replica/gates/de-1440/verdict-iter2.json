@@ -1,0 +1,66 @@
+{
+  "round": "iter2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/de-1440/diff-iter2.png",
+    "json": "stardust/replica/gates/de-1440/pixel-iter2.json",
+    "pct": 1.46,
+    "alignedPct": 0.3,
+    "alignedUsed": true,
+    "totalShift": 8,
+    "steps": [
+      {
+        "y": 1914,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 4251,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 4997,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 5433,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6079,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 6321,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 7309,
+        "shift": 1,
+        "cumulative": 2
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T10:25:01.625Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T10:37:34.456Z"
+}

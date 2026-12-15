@@ -1,0 +1,1163 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:replica recreate",
+  "from": "stardust/current/pages/de.html"
+ },
+ "promo": [
+  {
+   "text": "Code: XMAS20 – nur für Member",
+   "href": "https://www.birkenstock.com/de/member-sale/",
+   "current": false
+  },
+  {
+   "text": "60-Tage-Rückgaberecht bis 14.12.",
+   "href": "https://www.birkenstock.com/de/service-returns.html",
+   "current": true
+  },
+  {
+   "text": "Gratis Versand für Member",
+   "href": "https://www.birkenstock.com/de/login/",
+   "current": false
+  }
+ ],
+ "blocks": [
+  {
+   "kind": "hero",
+   "section": 0,
+   "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-XMAS20",
+   "image": {
+    "360": "tokio-shearling-mobile-0343ca.jpg",
+    "1440": "tokio-shearling-desktop-7d4965.jpg",
+    "alt": "Tokio Shearling Taupe",
+    "title": "Tokio Shearling Taupe"
+   },
+   "over": "NUR FÜR MEMBER",
+   "heading": "WEIHNACHTS-COUNTDOWN",
+   "text": [
+    "–20 % mit dem Code XMAS20 ²"
+   ],
+   "ctas": [
+    {
+     "text": "FÜR DAMEN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-women-XMAS20"
+    },
+    {
+     "text": "FÜR HERREN",
+     "href": "https://www.birkenstock.com/de/search/?cgid=member-sale-men-XMAS20"
+    }
+   ]
+  },
+  {
+   "kind": "cards",
+   "section": 0,
+   "heading": "NACH KATEGORIE SHOPPEN",
+   "cards": [
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=women",
+     "mediaLabel": "highwood mid wire buckle black",
+     "image": {
+      "360": "winter-women-1-1-926c82.jpg",
+      "1440": "winter-women-1-1-926c82.jpg",
+      "alt": "Highwood Mid Wire Buckle Black",
+      "title": "Highwood Mid Wire Buckle Black"
+     },
+     "heading": null,
+     "text": [],
+     "ctas": [
+      {
+       "text": "DAMEN",
+       "href": "https://www.birkenstock.com/de/search/?cgid=women",
+       "link": false
+      }
+     ]
+    },
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=men",
+     "mediaLabel": "highwood chelsea velvet grey",
+     "image": {
+      "360": "men-highwood-1-1-4e8911.jpg",
+      "1440": "men-highwood-1-1-4e8911.jpg",
+      "alt": "Highwood Chelsea Velvet grey",
+      "title": "Highwood Chelsea Velvet grey"
+     },
+     "heading": null,
+     "text": [],
+     "ctas": [
+      {
+       "text": "HERREN",
+       "href": "https://www.birkenstock.com/de/search/?cgid=men",
+       "link": false
+      }
+     ]
+    },
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=products-sandals",
+     "mediaLabel": "arizona big buckle shearling habana",
+     "image": {
+      "360": "shearling-sandals-1-1-d4cf52.jpg",
+      "1440": "shearling-sandals-1-1-d4cf52.jpg",
+      "alt": "Arizona Big Buckle Shearling Habana",
+      "title": "Arizona Big Buckle Shearling Habana"
+     },
+     "heading": null,
+     "text": [],
+     "ctas": [
+      {
+       "text": "SANDALEN",
+       "href": "https://www.birkenstock.com/de/search/?cgid=products-sandals",
+       "link": false
+      }
+     ]
+    },
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes",
+     "mediaLabel": "highwood chelsea chocolate",
+     "image": {
+      "360": "chelsea-boot-ac4399.jpg",
+      "1440": "chelsea-boot-ac4399.jpg",
+      "alt": "Highwood Chelsea Chocolate",
+      "title": "Highwood Chelsea Chocolate"
+     },
+     "heading": null,
+     "text": [],
+     "ctas": [
+      {
+       "text": "SCHUHE",
+       "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes",
+       "link": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "rail",
+   "section": 1,
+   "heading": "NUR FÜR DICH AUSGEWÄHLT",
+   "tiles": [
+    {
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_11934.html",
+     "name": "Boston Lammfell",
+     "image": {
+      "360": "1032440-20a86f.jpg",
+      "1440": "1032440-0722f7.jpg",
+      "alt": "Boston Lammfell Veloursleder - main image",
+      "title": "Boston Lammfell Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Dark Tea"
+     ],
+     "price": {
+      "now": "195,00 €"
+     },
+     "badges": [
+      "Neu"
+     ]
+    },
+    {
+     "href": "/de/zermatt-premium-shearling-suede-leather/zermattpremium-smu-suedeleather-0-rubber-u_12347.html",
+     "name": "Zermatt Premium Shearling",
+     "image": {
+      "360": "1032620-da00a6.jpg",
+      "1440": "1032620-79126d.jpg",
+      "alt": "Zermatt Premium Shearling Veloursleder - main image",
+      "title": "Zermatt Premium Shearling Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Lavender Sky"
+     ],
+     "price": {
+      "now": "180,00 €"
+     },
+     "badges": [
+      "Member Exclusive",
+      "Neu"
+     ]
+    },
+    {
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_12329.html",
+     "name": "Boston Lammfell",
+     "image": {
+      "360": "1033166-c46b95.jpg",
+      "1440": "1033166-870c60.jpg",
+      "alt": "Boston Lammfell Veloursleder - main image",
+      "title": "Boston Lammfell Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Velvet Gray"
+     ],
+     "price": {
+      "now": "195,00 €"
+     },
+     "badges": [
+      "Member Exclusive",
+      "Neu"
+     ]
+    },
+    {
+     "href": "/de/replacement-shearling-footbed-zermatt-%2F-andermatt-/lammfellfussbett-footbed-0-0-00-u_11209.html",
+     "name": "Ersatzfußbett Lammfell Zermatt / Andermatt",
+     "image": {
+      "360": "1015079-2dc152.jpg",
+      "1440": "1015079-01c5f7.jpg",
+      "alt": "Ersatzfußbett Lammfell Zermatt / Andermatt Wolle - main image",
+      "title": "Ersatzfußbett Lammfell Zermatt / Andermatt Wolle - main image"
+     },
+     "aux": [
+      "Wolle",
+      "Weiß"
+     ],
+     "price": {
+      "now": "60,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html",
+     "name": "Boston Weichbettung",
+     "image": {
+      "360": "560771-516dc7.jpg",
+      "1440": "560771-516dc7.jpg",
+      "alt": "Boston Weichbettung Veloursleder - main image",
+      "title": "Boston Weichbettung Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Taupe"
+     ],
+     "price": {
+      "now": "165,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_27.html",
+     "name": "Naples Wrapped",
+     "image": {
+      "360": "1029675-ea3b15.jpg",
+      "1440": "1029675-ea3b15.jpg",
+      "alt": "Naples Wrapped Veloursleder - main image",
+      "title": "Naples Wrapped Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Taupe"
+     ],
+     "price": {
+      "now": "170,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/replacement-footbed-shearling-wool/bsfb-feltwool-wool-0-latex-w_10865.html",
+     "name": "Ersatzfußbett Shearling",
+     "image": {
+      "360": "1022732-c84a6d.jpg",
+      "1440": "1022732-c84a6d.jpg",
+      "alt": "Ersatzfußbett Shearling Wolle - main image",
+      "title": "Ersatzfußbett Shearling Wolle - main image"
+     },
+     "aux": [
+      "Wolle",
+      "Sandshell/Creme"
+     ],
+     "price": {
+      "now": "60,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html",
+     "name": "Boston Weichbettung",
+     "image": {
+      "360": "660471-4acf10.jpg",
+      "1440": "660471-4acf10.jpg",
+      "alt": "Boston Weichbettung Veloursleder - main image",
+      "title": "Boston Weichbettung Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Schwarz"
+     ],
+     "price": {
+      "now": "165,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/arizona-birko-flor-nubuck/arizona-core-birkoflornubuck-0-eva-u_650.html",
+     "name": "Arizona",
+     "image": {
+      "360": "151181-1e6495.jpg",
+      "1440": "151181-1e6495.jpg",
+      "alt": "Arizona Birko-Flor Nubuk - main image",
+      "title": "Arizona Birko-Flor Nubuk - main image"
+     },
+     "aux": [
+      "Birko-Flor Nubuk",
+      "Mocca"
+     ],
+     "price": {
+      "now": "100,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_90.html",
+     "name": "Boston Weichbettung",
+     "image": {
+      "360": "660461-b7ec12.jpg",
+      "1440": "660461-b7ec12.jpg",
+      "alt": "Boston Weichbettung Veloursleder - main image",
+      "title": "Boston Weichbettung Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Mocca"
+     ],
+     "price": {
+      "now": "165,00 €"
+     },
+     "badges": [
+      "Nur bei BIRKENSTOCK"
+     ]
+    },
+    {
+     "href": "/de/tokio-shearling-suede-leather/tokio-265619-suedeleatherfur-0-eva-u_27.html",
+     "name": "Tokio Shearling",
+     "image": {
+      "360": "1028327-9645b6.jpg",
+      "1440": "1028327-9645b6.jpg",
+      "alt": "Tokio Shearling Veloursleder - main image",
+      "title": "Tokio Shearling Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Taupe"
+     ],
+     "price": {
+      "now": "200,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_12168.html",
+     "name": "Boston Weichbettung",
+     "image": {
+      "360": "1030789-c0d23b.jpg",
+      "1440": "1030789-c0d23b.jpg",
+      "alt": "Boston Weichbettung Veloursleder - main image",
+      "title": "Boston Weichbettung Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Oyster Tonal"
+     ],
+     "price": {
+      "now": "165,00 €"
+     },
+     "badges": [
+      "Nur bei BIRKENSTOCK"
+     ]
+    },
+    {
+     "href": "/de/arizona-synthetik/arizonabs-birkoflorptint-0-S004930-eva-w_12287.html",
+     "name": "Arizona",
+     "image": {
+      "360": "1031507-7e0899.jpg",
+      "1440": "1031507-7e0899.jpg",
+      "alt": "Arizona Synthetik - main image",
+      "title": "Arizona Synthetik - main image"
+     },
+     "aux": [
+      "Synthetik",
+      "SYN Leo Grey Taupe"
+     ],
+     "price": {
+      "now": "100,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
+     "name": "Arizona Weichbettung",
+     "image": {
+      "360": "951301-ebe2ad.jpg",
+      "1440": "951301-ebe2ad.jpg",
+      "alt": "Arizona Weichbettung Veloursleder - main image",
+      "title": "Arizona Weichbettung Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Taupe"
+     ],
+     "price": {
+      "now": "135,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_1547.html",
+     "name": "Naples Wrapped",
+     "image": {
+      "360": "1029672-7b81ed.jpg",
+      "1440": "1029672-7b81ed.jpg",
+      "alt": "Naples Wrapped Veloursleder - main image",
+      "title": "Naples Wrapped Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Concrete Gray"
+     ],
+     "price": {
+      "now": "170,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html",
+     "name": "Boston",
+     "image": {
+      "360": "1024721-8dce99.jpg",
+      "1440": "1024721-8dce99.jpg",
+      "alt": "Boston Veloursleder - main image",
+      "title": "Boston Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Thyme"
+     ],
+     "price": {
+      "old": "155,00 €",
+      "now": "108,50 €",
+      "badge": "-30%"
+     },
+     "badges": [
+      "Member Offer",
+      "-30%"
+     ]
+    },
+    {
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html",
+     "name": "Boston Lammfell",
+     "image": {
+      "360": "1001140-d3370a.jpg",
+      "1440": "1001140-c22556.jpg",
+      "alt": "Boston Lammfell Veloursleder - main image",
+      "title": "Boston Lammfell Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Mink"
+     ],
+     "price": {
+      "now": "195,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-natural-leather-oiled/boston-core-oiledleather-0-eva-u_5326.html",
+     "name": "Boston",
+     "image": {
+      "360": "860131-d71a0e.jpg",
+      "1440": "860131-d71a0e.jpg",
+      "alt": "Boston Naturleder Geölt - main image",
+      "title": "Boston Naturleder Geölt - main image"
+     },
+     "aux": [
+      "Naturleder Geölt",
+      "Habana"
+     ],
+     "price": {
+      "now": "155,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/zermatt-premium-suede-leather/zermattsuede-premiumhome-suedeleather-0-rubber-u_1702.html",
+     "name": "Zermatt Premium",
+     "image": {
+      "360": "1021318-e83e19.jpg",
+      "1440": "1021318-e83e19.jpg",
+      "alt": "Zermatt Premium Veloursleder - main image",
+      "title": "Zermatt Premium Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Gray Taupe"
+     ],
+     "price": {
+      "now": "150,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_491.html",
+     "name": "Boston Weichbettung",
+     "image": {
+      "360": "1009542-3186f3.jpg",
+      "1440": "1009542-3186f3.jpg",
+      "alt": "Boston Weichbettung Veloursleder - main image",
+      "title": "Boston Weichbettung Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Mink"
+     ],
+     "price": {
+      "now": "165,00 €"
+     },
+     "badges": [
+      "Nur bei BIRKENSTOCK"
+     ]
+    },
+    {
+     "href": "/de/naples-wrapped-suede-leather/napleswrapped-suede-suedeleather-272912-evarubber-u_11795.html",
+     "name": "Naples Wrapped",
+     "image": {
+      "360": "1031605-edc4ae.jpg",
+      "1440": "1031605-edc4ae.jpg",
+      "alt": "Naples Wrapped Veloursleder - main image",
+      "title": "Naples Wrapped Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Carafe"
+     ],
+     "price": {
+      "now": "170,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-soft-footbed-suede-leather/bostonbs-suede-suedeleather-softfootbed-S001265-u_1547.html",
+     "name": "Boston Soft Footbed",
+     "image": {
+      "360": "1032242-77d5f3.jpg",
+      "1440": "1032242-77d5f3.jpg",
+      "alt": "Boston Soft Footbed Veloursleder - main image",
+      "title": "Boston Soft Footbed Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Concrete Gray"
+     ],
+     "price": {
+      "old": "165,00 €",
+      "now": "115,50 €",
+      "badge": "-30%"
+     },
+     "badges": [
+      "Member Offer",
+      "-30%"
+     ]
+    },
+    {
+     "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html",
+     "name": "Arizona",
+     "image": {
+      "360": "1033333-fa916a.jpg",
+      "1440": "1033333-fa916a.jpg",
+      "alt": "Arizona Birko-Flor - main image",
+      "title": "Arizona Birko-Flor - main image"
+     },
+     "aux": [
+      "Birko-Flor",
+      "Dunkelbraun"
+     ],
+     "price": {
+      "old": "100,00 €",
+      "now": "70,00 €",
+      "badge": "-30%"
+     },
+     "badges": [
+      "Member Offer",
+      "-30%"
+     ]
+    },
+    {
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_46.html",
+     "name": "Boston Lammfell",
+     "image": {
+      "360": "1028289-2773aa.jpg",
+      "1440": "1028289-2773aa.jpg",
+      "alt": "Boston Lammfell Veloursleder - main image",
+      "title": "Boston Lammfell Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Taupe"
+     ],
+     "price": {
+      "now": "195,00 €"
+     },
+     "badges": []
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "section": 2,
+   "href": "https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175",
+   "image": {
+    "360": "ls-boston-2-mobile-aaf913.jpg",
+    "1440": "lss-boston-desktop-6e23a8.jpg",
+    "alt": "Boston Soft Footbed Concrete Gray",
+    "title": "Boston Soft Footbed Concrete Gray"
+   },
+   "over": null,
+   "heading": "LAST SEASONS",
+   "text": [
+    "Bis zu 30 % Rabatt. Nur für Member."
+   ],
+   "ctas": [
+    {
+     "text": "EINLOGGEN & SHOPPEN",
+     "href": "https://www.birkenstock.com/c/last-seasons?pinnedSku=1032242,1032175"
+    }
+   ]
+  },
+  {
+   "kind": "cards",
+   "section": 2,
+   "heading": "MUST-HAVES DER SAISON",
+   "cards": [
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=gift-ideas",
+     "mediaLabel": "arizona big buckle metallic silver",
+     "image": {
+      "360": "gifting-arizona-silver-0eff00.jpg",
+      "1440": "gifting-arizona-silver-4a3b08.jpg",
+      "alt": "Arizona Big Buckle Metallic Silver",
+      "title": "Arizona Big Buckle Metallic Silver"
+     },
+     "heading": "DIE ZEIT DES SCHENKENS IST DA",
+     "text": [
+      "Mach dieses Weihnachtsfest unvergesslich."
+     ],
+     "ctas": [
+      {
+       "text": "GESCHENKIDEEN ENTDECKEN",
+       "href": "https://www.birkenstock.com/de/search/?cgid=gift-ideas",
+       "link": false
+      }
+     ]
+    },
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes-collection",
+     "mediaLabel": "maria carafe",
+     "image": {
+      "360": "maria-1-1-7454d3.jpg",
+      "1440": "maria-1-1-5df5fb.jpg",
+      "alt": "Maria Carafe",
+      "title": "Maria Carafe"
+     },
+     "heading": "BÜROLOOKS",
+     "text": [
+      "Für mehr Gelassenheit. Und Halt."
+     ],
+     "ctas": [
+      {
+       "text": "SCHUHE & CLOGS",
+       "href": "https://www.birkenstock.com/de/search/?cgid=products-shoes-collection",
+       "link": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "cards",
+   "section": 2,
+   "heading": null,
+   "cards": [
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=products-slippers",
+     "mediaLabel": "zermatt shearling dark blue",
+     "image": {
+      "360": "homeshoes-1-1-ba40eb.jpg",
+      "1440": "homeshoes-1-1-2f5436.jpg",
+      "alt": "Zermatt Shearling Dark Blue",
+      "title": "Zermatt Shearling Dark Blue"
+     },
+     "heading": "KOMFORT, DER BLEIBT",
+     "text": [
+      "Anziehen. Zu Hause fühlen."
+     ],
+     "ctas": [
+      {
+       "text": "HAUSSCHUHE",
+       "href": "https://www.birkenstock.com/de/search/?cgid=products-slippers",
+       "link": false
+      }
+     ]
+    },
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=themes-new-collection",
+     "mediaLabel": "prescott tabacco brown",
+     "image": {
+      "360": "women-clp-1-1-winter-8486d8.jpg",
+      "1440": "women-clp-1-1-winter-1d9e1f.jpg",
+      "alt": "Prescott Tabacco Brown",
+      "title": "Prescott Tabacco Brown"
+     },
+     "heading": "NEUE WINTERKOLLEKTION",
+     "text": [
+      "Stark im Stil. Stark im Alltag."
+     ],
+     "ctas": [
+      {
+       "text": "JETZT ENTDECKEN",
+       "href": "https://www.birkenstock.com/de/search/?cgid=themes-new-collection",
+       "link": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "imageSlider",
+   "section": 2,
+   "image": {
+    "360": "boston-shearling-mobile-1ecc51.jpg",
+    "1440": "boston-shearling-desktop-275bed.jpg",
+    "alt": "Boston Shearling Velvet Gray",
+    "title": "Boston Shearling Velvet Gray"
+   },
+   "heading": "MEMBER EXCLUSIVES",
+   "link": {
+    "text": "Alle Produkte entdecken",
+    "href": "https://www.birkenstock.com/de/search/?cgid=member-exclusive"
+   },
+   "cards": [
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=boston-shearling-suedeleather-0-eva-u_12329",
+     "label": "Boston Lammfell, Veloursleder, Velvet Gray",
+     "image": {
+      "360": "1033166-f60bd4.jpg",
+      "1440": "1033166-f60bd4.jpg",
+      "alt": "Boston Shearling Suede Leather",
+      "title": "Boston Shearling Suede Leather"
+     },
+     "headline": "Boston Lammfell",
+     "sub": "Veloursleder",
+     "color": "Velvet Gray",
+     "price": "195,00 €"
+    },
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=birmingham-horweenleather-naturalleatheroiled-S005239-rubber-u_1577",
+     "label": "Birmingham Moc, Naturleder Geölt, Roast",
+     "image": {
+      "360": "1032644-bcf305.jpg",
+      "1440": "1032644-bcf305.jpg",
+      "alt": "Birmingham Moc Natural Leather Oiled",
+      "title": "Birmingham Moc Natural Leather Oiled"
+     },
+     "headline": "Birmingham Moc",
+     "sub": "Naturleder Geölt",
+     "color": "Roast",
+     "price": "350,00 €"
+    },
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=zermattpremium-smu-suedeleather-0-rubber-u_12347",
+     "label": "Zermatt Premium Shearling, Veloursleder, Lavender Sky",
+     "image": {
+      "360": "1032620-1668b4.jpg",
+      "1440": "1032620-1668b4.jpg",
+      "alt": "Zermatt Premium Shearling Suede Leather",
+      "title": "Zermatt Premium Shearling Suede Leather"
+     },
+     "headline": "Zermatt Premium Shearling",
+     "sub": "Veloursleder",
+     "color": "Lavender Sky",
+     "price": "180,00 €"
+    },
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=napleswrapped-suede-suedeleathernubuck-S005554-evarubber-w_7158",
+     "label": "Naples Wrapped, Veloursleder Nubuk, Midnight",
+     "image": {
+      "360": "1032121-022194.jpg",
+      "1440": "1032121-022194.jpg",
+      "alt": "Naples Wrapped Suede Leather Nubuck",
+      "title": "Naples Wrapped Suede Leather Nubuck"
+     },
+     "headline": "Naples Wrapped",
+     "sub": "Veloursleder Nubuk",
+     "color": "Midnight",
+     "price": "170,00 €"
+    },
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=bendlow-cupsole-naturalleather-S004840-rubber-w_12423",
+     "label": "Bend Low, Naturleder, White/Metallic Silver",
+     "image": {
+      "360": "1030263-acd424.jpg",
+      "1440": "1030263-acd424.jpg",
+      "alt": "Bend Low Natural Leather",
+      "title": "Bend Low Natural Leather"
+     },
+     "headline": "Bend Low",
+     "sub": "Naturleder",
+     "color": "White/Metallic Silver",
+     "price": "160,00 €"
+    },
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=londonshearling-heritage-suedeleather-0-eva-u_650",
+     "label": "London Lammfell, Veloursleder, Mocca",
+     "image": {
+      "360": "1032808-ea678f.jpg",
+      "1440": "1032808-ea678f.jpg",
+      "alt": "London Shearling Suede Leather",
+      "title": "London Shearling Suede Leather"
+     },
+     "headline": "London Lammfell",
+     "sub": "Veloursleder",
+     "color": "Mocca",
+     "price": "200,00 €"
+    },
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=uttilace-snugglessuede-suedeleather-0-rubber-u_12347",
+     "label": "Utti Lace, Veloursleder, Lavender Sky",
+     "image": {
+      "360": "1032637-035475.jpg",
+      "1440": "1032637-035475.jpg",
+      "alt": "Utti Lace Suede Leather",
+      "title": "Utti Lace Suede Leather"
+     },
+     "headline": "Utti Lace",
+     "sub": "Veloursleder",
+     "color": "Lavender Sky",
+     "price": "170,00 €"
+    },
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=bostonrivet-suederivets-suedeleather-S004786-eva-w_12281",
+     "label": "Boston Rivets, Veloursleder, Carafe Tonal FB",
+     "image": {
+      "360": "1032920-7086cb.jpg",
+      "1440": "1032920-7086cb.jpg",
+      "alt": "Boston Rivet Suede Leather",
+      "title": "Boston Rivet Suede Leather"
+     },
+     "headline": "Boston Rivets",
+     "sub": "Veloursleder",
+     "color": "Carafe Tonal FB",
+     "price": "190,00 €"
+    },
+    {
+     "href": "https://www.birkenstock.com/de/product/?pid=blair-oiledleather-naturalleatheroiled-0-eva-w_1",
+     "label": "Blair, Naturleder Geölt, Black",
+     "image": {
+      "360": "1017499-7a2e2e.jpg",
+      "1440": "1017499-7a2e2e.jpg",
+      "alt": "Blair Natural Leather Oiled",
+      "title": "Blair Natural Leather Oiled"
+     },
+     "headline": "Blair",
+     "sub": "Naturleder Geölt",
+     "color": "Black",
+     "price": "180,00 €"
+    }
+   ]
+  },
+  {
+   "kind": "rail",
+   "section": 4,
+   "heading": "UNSERE BESTSELLER",
+   "tiles": [
+    {
+     "href": "/de/boston-suede-leather/bostonbs-suedeexquisite-suedeleather-S005254-eva-u_01729.html",
+     "name": "Boston",
+     "image": {
+      "360": "1031485-871b54.jpg",
+      "1440": "1031485-ddff11.jpg",
+      "alt": "Boston Veloursleder - main image",
+      "title": "Boston Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Charcoal"
+     ],
+     "price": {
+      "old": "230,00 €",
+      "now": "161,00 €",
+      "badge": "-30%"
+     },
+     "badges": [
+      "Member Offer",
+      "-30%"
+     ]
+    },
+    {
+     "href": "/de/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_491.html",
+     "name": "Boston Lammfell",
+     "image": {
+      "360": "1001140-d3370a.jpg",
+      "1440": "1001140-c22556.jpg",
+      "alt": "Boston Lammfell Veloursleder - main image",
+      "title": "Boston Lammfell Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Mink"
+     ],
+     "price": {
+      "now": "195,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/amsterdam-wrapped-suede-leather/amsterdamwrapped-suede-suedeleather-S005650-eva-u_27.html",
+     "name": "Amsterdam Wrapped",
+     "image": {
+      "360": "1032516-c8a005.jpg",
+      "1440": "1032516-d991fb.jpg",
+      "alt": "Amsterdam Wrapped Veloursleder - main image",
+      "title": "Amsterdam Wrapped Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Taupe"
+     ],
+     "price": {
+      "now": "145,00 €"
+     },
+     "badges": [
+      "Neu"
+     ]
+    },
+    {
+     "href": "/de/uppsala-mid-natural-leather/uppsalamid-leather-naturalleather-S005527-thermorubber-u_11795.html",
+     "name": "Uppsala Mid",
+     "image": {
+      "360": "1032796-0e22f1.jpg",
+      "1440": "1032796-992478.jpg",
+      "alt": "Uppsala Mid Naturleder - main image",
+      "title": "Uppsala Mid Naturleder - main image"
+     },
+     "aux": [
+      "Naturleder",
+      "Carafe"
+     ],
+     "price": {
+      "now": "170,00 €"
+     },
+     "badges": [
+      "Nur bei BIRKENSTOCK",
+      "Neu"
+     ]
+    },
+    {
+     "href": "/de/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_49.html",
+     "name": "Boston Weichbettung",
+     "image": {
+      "360": "660471-4acf10.jpg",
+      "1440": "660471-4acf10.jpg",
+      "alt": "Boston Weichbettung Veloursleder - main image",
+      "title": "Boston Weichbettung Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Schwarz"
+     ],
+     "price": {
+      "now": "165,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/gizeh-birko-flor-nubuck/gizeh-core-birkoflornubuck-0-eva-u_650.html",
+     "name": "Gizeh",
+     "image": {
+      "360": "43751-85eaae.jpg",
+      "1440": "43751-85eaae.jpg",
+      "alt": "Gizeh Birko-Flor Nubuk - main image",
+      "title": "Gizeh Birko-Flor Nubuk - main image"
+     },
+     "aux": [
+      "Birko-Flor Nubuk",
+      "Mocca"
+     ],
+     "price": {
+      "now": "100,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/madrid-birko-flor/madrid-core-birkoflor-0-eva-u_10.html",
+     "name": "Madrid",
+     "image": {
+      "360": "40391-97ae12.jpg",
+      "1440": "40391-97ae12.jpg",
+      "alt": "Madrid Birko-Flor - main image",
+      "title": "Madrid Birko-Flor - main image"
+     },
+     "aux": [
+      "Birko-Flor",
+      "Dunkelbraun"
+     ],
+     "price": {
+      "now": "80,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/arizona-birko-flor/arizona-iconsreinterpreted-birkoflor-0-eva-u_10.html",
+     "name": "Arizona",
+     "image": {
+      "360": "1033333-fa916a.jpg",
+      "1440": "1033333-fa916a.jpg",
+      "alt": "Arizona Birko-Flor - main image",
+      "title": "Arizona Birko-Flor - main image"
+     },
+     "aux": [
+      "Birko-Flor",
+      "Dunkelbraun"
+     ],
+     "price": {
+      "old": "100,00 €",
+      "now": "70,00 €",
+      "badge": "-30%"
+     },
+     "badges": [
+      "Member Offer",
+      "-30%"
+     ]
+    },
+    {
+     "href": "/de/gizeh-birko-flor/gizeh-core-birkoflor-0-eva-u_79.html",
+     "name": "Gizeh",
+     "image": {
+      "360": "43691-4065b6.jpg",
+      "1440": "43691-4065b6.jpg",
+      "alt": "Gizeh Birko-Flor - main image",
+      "title": "Gizeh Birko-Flor - main image"
+     },
+     "aux": [
+      "Birko-Flor",
+      "Schwarz"
+     ],
+     "price": {
+      "now": "90,00 €"
+     },
+     "badges": []
+    },
+    {
+     "href": "/de/boston-suede-leather/boston-summer-suedeleather-0-eva-u_2168.html",
+     "name": "Boston",
+     "image": {
+      "360": "1024721-8dce99.jpg",
+      "1440": "1024721-8dce99.jpg",
+      "alt": "Boston Veloursleder - main image",
+      "title": "Boston Veloursleder - main image"
+     },
+     "aux": [
+      "Veloursleder",
+      "Thyme"
+     ],
+     "price": {
+      "old": "155,00 €",
+      "now": "108,50 €",
+      "badge": "-30%"
+     },
+     "badges": [
+      "Member Offer",
+      "-30%"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "cards",
+   "section": 5,
+   "heading": "INSPIRATION & NEUHEITEN",
+   "cards": [
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=materials-shearling",
+     "mediaLabel": "lutry premium shearling taupe",
+     "image": {
+      "360": "shearling-lutry-1-1-3f6690.jpg",
+      "1440": "shearling-lutry-1-1-3f6690.jpg",
+      "alt": "Lutry Premium Shearling Taupe",
+      "title": "Lutry Premium Shearling Taupe"
+     },
+     "heading": "LAMMFELL",
+     "text": [],
+     "ctas": [
+      {
+       "text": "Jetzt einkuscheln",
+       "href": "https://www.birkenstock.com/de/search/?cgid=materials-shearling",
+       "link": true
+      }
+     ]
+    },
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look",
+     "mediaLabel": "utti lace rust",
+     "image": {
+      "360": "fitting.room.junkie_2026-10-31_4367324397-2132ad.jpg",
+      "1440": "fitting.room.junkie_2026-10-31_4367324397-2132ad.jpg",
+      "alt": "Utti Lace Rust",
+      "title": "Utti Lace Rust"
+     },
+     "heading": "SHOP THE LOOK",
+     "text": [],
+     "ctas": [
+      {
+       "text": "Für Ihn",
+       "href": "https://www.birkenstock.com/de/search/?cgid=men-trend-shop-the-look",
+       "link": true
+      }
+     ]
+    },
+    {
+     "href": "https://www.birkenstock.com/c/1774-camdens-clubs",
+     "mediaLabel": "1774 arizona spikes black",
+     "image": {
+      "360": "1774-9-banner-candems-ml-a6daeb.jpg",
+      "1440": "1774-9-banner-candems-ml-a6daeb.jpg",
+      "alt": "1774 Arizona Spikes Black",
+      "title": "1774 Arizona Spikes Black"
+     },
+     "heading": "1774",
+     "text": [],
+     "ctas": [
+      {
+       "text": "Camden 's Clubs",
+       "href": "https://www.birkenstock.com/c/1774-camdens-clubs",
+       "link": true
+      }
+     ]
+    },
+    {
+     "href": "https://www.birkenstock.com/de/search/?cgid=colour-trends-green",
+     "mediaLabel": "arizona droplet buckle high-shine thyme",
+     "image": {
+      "360": "arizona-thyme-22dbd2.jpg",
+      "1440": "arizona-thyme-22dbd2.jpg",
+      "alt": "Arizona Droplet Buckle High-Shine Thyme",
+      "title": "Arizona Droplet Buckle High-Shine Thyme"
+     },
+     "heading": "THYME",
+     "text": [],
+     "ctas": [
+      {
+       "text": "Alle Produkte entdecken",
+       "href": "https://www.birkenstock.com/de/search/?cgid=colour-trends-green",
+       "link": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "seo",
+   "section": 9,
+   "heading": "BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE KOMFORT UND DESIGN VEREINEN",
+   "html": "Willkommen bei BIRKENSTOCK, wo <b>Premium-Schuhe</b> zu Hause sind. Mit einer Tradition in der Schuhmacherkunst, die bis auf das Jahr 1774 zurückgeht, kennt sich BIRKENSTOCK mit der Herstellung hochwertiger Sandalen und Schuhe aus. Seit Jahrhunderten verstehen wir uns auf die Fertigung stilvoller und komfortabler Designs, die dir <b>naturgewolltes Gehen</b> ermöglichen. Das Herzstück aller BIRKENSTOCK Modelle – von unseren legendären Sandalen und Clogs bis zu unseren Schuhen und Stiefeln – ist das <b>Original BIRKENSTOCK Fußbett</b>.",
+   "more": "Mehr erfahren",
+   "hiddenHtml": "<br> Unser anatomisch geformtes Fußbett unterstützt deinen Fuß in seiner natürlichen Form und bietet dir tagein, tagaus einen beispiellosen Tragekomfort. Jedes Paar BIRKENSTOCKS wird sorgfältig aus <b>hochwertigen, nachhaltig gewonnenen Materialien </b> wie Natur- und Veloursleder, Jute und Kork hergestellt, und 95 % unserer Produkte sind <b>„Made in Germany“</b>. Dieses Bekenntnis zu Qualität, Handwerkskunst, Design und Nachhaltigkeit ist Garant dafür, dass jedes Paar BIRKENSTOCKS besonders lange hält. Ganz gleich, ob du auf der Suche nach einem zeitlos-schlichten Style bist oder Schuhe brauchst, die dich in deinem anspruchsvollen Beruf im Gesundheitswesen oder Gastgewerbe unterstützen – BIRKENSTOCK bietet für jeden Stil und Anlass das passende Modell. Im BIRKENSTOCK Onlineshop erwartet dich eine Welt, in der Tradition auf Innovation und Komfort auf Stil trifft. <a href=\"javascript: showless();\">Weniger anzeigen</a>"
+  }
+ ]
+}

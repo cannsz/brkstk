@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.birkenstock.com/de (live side from the live snapshot stardust/replica/gates/de-1440/live-snapshot.json, frozen 2026-12-15T10:22:51.371Z — no live navigation)
+  build: http://localhost:8791/de-proposed.html
+
+■ header: ✓ parity — 11 paired of 11/11 texts, 6/6 icons
+  region live:  header#headercontent.l-header — outermost <header>, box 0,0 1440×122; selector #headercontent
+  region build: header#headercontent.hdr — outermost <header>, box 0,0 1440×122; selector #headercontent
+  advisory     REST STATE: 4 live / 4 build text(s) inside panels not shown at rest left out (live: aria-hidden 4; build: aria-hidden 4) — --strict-names counts them
+
+■ footer: ✓ parity — 48 paired of 48/48 texts, 5/5 icons
+  region live:  footer#footercontent.l-page-footer.b-footer — outermost <footer>, box 0,6447 1440×862; selector #footercontent
+  region build: footer#footercontent.ftr — outermost <footer>, box 0,6448 1440×863; selector #footercontent
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

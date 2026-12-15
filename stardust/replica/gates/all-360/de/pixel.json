@@ -1,0 +1,436 @@
+{
+  "a": "stardust/replica/gates/all-360/de/origin.png",
+  "b": "stardust/replica/gates/all-360/de/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9434,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 50063,
+  "pct": 1.47,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 5.52,
+  "textBoxes": 151,
+  "textPixels": 502034,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 5.3
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 3.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 3.5
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 4
+    },
+    {
+      "y0": 9000,
+      "y1": 9434,
+      "pct": 5.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.46,
+    "differingPixels": 15734,
+    "compared": {
+      "width": 360,
+      "height": 9436,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6557,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 8716,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 8774,
+        "shift": -1,
+        "cumulative": 1
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 3,
+    "insertedRows": 2,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.5,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.1,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.2,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 1.6,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 1.1,
+        "unaligned": 4
+      },
+      {
+        "y0": 9000,
+        "y1": 9434,
+        "pct": 1.6,
+        "unaligned": 5.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 94,
+    "totalShift": 3,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ed40dc10--aemcoder.aem.live/de",
+    "key": {
+      "v": 3,
+      "build": "https://main--ed40dc10--aemcoder.aem.live/de",
+      "source": "https://www.birkenstock.com/de",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "0ce29acf4cfe7b9a",
+      "reference": "90863d0b3edb709e",
+      "archetype": "f1fec5003614f96f",
+      "captures": "63ad22dce660d196",
+      "instruments": "28756eba34a3d235",
+      "page content": "2453285d558234d7",
+      "shared code": "b7f65a67474402c9",
+      "block cards": "bfe2f6ba01c9b466",
+      "block hero": "c1e30188890ffa8b",
+      "block product-rail": "e3560df6f6e675dc",
+      "block seo-text": "4865796f26a31ecc"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 15,
+          "offPage": 278,
+          "textNodes": 287,
+          "controls": 173,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.rail-track",
+            "path": "div.rail-track > div.tile > div.tile-aux > p",
+            "text": "veloursleder",
+            "cutMin": 44,
+            "cutMax": 50
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.rail-track",
+            "path": "div.product-rail.block > div.rail-track > div.tile > a.tile-image",
+            "text": "",
+            "cutMin": 226,
+            "cutMax": 226
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.rail-track",
+            "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling > a",
+            "text": "zermatt premium shearling",
+            "cutMin": 218,
+            "cutMax": 218
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.rail-track",
+            "path": "div.tile > div.tile-title > h3#zermatt-premium-shearling > a",
+            "text": "zermatt premium shearling",
+            "cutMin": 83,
+            "cutMax": 160
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.rail-track",
+            "path": "div.tile > div.tile-price > p > strong",
+            "text": "180,00 €",
+            "cutMin": 21,
+            "cutMax": 21
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.spot-track",
+            "path": "a.pcard > div.pcard-details > div.pcard-headline > p",
+            "text": "birmingham moc",
+            "cutMin": 6,
+            "cutMax": 15
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.rail-track",
+            "path": "div.tile > div.tile-badges > ul > li",
+            "text": "member exclusive",
+            "cutMin": 72,
+            "cutMax": 72
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.spot-track",
+            "path": "div.spot-track > div.spot-list > div.spot-slide > a.pcard",
+            "text": "birmingham mocnaturleder geöltroast350,00 €",
+            "cutMin": 108,
+            "cutMax": 108
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 15,
+          "offPage": 276,
+          "textNodes": 287,
+          "controls": 174,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-15T12:51:12.742Z"
+  }
+}

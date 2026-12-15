@@ -1,0 +1,79 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-15T11:10:12.920Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-15T13:04:00.624Z",
+  "pages": [
+    {
+      "slug": "de",
+      "path": "/de",
+      "title": "Sandalen, Schuhe &amp; Clogs | BIRKENSTOCK Deutschland",
+      "templateId": "de",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/index.html",
+        "metaJson": "stardust/migrated/de/_meta.json",
+        "sourceHash": "sha256:1e259ff9b2751fbabd4cd29e97bcfcabe499c3f418b67c78e5d6869d8709fc62",
+        "sourceUrl": "https://www.birkenstock.com/de"
+      },
+      "blocks": [
+        "hero",
+        "product-rail",
+        "cards",
+        "seo-text"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ed40dc10--aemcoder.aem.page/de",
+        "deployedAt": "2026-12-15T12:35:33.562Z",
+        "verifiedAt": "2026-12-15T13:04:00.624Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.47,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-15T12:56:07.808Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Sandalen, Schuhe & Clogs | BIRKENSTOCK Deutschland",
+      "templateId": "de",
+      "source": {
+        "migratedHtml": "root:index",
+        "metaJson": null,
+        "sourceHash": "sha256:84ab3d4487a609db33117cb4dc7dd1df9d807c644a7e065a5b0d0d937dc2b9ff",
+        "sourceUrl": "https://www.birkenstock.com/de"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ed40dc10--aemcoder.aem.page/",
+        "deployedAt": "2026-12-15T12:35:33.599Z",
+        "verifiedAt": "2026-12-15T13:04:00.624Z",
+        "error": null
+      }
+    }
+  ]
+}

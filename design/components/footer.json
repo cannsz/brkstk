@@ -1,0 +1,115 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "newsletter",
+      "selector": ".footer .fnews",
+      "description": "Title, copy and an e-mail field whose floating label is the authored paragraph"
+    },
+    {
+      "part": "store",
+      "selector": ".footer .fstore",
+      "description": "Store finder title, copy and outlined link button"
+    },
+    {
+      "part": "services",
+      "selector": ".footer .fservices",
+      "description": "Payment and shipping logo rows (DA media images)"
+    },
+    {
+      "part": "column",
+      "selector": ".footer .fnav-col",
+      "repeats": true,
+      "description": "Link column; accordion below 768 (italic heading starts open)"
+    },
+    {
+      "part": "social",
+      "selector": ".footer .fsocial",
+      "description": "Social links painted as icons by href; beside the columns at 768+, under the SSL badge below"
+    },
+    {
+      "part": "country",
+      "selector": ".footer .fcountry",
+      "description": "Country / language box: flag image + two lines"
+    },
+    {
+      "part": "seal",
+      "selector": ".footer .flogo",
+      "description": "Decorative Birkenstock seal (CSS)"
+    },
+    {
+      "part": "legal",
+      "selector": ".footer .flegal",
+      "description": "Copyright line and footnotes"
+    }
+  ],
+  "properties": [
+    {
+      "name": "newsletter",
+      "type": "richtext",
+      "required": true,
+      "part": "newsletter",
+      "description": "Section 1: heading, copy paragraph, field label paragraph"
+    },
+    {
+      "name": "store",
+      "type": "richtext",
+      "part": "store",
+      "description": "Section 2: heading, copy, link paragraph"
+    },
+    {
+      "name": "services",
+      "type": "richtext",
+      "part": "services",
+      "description": "Section 3: heading + list of logo images, repeated"
+    },
+    {
+      "name": "columns",
+      "type": "list",
+      "required": true,
+      "part": "column",
+      "description": "Section 4: heading + link list pairs",
+      "of": [
+        {
+          "name": "heading",
+          "type": "text"
+        },
+        {
+          "name": "links",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "type": "richtext",
+      "part": "social",
+      "description": "Section 5: heading, copy, list of social links"
+    },
+    {
+      "name": "country",
+      "type": "richtext",
+      "part": "country",
+      "description": "Section 6: flag image paragraph, country, language"
+    },
+    {
+      "name": "legal",
+      "type": "richtext",
+      "part": "legal",
+      "description": "Section 7: copyright paragraph, footnotes paragraph"
+    }
+  ]
+}

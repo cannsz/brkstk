@@ -1,0 +1,91 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/de-360/diff-iter2.png",
+    "json": "stardust/replica/gates/de-360/pixel-iter2.json",
+    "pct": 1.81,
+    "alignedPct": 0.49,
+    "alignedUsed": true,
+    "totalShift": 15,
+    "steps": [
+      {
+        "y": 3083,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 4674,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 5703,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 7426,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 7488,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 7652,
+        "shift": -1,
+        "cumulative": 1
+      },
+      {
+        "y": 8444,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 8716,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 8822,
+        "shift": -2,
+        "cumulative": -1
+      },
+      {
+        "y": 8956,
+        "shift": 2,
+        "cumulative": 1
+      },
+      {
+        "y": 9028,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 9077,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "offsets: 12 step(s), 15px total — +1px at y=3083, +1px at y=4674, −2px at y=5703, +1px at y=7426, +1px at y=7488, −1px at y=7652, … 6 more (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T10:41:30.262Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T10:49:27.137Z"
+}

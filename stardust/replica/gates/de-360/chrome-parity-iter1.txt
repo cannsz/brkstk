@@ -1,0 +1,29 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.birkenstock.com/de (live side from the live snapshot stardust/replica/gates/de-360/live-snapshot.json, frozen 2026-12-15T10:39:30.568Z — no live navigation)
+  build: http://localhost:8791/de-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 5/5 icons
+  region live:  header#headercontent.l-header — outermost <header>, box 0,0 360×60; selector #headercontent
+  region build: header#headercontent.hdr — outermost <header>, box 0,0 360×60; selector #headercontent
+
+■ footer: 16 delta(s) — 29 paired of 29/29 texts, 3/3 icons
+  region live:  footer#footercontent.l-page-footer.b-footer — outermost <footer>, box 0,7426 360×2008; selector #footercontent
+  region build: footer#footercontent.ftr — outermost <footer>, box 0,7427 360×2007; selector #footercontent
+  PAIR         "Finde eine BIRKENSTOCK Filiale"  Δy +2px (251→253)
+  PAIR         "Zur Filial-Suche"  Δy +2px (286→288)
+  PAIR         "Zahlungsmethoden¹"  Δy +2px (399→401)
+  PAIR         "Versand mit"  Δy +2px (482→484)
+  PAIR         "Über BIRKENSTOCK"  Δy +2px (593→595)
+  PAIR         "Wissenswertes"  Δy +2px (650→652)
+  PAIR         "Service & Hilfe"  Δy +2px (707→709)
+  PAIR         "Rechtliches"  Δy +2px (764→766)
+  PAIR         "Impressum"  Δy +2px (801→803)
+  PAIR         "Datenschutzerklärung"  Δy +2px (835→837)
+  PAIR         "Widerrufsbelehrung"  Δy +2px (936→938)
+  PAIR         "Vertrag widerrufen"  Δy +2px (974→976)
+  PAIR         "Die BIRKENSTOCK Europe GmbH behält sich "  Δy +2px (1584→1586)
+  PAIR         "1"  Δy +2px (1581→1583)
+  PAIR         "Der Rabattcode gilt bis zum 18. Dezember"  Δy +2px (1652→1654)
+  PAIR         "2"  Δy +2px (1649→1651)
+
+✗ 16 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

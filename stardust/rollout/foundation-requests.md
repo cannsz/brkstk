@@ -1,0 +1,7 @@
+- archetype-de | section styles bleed/group/insp/seo (wrapper padding 0; insp margin-bottom 32px phones; seo margin 32px 0 12px phones, 64px 0 65px at 768+) belong in styles.css; shipped scoped in blocks/hero/hero.css, blocks/cards/cards.css, blocks/seo-text/seo-text.css, blocks/product-rail/product-rail.css (.spot wrapper) | local gate (local code + delivered preview content vs frozen origin): 1440 0.93% Δh-2, 360 1.47% Δh-1 with the overrides in place | de
+- archetype-de | header search open state re-gated on the archetype page (was 51.6% on the empty shell): 1440 viewport open-state 91.42% match, panel band (y0–255 css px) 97.75% — remaining diff is the back-arrow/search glyphs in the panel and the source's newsletter side tab + chat bubble (not delivered, dynamic-features row 6 / third party) | crop-compare on 480x300 thumbs: stardust/.work/rollout/foundation-gate/1440-001-Suche-click-src.png vs stardust/.work/rollout/archetype-de/search/bld-full-thumb.png | de
+
+## C-final decisions (2026-12-15)
+
+- Request 1 (section styles): kept scoped in the four block stylesheets — one template on this site, the rules have no other consumer; moving them changes no pixel and would re-open a gated foundation. No frozen file edited.
+- Request 2 (search open state): accepted residual — the panel band 97.75% gap is the source's newsletter side tab and chat bubble (not delivered: dynamic-features row 6 / third party) plus glyph antialiasing; no foundation change.

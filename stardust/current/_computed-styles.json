@@ -1,0 +1,3605 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-15T09:56:48.805Z",
+    "script": "style-census.mjs",
+    "readArtifacts": [
+      "https://www.birkenstock.com/de"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "userAgent": "browser-default",
+    "synthesizedInputs": [],
+    "failed": []
+  },
+  "pages": {
+    "https://www.birkenstock.com/de": {
+      "360": {
+        "title": "Sandalen, Schuhe & Clogs | BIRKENSTOCK Deutschland",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 4469,
+          "visible": 948
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "WEIHNACHTS-COUNTDOWN",
+            "selector": "#heading-jwi95gkrx",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "32px",
+            "fontWeight": "700",
+            "lineHeight": "36.8px",
+            "letterSpacing": "-0.64px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "NACH KATEGORIE SHOPPEN",
+            "selector": "#heading-44ddnd8i1",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "32px",
+            "fontWeight": "700",
+            "lineHeight": "36.8px",
+            "letterSpacing": "-0.64px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "NUR FÜR DICH AUSGEWÄHLT",
+            "selector": "main > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h2",
+            "fontFamily": "Birkentype, Arial, Helvetica, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "27.6px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Zermatt Premium Shearling",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Ersatzfußbett Lammfell Zermatt / Anderm…",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(4) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(5) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Naples Wrapped",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(6) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Ersatzfußbett Shearling",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(7) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(8) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(9) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(10) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Tokio Shearling",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(11) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(12) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(13) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(14) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Naples Wrapped",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(15) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(16) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(17) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(18) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Zermatt Premium",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(19) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(20) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Naples Wrapped",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(21) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Soft Footbed",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(22) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(23) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(24) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "LAST SEASONS",
+            "selector": "#middle-container > section > div > div:nth-of-type(1) > div > div:nth-of-type(2) > section > h2",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "32px",
+            "fontWeight": "700",
+            "lineHeight": "36.8px",
+            "letterSpacing": "-0.64px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "MUST-HAVES DER SAISON",
+            "selector": "#heading-ad5hg36jg",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "32px",
+            "fontWeight": "700",
+            "lineHeight": "36.8px",
+            "letterSpacing": "-0.64px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "DIE ZEIT DES SCHENKENS IST DA",
+            "selector": "#heading-pjafcobao",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "BÜROLOOKS",
+            "selector": "#heading-dixilwt56",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "KOMFORT, DER BLEIBT",
+            "selector": "#heading-nwrfd2pq4",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "NEUE WINTERKOLLEKTION",
+            "selector": "#heading-hjep9jbdo",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "MEMBER EXCLUSIVES",
+            "selector": "#heading-jtjz8oqdt",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "32px",
+            "fontWeight": "700",
+            "lineHeight": "36.8px",
+            "letterSpacing": "-0.64px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "UNSERE BESTSELLER",
+            "selector": "main > div:nth-of-type(5) > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h2",
+            "fontFamily": "Birkentype, Arial, Helvetica, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "27.6px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Amsterdam Wrapped",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Uppsala Mid",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(4) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(5) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Gizeh",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(6) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Madrid",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(7) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(8) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Gizeh",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(9) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(10) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "INSPIRATION & NEUHEITEN",
+            "selector": "#heading-x3ey3n2hy",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "32px",
+            "fontWeight": "700",
+            "lineHeight": "36.8px",
+            "letterSpacing": "-0.64px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "LAMMFELL",
+            "selector": "#heading-0mzpjsnqw",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "SHOP THE LOOK",
+            "selector": "#heading-vq7iwcflw",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "1774",
+            "selector": "#heading-5d7nd1d43",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "THYME",
+            "selector": "#heading-rso12r5bb",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h1",
+            "text": "BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE K…",
+            "selector": "main > div:nth-of-type(10) > div > div > h1",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "24.48px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Newsletter",
+            "selector": "#footer-signup-title",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "Filiale finden",
+            "selector": "div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > h2",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "Zahlungsmethoden¹",
+            "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(5) > div:nth-of-type(1) > div > div > h2",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "Versand mit",
+            "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(5) > div:nth-of-type(2) > div > div > h2",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Über BIRKENSTOCK Über BIRKENSTOCK",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Wissenswertes Wissenswertes",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Service & Hilfe Service & Hilfe",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(3) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Rechtliches Rechtliches",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(4) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Geschenkgutschein Geschenkgutschein",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(5) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "BIRKENSTOCK folgen auf",
+            "selector": "#footercontent > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "–20 % mit dem Code XMAS20 ²",
+            "selector": "#default-text-jwi95gkrx > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "27.2px",
+            "letterSpacing": "1.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "p",
+            "text": "Bis zu 30 % Rabatt. Nur für Member.",
+            "selector": "section > div > div:nth-of-type(1) > div > div:nth-of-type(2) > section > div > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "27.2px",
+            "letterSpacing": "1.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "p",
+            "text": "Mach dieses Weihnachtsfest unvergesslic…",
+            "selector": "#default-text-pjafcobao > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "21.76px",
+            "letterSpacing": "1.12px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "p",
+            "text": "Für mehr Gelassenheit. Und Halt.",
+            "selector": "#default-text-dixilwt56 > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "21.76px",
+            "letterSpacing": "1.12px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "p",
+            "text": "Anziehen. Zu Hause fühlen.",
+            "selector": "#default-text-nwrfd2pq4 > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "21.76px",
+            "letterSpacing": "1.12px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "p",
+            "text": "Stark im Stil. Stark im Alltag.",
+            "selector": "#default-text-hjep9jbdo > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "21.76px",
+            "letterSpacing": "1.12px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Weiter zum Inhalt",
+            "selector": "#page-body > a:nth-of-type(1)",
+            "count": 2,
+            "backgroundColor": "rgb(235, 237, 246)",
+            "color": "rgb(40, 39, 39)",
+            "borderRadius": "0px",
+            "padding": "12px 48px",
+            "border": "0px none rgb(40, 39, 39)",
+            "borderColor": "rgb(40, 39, 39)",
+            "boxShadow": "rgba(0, 0, 0, 0.3) 0px 3px 5px 0px",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": null
+          },
+          {
+            "text": "FÜR DAMEN",
+            "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+            "count": 11,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "borderRadius": "3px",
+            "padding": "12px 24px",
+            "border": "1px solid rgb(40, 39, 39)",
+            "borderColor": "rgb(40, 39, 39)",
+            "boxShadow": "none",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "textTransform": "none",
+            "letterSpacing": "1.12px",
+            "hover": {
+              "backgroundColor": "rgb(40, 39, 39)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Zur Filial-Suche",
+            "selector": "div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > a",
+            "count": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "borderRadius": "4px",
+            "padding": "0px 24px",
+            "border": "1px solid rgb(40, 39, 39)",
+            "borderColor": "rgb(40, 39, 39)",
+            "boxShadow": "none",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "textTransform": "uppercase",
+            "letterSpacing": "1.12px",
+            "hover": {
+              "backgroundColor": "rgb(40, 39, 39)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "links": [
+          {
+            "text": "Boston Lammfell",
+            "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3 > a",
+            "count": 34,
+            "color": "rgb(40, 39, 39)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(40, 39, 39)",
+              "borderColor": "rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Alle Produkte entdecken",
+            "selector": "div > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a",
+            "count": 6,
+            "color": "rgb(40, 39, 39)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(40, 39, 39)",
+              "borderColor": "rgba(0, 0, 0, 0)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Mehr erfahren",
+            "selector": "#homeSeoShowmorelink",
+            "count": 1,
+            "color": "rgb(40, 39, 39)",
+            "textDecoration": "underline",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(40, 39, 39)",
+              "borderColor": "rgb(40, 39, 39)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "#headercontent",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 60
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "1px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "sticky",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 263,
+              "y": 8,
+              "w": 93,
+              "h": 44
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 0,
+              "y": 122,
+              "w": 360,
+              "h": 7292
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "#footercontent",
+            "rect": {
+              "x": 0,
+              "y": 7426,
+              "w": 360,
+              "h": 2008
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div:nth-of-type(1)",
+            "rect": {
+              "x": 0,
+              "y": 122,
+              "w": 360,
+              "h": 1270
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div:nth-of-type(2)",
+            "rect": {
+              "x": 0,
+              "y": 1432,
+              "w": 360,
+              "h": 487
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px 16px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div:nth-of-type(3)",
+            "rect": {
+              "x": 0,
+              "y": 1959,
+              "w": 360,
+              "h": 3701
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px 16px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div:nth-of-type(5)",
+            "rect": {
+              "x": 0,
+              "y": 5700,
+              "w": 360,
+              "h": 452
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px 16px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "4px",
+            "count": 43,
+            "area": 152061,
+            "sources": [
+              "nav > div:nth-of-type(2) > div:nth-of-type(1)",
+              "#slide-1 > div > p > a",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span"
+            ]
+          },
+          {
+            "value": "3px",
+            "count": 16,
+            "area": 157301,
+            "sources": [
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > a",
+              "div > div > div > div > div > div > div > a"
+            ]
+          },
+          {
+            "value": "50%",
+            "count": 1,
+            "area": 2304,
+            "sources": [
+              "#ebcss-chat-button"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(0, 0, 0, 0.3) 0px 3px 5px 0px",
+            "count": 2,
+            "sources": [
+              "#page-body > a:nth-of-type(1)",
+              "#page-body > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(164, 164, 170) 0px 0px 0px 1px inset",
+            "count": 1,
+            "sources": [
+              "#dwfrm_emailsubscribe_email_d0nxqnigdnui"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0) 0px 0px 0px 3px",
+            "count": 1,
+            "sources": [
+              "#component-slider-block-89 > div > div > div > div:nth-of-type(1)"
+            ]
+          }
+        ],
+        "gradients": [
+          {
+            "value": "linear-gradient(rgb(40, 39, 39), rgb(40, 39, 39))",
+            "count": 5,
+            "area": 20621,
+            "sources": [
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a > div",
+              "div > div > div > div > div > div > a > div",
+              "div > div > div > div > div > div > a > div"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 32,
+            "area": 3473257,
+            "sources": [
+              "",
+              "#ebcss-chat-button",
+              "#headercontent"
+            ]
+          },
+          {
+            "value": "rgb(243, 243, 246)",
+            "count": 3,
+            "area": 722869,
+            "sources": [
+              "#footercontent > div > div:nth-of-type(1)",
+              "#footercontent > div > div:nth-of-type(2)",
+              "#footercontent > div > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(235, 237, 246)",
+            "count": 2,
+            "area": 29280,
+            "sources": [
+              "#page-body > a:nth-of-type(1)",
+              "#page-body > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(40, 39, 39)",
+            "count": 1,
+            "area": 22343,
+            "sources": [
+              "#page-body > div:nth-of-type(5)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(40, 39, 39)",
+            "count": 200,
+            "sources": [
+              "#page-body > a:nth-of-type(1) > span",
+              "#page-body > a:nth-of-type(2) > span",
+              "#over-headline-jwi95gkrx"
+            ]
+          },
+          {
+            "value": "rgb(0, 20, 137)",
+            "count": 29,
+            "sources": [
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(1)",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(96, 96, 106)",
+            "count": 21,
+            "sources": [
+              "div > div > div:nth-of-type(2) > div:nth-of-type(16) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+              "div > div > div:nth-of-type(2) > div:nth-of-type(22) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+              "div > div > div:nth-of-type(2) > div:nth-of-type(23) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(208, 29, 27)",
+            "count": 1,
+            "sources": [
+              "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > label > span"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 1,
+            "sources": [
+              "#slide-1 > div > p > a"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(208, 208, 208)",
+            "count": 23,
+            "sources": [
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(1)",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(40, 39, 39)",
+            "count": 13,
+            "sources": [
+              "#ebcss-chat-button",
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > a"
+            ]
+          },
+          {
+            "value": "rgb(210, 209, 212)",
+            "count": 10,
+            "sources": [
+              "#headercontent",
+              "#footercontent > div > div:nth-of-type(1) > div > div > div:nth-of-type(3)",
+              "#footercontent > div > div:nth-of-type(1) > div > div > div:nth-of-type(5)"
+            ]
+          },
+          {
+            "value": "rgb(0, 20, 137)",
+            "count": 6,
+            "sources": [
+              "div > div > div:nth-of-type(2) > div:nth-of-type(16) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+              "div > div > div:nth-of-type(2) > div:nth-of-type(22) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+              "div > div > div:nth-of-type(2) > div:nth-of-type(23) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)"
+            ]
+          },
+          {
+            "value": "rgb(164, 164, 170)",
+            "count": 1,
+            "sources": [
+              "#footercontent > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > button > span"
+            ]
+          }
+        ],
+        "customProps": {
+          "--font-heading-condensed": {
+            "declared": "'Birkentype', Arial, Helvetica, sans-serif",
+            "computed": "'Birkentype', Arial, Helvetica, sans-serif"
+          },
+          "--font-heading": {
+            "declared": "'Birkentype', Arial, Helvetica, sans-serif",
+            "computed": "'Birkentype', Arial, Helvetica, sans-serif"
+          },
+          "--font-body": {
+            "declared": "'Geist', Arial, Helvetica, sans-serif",
+            "computed": "'Geist', Arial, Helvetica, sans-serif"
+          },
+          "--page_visibility": {
+            "declared": "visible",
+            "computed": "visible"
+          },
+          "--header-height": {
+            "declared": "60px",
+            "computed": "60px"
+          }
+        },
+        "fonts": [
+          {
+            "family": "Birkentype",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Geist",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Geist",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Geist",
+            "weight": "600",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Geist Mono",
+            "weight": "300",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Marianne",
+            "weight": "100",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Marianne",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Marianne",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Marianne",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextW10-Bold",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextW10-Medium",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextW10-Regular",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "100",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "300",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "500",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "700",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "900",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "100",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "300",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "900",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextCYR-Regular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextCYR-Medium",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextCYR-Bold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [
+          {
+            "tag": "svg",
+            "selector": "#headercontent > div:nth-of-type(5) > div:nth-of-type(2) > a > div > svg",
+            "src": null,
+            "inlineSvg": true,
+            "hasText": false,
+            "viewBox": "0 0 160 26",
+            "ariaLabel": "Birkenstock Homepage",
+            "class": "",
+            "id": null,
+            "href": "/de",
+            "inHomeLink": true,
+            "rect": {
+              "x": 110,
+              "y": 18,
+              "w": 140,
+              "h": 23
+            }
+          }
+        ],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://www.birkenstock.com/de"
+      },
+      "1440": {
+        "title": "Sandalen, Schuhe & Clogs | BIRKENSTOCK Deutschland",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 4471,
+          "visible": 1029
+        },
+        "occluders": [
+          {
+            "tag": "div",
+            "id": null,
+            "class": "b-drawer b-newsletter_flyin_auto-popup m-right m-initialized m-opened",
+            "coverage": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0.1)"
+          }
+        ],
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "WEIHNACHTS-COUNTDOWN",
+            "selector": "#top-container > section > div > div:nth-of-type(1) > div > div:nth-of-type(2) > section > h2",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "46px",
+            "letterSpacing": "-0.8px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h2",
+            "text": "NACH KATEGORIE SHOPPEN",
+            "selector": "#heading-st33y9w0h",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "46px",
+            "letterSpacing": "-0.8px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "NUR FÜR DICH AUSGEWÄHLT",
+            "selector": "main > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h2",
+            "fontFamily": "Birkentype, Arial, Helvetica, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "46px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Zermatt Premium Shearling",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Ersatzfußbett Lammfell Zermatt / Anderm…",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(4) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(5) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Naples Wrapped",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(6) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Ersatzfußbett Shearling",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(7) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(8) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(9) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(10) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Tokio Shearling",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(11) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(12) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(13) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(14) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Naples Wrapped",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(15) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(16) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(17) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(18) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Zermatt Premium",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(19) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(20) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Naples Wrapped",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(21) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Soft Footbed",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(22) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(23) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(24) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "LAST SEASONS",
+            "selector": "#heading-61at9erhp",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "46px",
+            "letterSpacing": "-0.8px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h2",
+            "text": "MUST-HAVES DER SAISON",
+            "selector": "#heading-fsjna4o76",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "46px",
+            "letterSpacing": "-0.8px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "DIE ZEIT DES SCHENKENS IST DA",
+            "selector": "#heading-atvb3mz1n",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "BÜROLOOKS",
+            "selector": "#heading-reldjrzl3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "KOMFORT, DER BLEIBT",
+            "selector": "#heading-cwiyck8io",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "NEUE WINTERKOLLEKTION",
+            "selector": "#heading-ief8zaegx",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "MEMBER EXCLUSIVES",
+            "selector": "#heading-34zd31amy",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "46px",
+            "letterSpacing": "-0.8px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "UNSERE BESTSELLER",
+            "selector": "main > div:nth-of-type(5) > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h2",
+            "fontFamily": "Birkentype, Arial, Helvetica, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "46px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Lammfell",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Amsterdam Wrapped",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Uppsala Mid",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(4) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston Weichbettung",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(5) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Gizeh",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(6) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Madrid",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(7) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Arizona",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(8) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Gizeh",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(9) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Boston",
+            "selector": "div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > div:nth-of-type(10) > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "18.4px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "INSPIRATION & NEUHEITEN",
+            "selector": "#heading-am34hlov2",
+            "fontFamily": "Birkentype, Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "46px",
+            "letterSpacing": "-0.8px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "LAMMFELL",
+            "selector": "div > div:nth-of-type(1) > div > div > div > div > section > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "SHOP THE LOOK",
+            "selector": "#heading-s43zcnr6v",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "1774",
+            "selector": "#heading-qxw1y0j60",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "THYME",
+            "selector": "#heading-v9rcht2yt",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "20.4px",
+            "letterSpacing": "-0.4px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h1",
+            "text": "BIRKENSTOCK - HOCHWERTIGE SCHUHE, DIE K…",
+            "selector": "main > div:nth-of-type(10) > div > div > h1",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "24.48px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Newsletter",
+            "selector": "#footer-signup-title",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "Filiale finden",
+            "selector": "div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > h2",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "Zahlungsmethoden¹",
+            "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(5) > div:nth-of-type(1) > div > div > h2",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h2",
+            "text": "Versand mit",
+            "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(5) > div:nth-of-type(2) > div > div > h2",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Über BIRKENSTOCK Über BIRKENSTOCK",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Wissenswertes Wissenswertes",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Service & Hilfe Service & Hilfe",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(3) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Rechtliches Rechtliches",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(4) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "Geschenkgutschein Geschenkgutschein",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(5) > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "21.76px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "h3",
+            "text": "BIRKENSTOCK folgen auf",
+            "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > h3",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "19.04px",
+            "letterSpacing": "0.98px",
+            "textTransform": "uppercase",
+            "color": "rgb(40, 39, 39)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "–20 % mit dem Code XMAS20 ²",
+            "selector": "section > div > div:nth-of-type(1) > div > div:nth-of-type(2) > section > div > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "27.2px",
+            "letterSpacing": "1.4px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "p",
+            "text": "Bis zu 30 % Rabatt. Nur für Member.",
+            "selector": "#default-text-61at9erhp > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "27.2px",
+            "letterSpacing": "1.4px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "p",
+            "text": "Mach dieses Weihnachtsfest unvergesslic…",
+            "selector": "#default-text-atvb3mz1n > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "21.76px",
+            "letterSpacing": "1.12px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "p",
+            "text": "Für mehr Gelassenheit. Und Halt.",
+            "selector": "#default-text-reldjrzl3 > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "21.76px",
+            "letterSpacing": "1.12px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "p",
+            "text": "Anziehen. Zu Hause fühlen.",
+            "selector": "#default-text-cwiyck8io > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "21.76px",
+            "letterSpacing": "1.12px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          },
+          {
+            "tag": "p",
+            "text": "Stark im Stil. Stark im Alltag.",
+            "selector": "#default-text-ief8zaegx > p",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "21.76px",
+            "letterSpacing": "1.12px",
+            "textTransform": "none",
+            "color": "rgb(40, 39, 39)"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Weiter zum Inhalt",
+            "selector": "#page-body > a:nth-of-type(1)",
+            "count": 2,
+            "backgroundColor": "rgb(235, 237, 246)",
+            "color": "rgb(40, 39, 39)",
+            "borderRadius": "0px",
+            "padding": "12px 48px",
+            "border": "0px none rgb(40, 39, 39)",
+            "borderColor": "rgb(40, 39, 39)",
+            "boxShadow": "rgba(0, 0, 0, 0.3) 0px 3px 5px 0px",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": null
+          },
+          {
+            "text": "FÜR DAMEN",
+            "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+            "count": 3,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderRadius": "3px",
+            "padding": "12px 24px",
+            "border": "1px solid rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "boxShadow": "none",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "textTransform": "none",
+            "letterSpacing": "1.12px",
+            "hover": null
+          },
+          {
+            "text": "DAMEN",
+            "selector": "div > div > div > div > div > div > div > a",
+            "count": 8,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "borderRadius": "3px",
+            "padding": "12px 24px",
+            "border": "1px solid rgb(40, 39, 39)",
+            "borderColor": "rgb(40, 39, 39)",
+            "boxShadow": "none",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "textTransform": "none",
+            "letterSpacing": "1.12px",
+            "hover": null
+          },
+          {
+            "text": "Zur Filial-Suche",
+            "selector": "div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > a",
+            "count": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "borderRadius": "4px",
+            "padding": "0px 24px",
+            "border": "1px solid rgb(40, 39, 39)",
+            "borderColor": "rgb(40, 39, 39)",
+            "boxShadow": "none",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "textTransform": "uppercase",
+            "letterSpacing": "1.12px",
+            "hover": null
+          }
+        ],
+        "links": [
+          {
+            "text": "Boston Lammfell",
+            "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3 > a",
+            "count": 34,
+            "color": "rgb(40, 39, 39)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": null
+          },
+          {
+            "text": "Alle Produkte entdecken",
+            "selector": "div > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a",
+            "count": 7,
+            "color": "rgb(40, 39, 39)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": null
+          },
+          {
+            "text": "Mehr erfahren",
+            "selector": "#homeSeoShowmorelink",
+            "count": 1,
+            "color": "rgb(40, 39, 39)",
+            "textDecoration": "underline",
+            "fontWeight": "400",
+            "hover": null
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "#headercontent",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 122
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "1px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "sticky",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 1131,
+              "y": 20,
+              "w": 269,
+              "h": 35
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 0,
+              "y": 61,
+              "w": 1440,
+              "h": 59
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px 40px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 0,
+              "y": 162,
+              "w": 1425,
+              "h": 6181
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "#footercontent",
+            "rect": {
+              "x": 0,
+              "y": 6407,
+              "w": 1440,
+              "h": 862
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px 15px 0px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div:nth-of-type(1)",
+            "rect": {
+              "x": 0,
+              "y": 162,
+              "w": 1425,
+              "h": 1175
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div:nth-of-type(2)",
+            "rect": {
+              "x": 0,
+              "y": 1401,
+              "w": 1425,
+              "h": 522
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px 40px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div:nth-of-type(3)",
+            "rect": {
+              "x": 0,
+              "y": 1987,
+              "w": 1425,
+              "h": 2912
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px 40px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div:nth-of-type(5)",
+            "rect": {
+              "x": 0,
+              "y": 4963,
+              "w": 1425,
+              "h": 504
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(40, 39, 39)",
+            "padding": "0px 40px",
+            "maxWidth": "1920px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "Geist, Arial, Helvetica, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "4px",
+            "count": 61,
+            "area": 215523,
+            "sources": [
+              "#slide-1 > div > p > a",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "3px",
+            "count": 16,
+            "area": 111310,
+            "sources": [
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > a",
+              "div > div > div > div > div > div > div > a"
+            ]
+          },
+          {
+            "value": "8px 0px 0px 8px",
+            "count": 1,
+            "area": 11038,
+            "sources": [
+              "main > div:nth-of-type(12) > div:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "50%",
+            "count": 1,
+            "area": 2304,
+            "sources": [
+              "#ebcss-chat-button"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(0, 0, 0, 0) 0px 0px 0px 3px",
+            "count": 2,
+            "sources": [
+              "#component-slider-block-89 > div > div > div > div:nth-of-type(1)",
+              "#component-slider-block-89 > div > div > div > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.3) 0px 3px 5px 0px",
+            "count": 2,
+            "sources": [
+              "#page-body > a:nth-of-type(1)",
+              "#page-body > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(164, 164, 170) 0px 0px 0px 1px inset",
+            "count": 1,
+            "sources": [
+              "#dwfrm_emailsubscribe_email_d0ndadqizbff"
+            ]
+          }
+        ],
+        "gradients": [
+          {
+            "value": "linear-gradient(rgb(40, 39, 39), rgb(40, 39, 39))",
+            "count": 5,
+            "area": 17497,
+            "sources": [
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a > div",
+              "div > div > div > div > div > div > a > div",
+              "div > div > div > div > div > div > a > div"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 34,
+            "area": 10794252,
+            "sources": [
+              "",
+              "#ebcss-chat-button",
+              "#headercontent"
+            ]
+          },
+          {
+            "value": "rgb(243, 243, 246)",
+            "count": 3,
+            "area": 1228706,
+            "sources": [
+              "#footercontent > div > div:nth-of-type(1)",
+              "#footercontent > div > div:nth-of-type(2)",
+              "#footercontent > div > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(235, 237, 246)",
+            "count": 2,
+            "area": 29280,
+            "sources": [
+              "#page-body > a:nth-of-type(1)",
+              "#page-body > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(40, 39, 39)",
+            "count": 1,
+            "area": 57600,
+            "sources": [
+              "#page-body > div:nth-of-type(5)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(40, 39, 39)",
+            "count": 206,
+            "sources": [
+              "#page-body > a:nth-of-type(1) > span",
+              "#page-body > a:nth-of-type(2) > span",
+              "#main-menu > li:nth-of-type(2) > a"
+            ]
+          },
+          {
+            "value": "rgb(96, 96, 106)",
+            "count": 40,
+            "sources": [
+              "div > div > div:nth-of-type(2) > div:nth-of-type(16) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+              "div > div > div:nth-of-type(2) > div:nth-of-type(22) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+              "div > div > div:nth-of-type(2) > div:nth-of-type(23) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(0, 20, 137)",
+            "count": 30,
+            "sources": [
+              "#main-menu > li:nth-of-type(1) > a",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 9,
+            "sources": [
+              "#slide-1 > div > p > a",
+              "#top-container > section > div > div:nth-of-type(1) > div > div:nth-of-type(2) > section > span",
+              "#top-container > section > div > div:nth-of-type(1) > div > div:nth-of-type(2) > section > h2"
+            ]
+          },
+          {
+            "value": "rgb(208, 29, 27)",
+            "count": 1,
+            "sources": [
+              "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > label > span"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.54)",
+            "count": 1,
+            "sources": [
+              "#headercontent > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > button > span:nth-of-type(1)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(208, 208, 208)",
+            "count": 23,
+            "sources": [
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(1)",
+              "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(40, 39, 39)",
+            "count": 10,
+            "sources": [
+              "#ebcss-chat-button",
+              "div > div > div > div > div > div > div > a",
+              "div > div > div > div > div > div > div > a"
+            ]
+          },
+          {
+            "value": "rgb(0, 20, 137)",
+            "count": 6,
+            "sources": [
+              "div > div > div:nth-of-type(2) > div:nth-of-type(16) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+              "div > div > div:nth-of-type(2) > div:nth-of-type(22) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+              "div > div > div:nth-of-type(2) > div:nth-of-type(23) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 3,
+            "sources": [
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > a",
+              "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div > a"
+            ]
+          },
+          {
+            "value": "rgb(164, 164, 170)",
+            "count": 2,
+            "sources": [
+              "#headercontent > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > button",
+              "#footercontent > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > button > span"
+            ]
+          },
+          {
+            "value": "rgb(210, 209, 212)",
+            "count": 2,
+            "sources": [
+              "#headercontent",
+              "#footercontent > div > div:nth-of-type(2) > div"
+            ]
+          }
+        ],
+        "customProps": {
+          "--font-heading-condensed": {
+            "declared": "'Birkentype', Arial, Helvetica, sans-serif",
+            "computed": "'Birkentype', Arial, Helvetica, sans-serif"
+          },
+          "--font-heading": {
+            "declared": "'Birkentype', Arial, Helvetica, sans-serif",
+            "computed": "'Birkentype', Arial, Helvetica, sans-serif"
+          },
+          "--font-body": {
+            "declared": "'Geist', Arial, Helvetica, sans-serif",
+            "computed": "'Geist', Arial, Helvetica, sans-serif"
+          },
+          "--page_visibility": {
+            "declared": "visible",
+            "computed": "visible"
+          },
+          "--header-height": {
+            "declared": "122px",
+            "computed": "122px"
+          }
+        },
+        "fonts": [
+          {
+            "family": "Birkentype",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Geist",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Geist",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Geist",
+            "weight": "600",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Geist Mono",
+            "weight": "300",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Marianne",
+            "weight": "100",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Marianne",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Marianne",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Marianne",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextW10-Bold",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextW10-Medium",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextW10-Regular",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "100",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "300",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "500",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "700",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "900",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "100",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "300",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Roboto",
+            "weight": "900",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextCYR-Regular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextCYR-Medium",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "DINNextCYR-Bold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [
+          {
+            "tag": "svg",
+            "selector": "#headercontent > div:nth-of-type(5) > div:nth-of-type(2) > a > div > svg",
+            "src": null,
+            "inlineSvg": true,
+            "hasText": false,
+            "viewBox": "0 0 160 26",
+            "ariaLabel": "Birkenstock Homepage",
+            "class": "",
+            "id": null,
+            "href": "/de",
+            "inHomeLink": true,
+            "rect": {
+              "x": 640,
+              "y": 28,
+              "w": 160,
+              "h": 26
+            }
+          }
+        ],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://www.birkenstock.com/de"
+      }
+    }
+  },
+  "aggregate": {
+    "counts": {
+      "pages": 1,
+      "widths": [
+        360,
+        1440
+      ],
+      "measurements": 2
+    },
+    "colors": [
+      {
+        "hex": "#282727",
+        "values": [
+          "rgb(40, 39, 39)"
+        ],
+        "weight": 680,
+        "bgArea": 79943,
+        "by": {
+          "text": 406,
+          "link": 83,
+          "border": 23,
+          "button-border": 21,
+          "button-text": 25,
+          "background": 2,
+          "heading": 120
+        },
+        "roles": [
+          "surface",
+          "text",
+          "heading"
+        ],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#page-body > a:nth-of-type(1) > span",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3 > a",
+            "prop": "link"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#ebcss-chat-button",
+            "prop": "border"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+            "prop": "button-border"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+            "prop": "button-text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "values": [
+          "rgb(255, 255, 255)",
+          "rgb(243, 243, 246)"
+        ],
+        "weight": 93,
+        "bgArea": 16219084,
+        "by": {
+          "background": 72,
+          "text": 10,
+          "border": 3,
+          "button-border": 3,
+          "button-text": 3,
+          "heading": 2
+        },
+        "roles": [
+          "background"
+        ],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": null,
+            "prop": "background"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#slide-1 > div > p > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#footercontent > div > div:nth-of-type(1)",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+            "prop": "border"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+            "prop": "button-border"
+          }
+        ]
+      },
+      {
+        "hex": "#d0d0d0",
+        "values": [
+          "rgb(208, 208, 208)",
+          "rgb(210, 209, 212)"
+        ],
+        "weight": 58,
+        "by": {
+          "border": 58
+        },
+        "roles": [
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span",
+            "prop": "border"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#headercontent",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#ebedf6",
+        "values": [
+          "rgb(235, 237, 246)"
+        ],
+        "weight": 8,
+        "bgArea": 58560,
+        "by": {
+          "background": 4,
+          "button-background": 4
+        },
+        "roles": [
+          "primary"
+        ],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#page-body > a:nth-of-type(1)",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#page-body > a:nth-of-type(1)",
+            "prop": "button-background"
+          }
+        ]
+      },
+      {
+        "hex": "#001489",
+        "values": [
+          "rgb(0, 20, 137)"
+        ],
+        "weight": 71,
+        "by": {
+          "text": 59,
+          "border": 12
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#main-menu > li:nth-of-type(1) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(16) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(5)",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#60606a",
+        "values": [
+          "rgb(96, 96, 106)"
+        ],
+        "weight": 61,
+        "by": {
+          "text": 61
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(16) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#a4a4aa",
+        "values": [
+          "rgb(164, 164, 170)"
+        ],
+        "weight": 3,
+        "by": {
+          "border": 3
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#headercontent > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > button",
+            "prop": "border"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#footercontent > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > button > span",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#d01d1b",
+        "values": [
+          "rgb(208, 29, 27)"
+        ],
+        "weight": 2,
+        "by": {
+          "text": 2
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > label > span",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#0000008a",
+        "values": [
+          "rgba(0, 0, 0, 0.54)"
+        ],
+        "weight": 1,
+        "by": {
+          "text": 1
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "#headercontent > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > button > span:nth-of-type(1)",
+            "prop": "text"
+          }
+        ]
+      }
+    ],
+    "type": {
+      "families": [
+        {
+          "family": "Geist",
+          "count": 146,
+          "headings": 106,
+          "text": 12,
+          "buttons": 28
+        },
+        {
+          "family": "Birkentype",
+          "count": 16,
+          "headings": 16,
+          "text": 0,
+          "buttons": 0
+        }
+      ],
+      "headingFamily": "Geist",
+      "bodyFamily": "Geist",
+      "sizes": [
+        {
+          "px": 40,
+          "count": 8,
+          "headings": 8,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 32,
+          "count": 6,
+          "headings": 6,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 24,
+          "count": 2,
+          "headings": 2,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 20,
+          "count": 20,
+          "headings": 16,
+          "text": 4,
+          "buttons": 0
+        },
+        {
+          "px": 18,
+          "count": 2,
+          "headings": 2,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 16,
+          "count": 114,
+          "headings": 78,
+          "text": 8,
+          "buttons": 28
+        },
+        {
+          "px": 14,
+          "count": 10,
+          "headings": 10,
+          "text": 0,
+          "buttons": 0
+        }
+      ],
+      "weights": [
+        {
+          "weight": "600",
+          "count": 85,
+          "headings": 83,
+          "text": 0,
+          "buttons": 2
+        },
+        {
+          "weight": "700",
+          "count": 61,
+          "headings": 39,
+          "text": 0,
+          "buttons": 22
+        },
+        {
+          "weight": "400",
+          "count": 16,
+          "headings": 0,
+          "text": 12,
+          "buttons": 4
+        }
+      ],
+      "levels": {
+        "h1": {
+          "fontSize": 18,
+          "fontWeight": "700",
+          "count": 2,
+          "score": 44.55
+        },
+        "h2": {
+          "fontSize": 40,
+          "fontWeight": "700",
+          "count": 8,
+          "score": 197.99
+        },
+        "h3": {
+          "fontSize": 16,
+          "fontWeight": "600",
+          "count": 73,
+          "score": 205.06
+        }
+      }
+    },
+    "motifs": {
+      "radius": {
+        "mode": "4px",
+        "areaMode": "4px",
+        "pill": "50%",
+        "values": [
+          {
+            "value": "4px",
+            "count": 104,
+            "area": 367584,
+            "sources": [
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "nav > div:nth-of-type(2) > div:nth-of-type(1)"
+              },
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "#slide-1 > div > p > a"
+              },
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(4) > span"
+              },
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > span:nth-of-type(1)"
+              }
+            ]
+          },
+          {
+            "value": "3px",
+            "count": 32,
+            "area": 268611,
+            "sources": [
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a"
+              },
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > a"
+              },
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "div > div > div > div > div > div > div > a"
+              }
+            ]
+          },
+          {
+            "value": "50%",
+            "count": 2,
+            "area": 4608,
+            "sources": [
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "#ebcss-chat-button"
+              }
+            ]
+          },
+          {
+            "value": "8px 0px 0px 8px",
+            "count": 1,
+            "area": 11038,
+            "sources": [
+              {
+                "url": "https://www.birkenstock.com/de",
+                "selector": "main > div:nth-of-type(12) > div:nth-of-type(1)"
+              }
+            ]
+          }
+        ]
+      },
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0.3) 0px 3px 5px 0px",
+          "count": 4,
+          "sources": [
+            {
+              "url": "https://www.birkenstock.com/de",
+              "selector": "#page-body > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.birkenstock.com/de",
+              "selector": "#page-body > a:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 3px",
+          "count": 3,
+          "sources": [
+            {
+              "url": "https://www.birkenstock.com/de",
+              "selector": "#component-slider-block-89 > div > div > div > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.birkenstock.com/de",
+              "selector": "#component-slider-block-89 > div > div > div > div:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "rgb(164, 164, 170) 0px 0px 0px 1px inset",
+          "count": 2,
+          "sources": [
+            {
+              "url": "https://www.birkenstock.com/de",
+              "selector": "#dwfrm_emailsubscribe_email_d0nxqnigdnui"
+            },
+            {
+              "url": "https://www.birkenstock.com/de",
+              "selector": "#dwfrm_emailsubscribe_email_d0ndadqizbff"
+            }
+          ]
+        }
+      ],
+      "gradients": [
+        {
+          "value": "linear-gradient(rgb(40, 39, 39), rgb(40, 39, 39))",
+          "count": 10,
+          "area": 38118,
+          "sources": [
+            {
+              "url": "https://www.birkenstock.com/de",
+              "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a > div"
+            },
+            {
+              "url": "https://www.birkenstock.com/de",
+              "selector": "div > div > div > div > div > div > a > div"
+            }
+          ]
+        }
+      ]
+    },
+    "hover": [
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(40, 39, 39)"
+        },
+        "to": {
+          "backgroundColor": "rgb(40, 39, 39)",
+          "color": "rgb(255, 255, 255)"
+        },
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a"
+          },
+          {
+            "url": "https://www.birkenstock.com/de",
+            "selector": "div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > a"
+          }
+        ]
+      }
+    ],
+    "logo": {
+      "source": "inline-svg",
+      "url": "https://www.birkenstock.com/de",
+      "width": 360,
+      "selector": "#headercontent > div:nth-of-type(5) > div:nth-of-type(2) > a > div > svg",
+      "rect": {
+        "x": 110,
+        "y": 18,
+        "w": 140,
+        "h": 23
+      },
+      "ariaLabel": "Birkenstock Homepage",
+      "inHomeLink": true
+    },
+    "iconFont": null
+  }
+}

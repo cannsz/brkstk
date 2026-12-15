@@ -1,0 +1,1396 @@
+{
+ "url": "http://localhost:8791/de-proposed.html",
+ "at": "2026-12-15T10:43:08.441Z",
+ "width": 360,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 9434,
+ "pageW": 360,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 15,
+  "offPage": 276,
+  "textNodes": 285,
+  "controls": 173,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 226,
+   "path": "section.rail > div.rail__track > div.tile > a.tile__image",
+   "text": "zermatt premium shearling veloursleder - main image",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 305,
+    "t": 1511,
+    "r": 586,
+    "b": 1792,
+    "w": 281,
+    "h": 281
+   },
+   "clip": {
+    "l": 16,
+    "t": 1511,
+    "r": 360,
+    "b": 1919,
+    "w": 344,
+    "h": 408
+   }
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 218,
+   "path": "div.rail__track > div.tile > h3.tile__title > a",
+   "text": "zermatt premium shearling",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 1804,
+    "r": 578,
+    "b": 1823,
+    "w": 265,
+    "h": 18
+   },
+   "clip": {
+    "l": 16,
+    "t": 1511,
+    "r": 360,
+    "b": 1919,
+    "w": 344,
+    "h": 408
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 160,
+   "path": "div.rail__track > div.tile > h3.tile__title > a",
+   "text": "zermatt premium shearling",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 1802,
+    "r": 520,
+    "b": 1823,
+    "w": 208,
+    "h": 21
+   },
+   "clip": {
+    "l": 16,
+    "t": 1511,
+    "r": 360,
+    "b": 1919,
+    "w": 344,
+    "h": 408
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 44,
+   "path": "div.rail__track > div.tile > div.tile__aux > p",
+   "text": "veloursleder",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 1831,
+    "r": 404,
+    "b": 1849,
+    "w": 91,
+    "h": 18
+   },
+   "clip": {
+    "l": 16,
+    "t": 1511,
+    "r": 360,
+    "b": 1919,
+    "w": 344,
+    "h": 408
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 50,
+   "path": "div.rail__track > div.tile > div.tile__aux > p",
+   "text": "lavender sky",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 1850,
+    "r": 410,
+    "b": 1868,
+    "w": 97,
+    "h": 18
+   },
+   "clip": {
+    "l": 16,
+    "t": 1511,
+    "r": 360,
+    "b": 1919,
+    "w": 344,
+    "h": 408
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 21,
+   "path": "div.rail__track > div.tile > div.tile__price > span.price__now",
+   "text": "180,00 €",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 1877,
+    "r": 381,
+    "b": 1895,
+    "w": 68,
+    "h": 18
+   },
+   "clip": {
+    "l": 16,
+    "t": 1511,
+    "r": 360,
+    "b": 1919,
+    "w": 344,
+    "h": 408
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 72,
+   "path": "div.rail__track > div.tile > div.tile__badges > span.badge",
+   "text": "member exclusive",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 320,
+    "t": 1523,
+    "r": 432,
+    "b": 1539,
+    "w": 112,
+    "h": 16
+   },
+   "clip": {
+    "l": 16,
+    "t": 1511,
+    "r": 360,
+    "b": 1919,
+    "w": 344,
+    "h": 408
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 108,
+   "path": "div.spot__track > div.spot__list > div.spot__slide > a.pcard",
+   "text": "birmingham mocnaturleder geöltroast350,00 €",
+   "clipper": "div.spot__track",
+   "rect": {
+    "l": 246,
+    "t": 5330,
+    "r": 468,
+    "b": 5658,
+    "w": 222,
+    "h": 328
+   },
+   "clip": {
+    "l": 16,
+    "t": 5330,
+    "r": 360,
+    "b": 5658,
+    "w": 344,
+    "h": 328
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 15,
+   "path": "div.spot__slide > a.pcard > div.pcard__details > div.pcard__headline",
+   "text": "birmingham moc",
+   "clipper": "div.spot__track",
+   "rect": {
+    "l": 246,
+    "t": 5563,
+    "r": 375,
+    "b": 5584,
+    "w": 129,
+    "h": 21
+   },
+   "clip": {
+    "l": 16,
+    "t": 5330,
+    "r": 360,
+    "b": 5658,
+    "w": 344,
+    "h": 328
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 6,
+   "path": "div.spot__slide > a.pcard > div.pcard__details > div.pcard__sub",
+   "text": "naturleder geölt",
+   "clipper": "div.spot__track",
+   "rect": {
+    "l": 246,
+    "t": 5593,
+    "r": 366,
+    "b": 5611,
+    "w": 120,
+    "h": 18
+   },
+   "clip": {
+    "l": 16,
+    "t": 5330,
+    "r": 360,
+    "b": 5658,
+    "w": 344,
+    "h": 328
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 226,
+   "path": "section.rail > div.rail__track > div.tile > a.tile__image",
+   "text": "boston lammfell veloursleder - main image",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 305,
+    "t": 5760,
+    "r": 586,
+    "b": 6041,
+    "w": 281,
+    "h": 281
+   },
+   "clip": {
+    "l": 16,
+    "t": 5760,
+    "r": 360,
+    "b": 6152,
+    "w": 344,
+    "h": 392
+   }
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 218,
+   "path": "div.rail__track > div.tile > h3.tile__title > a",
+   "text": "boston lammfell",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 6053,
+    "r": 578,
+    "b": 6071,
+    "w": 265,
+    "h": 18
+   },
+   "clip": {
+    "l": 16,
+    "t": 5760,
+    "r": 360,
+    "b": 6152,
+    "w": 344,
+    "h": 392
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 83,
+   "path": "div.rail__track > div.tile > h3.tile__title > a",
+   "text": "boston lammfell",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 6051,
+    "r": 443,
+    "b": 6072,
+    "w": 130,
+    "h": 21
+   },
+   "clip": {
+    "l": 16,
+    "t": 5760,
+    "r": 360,
+    "b": 6152,
+    "w": 344,
+    "h": 392
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 44,
+   "path": "div.rail__track > div.tile > div.tile__aux > p",
+   "text": "veloursleder",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 6079,
+    "r": 404,
+    "b": 6097,
+    "w": 91,
+    "h": 18
+   },
+   "clip": {
+    "l": 16,
+    "t": 5760,
+    "r": 360,
+    "b": 6152,
+    "w": 344,
+    "h": 392
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 21,
+   "path": "div.rail__track > div.tile > div.tile__price > span.price__now",
+   "text": "195,00 €",
+   "clipper": "div.rail__track",
+   "rect": {
+    "l": 313,
+    "t": 6125,
+    "r": 381,
+    "b": 6143,
+    "w": 68,
+    "h": 18
+   },
+   "clip": {
+    "l": 16,
+    "t": 5760,
+    "r": 360,
+    "b": 6152,
+    "w": 344,
+    "h": 392
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 26,
+   "y": 72,
+   "w": 211,
+   "h": 18
+  },
+  {
+   "x": 26,
+   "y": 91,
+   "w": 41,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 498,
+   "w": 184,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 526,
+   "w": 304,
+   "h": 43
+  },
+  {
+   "x": 16,
+   "y": 591,
+   "w": 322,
+   "h": 26
+  },
+  {
+   "x": 128,
+   "y": 653,
+   "w": 103,
+   "h": 21
+  },
+  {
+   "x": 124,
+   "y": 707,
+   "w": 112,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 808,
+   "w": 309,
+   "h": 43
+  },
+  {
+   "x": 56,
+   "y": 1075,
+   "w": 63,
+   "h": 21
+  },
+  {
+   "x": 236,
+   "y": 1075,
+   "w": 71,
+   "h": 21
+  },
+  {
+   "x": 41,
+   "y": 1343,
+   "w": 94,
+   "h": 21
+  },
+  {
+   "x": 235,
+   "y": 1343,
+   "w": 73,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 1429,
+   "w": 128,
+   "h": 32
+  },
+  {
+   "x": 16,
+   "y": 1457,
+   "w": 115,
+   "h": 32
+  },
+  {
+   "x": 24,
+   "y": 1802,
+   "w": 130,
+   "h": 21
+  },
+  {
+   "x": 24,
+   "y": 1831,
+   "w": 91,
+   "h": 18
+  },
+  {
+   "x": 24,
+   "y": 1850,
+   "w": 64,
+   "h": 18
+  },
+  {
+   "x": 24,
+   "y": 1877,
+   "w": 68,
+   "h": 18
+  },
+  {
+   "x": 31,
+   "y": 1523,
+   "w": 25,
+   "h": 16
+  },
+  {
+   "x": 313,
+   "y": 1802,
+   "w": 208,
+   "h": 21
+  },
+  {
+   "x": 313,
+   "y": 1831,
+   "w": 91,
+   "h": 18
+  },
+  {
+   "x": 313,
+   "y": 1850,
+   "w": 97,
+   "h": 18
+  },
+  {
+   "x": 313,
+   "y": 1877,
+   "w": 68,
+   "h": 18
+  },
+  {
+   "x": 320,
+   "y": 1523,
+   "w": 112,
+   "h": 16
+  },
+  {
+   "x": 16,
+   "y": 2331,
+   "w": 159,
+   "h": 43
+  },
+  {
+   "x": 16,
+   "y": 2396,
+   "w": 283,
+   "h": 26
+  },
+  {
+   "x": 16,
+   "y": 2423,
+   "w": 87,
+   "h": 26
+  },
+  {
+   "x": 76,
+   "y": 2485,
+   "w": 208,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 2586,
+   "w": 280,
+   "h": 43
+  },
+  {
+   "x": 16,
+   "y": 3024,
+   "w": 304,
+   "h": 26
+  },
+  {
+   "x": 16,
+   "y": 3058,
+   "w": 236,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 3080,
+   "w": 118,
+   "h": 21
+  },
+  {
+   "x": 50,
+   "y": 3123,
+   "w": 259,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 3577,
+   "w": 120,
+   "h": 26
+  },
+  {
+   "x": 16,
+   "y": 3611,
+   "w": 272,
+   "h": 21
+  },
+  {
+   "x": 102,
+   "y": 3653,
+   "w": 155,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 4107,
+   "w": 211,
+   "h": 26
+  },
+  {
+   "x": 16,
+   "y": 4141,
+   "w": 223,
+   "h": 21
+  },
+  {
+   "x": 119,
+   "y": 4184,
+   "w": 122,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 4638,
+   "w": 249,
+   "h": 26
+  },
+  {
+   "x": 16,
+   "y": 4672,
+   "w": 239,
+   "h": 21
+  },
+  {
+   "x": 98,
+   "y": 4715,
+   "w": 164,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 5168,
+   "w": 105,
+   "h": 43
+  },
+  {
+   "x": 16,
+   "y": 5205,
+   "w": 128,
+   "h": 43
+  },
+  {
+   "x": 17,
+   "y": 5270,
+   "w": 202,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 5563,
+   "w": 130,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 5593,
+   "w": 91,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 5612,
+   "w": 83,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 5639,
+   "w": 68,
+   "h": 18
+  },
+  {
+   "x": 246,
+   "y": 5563,
+   "w": 129,
+   "h": 21
+  },
+  {
+   "x": 246,
+   "y": 5593,
+   "w": 120,
+   "h": 18
+  },
+  {
+   "x": 246,
+   "y": 5612,
+   "w": 42,
+   "h": 18
+  },
+  {
+   "x": 246,
+   "y": 5639,
+   "w": 71,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 5701,
+   "w": 181,
+   "h": 32
+  },
+  {
+   "x": 24,
+   "y": 6051,
+   "w": 55,
+   "h": 21
+  },
+  {
+   "x": 24,
+   "y": 6079,
+   "w": 91,
+   "h": 18
+  },
+  {
+   "x": 24,
+   "y": 6098,
+   "w": 64,
+   "h": 18
+  },
+  {
+   "x": 24,
+   "y": 6127,
+   "w": 68,
+   "h": 18
+  },
+  {
+   "x": 100,
+   "y": 6127,
+   "w": 64,
+   "h": 18
+  },
+  {
+   "x": 179,
+   "y": 6128,
+   "w": 33,
+   "h": 16
+  },
+  {
+   "x": 31,
+   "y": 5772,
+   "w": 86,
+   "h": 16
+  },
+  {
+   "x": 135,
+   "y": 5772,
+   "w": 33,
+   "h": 16
+  },
+  {
+   "x": 313,
+   "y": 6051,
+   "w": 130,
+   "h": 21
+  },
+  {
+   "x": 313,
+   "y": 6079,
+   "w": 91,
+   "h": 18
+  },
+  {
+   "x": 313,
+   "y": 6098,
+   "w": 35,
+   "h": 18
+  },
+  {
+   "x": 313,
+   "y": 6125,
+   "w": 68,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 6212,
+   "w": 308,
+   "h": 43
+  },
+  {
+   "x": 16,
+   "y": 6466,
+   "w": 104,
+   "h": 26
+  },
+  {
+   "x": 66,
+   "y": 6504,
+   "w": 44,
+   "h": 21
+  },
+  {
+   "x": 38,
+   "y": 6535,
+   "w": 100,
+   "h": 21
+  },
+  {
+   "x": 200,
+   "y": 6466,
+   "w": 95,
+   "h": 26
+  },
+  {
+   "x": 200,
+   "y": 6486,
+   "w": 53,
+   "h": 26
+  },
+  {
+   "x": 201,
+   "y": 6525,
+   "w": 57,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 6783,
+   "w": 40,
+   "h": 26
+  },
+  {
+   "x": 17,
+   "y": 6822,
+   "w": 138,
+   "h": 21
+  },
+  {
+   "x": 200,
+   "y": 6783,
+   "w": 65,
+   "h": 26
+  },
+  {
+   "x": 216,
+   "y": 6822,
+   "w": 111,
+   "h": 21
+  },
+  {
+   "x": 229,
+   "y": 6852,
+   "w": 86,
+   "h": 21
+  },
+  {
+   "x": 44,
+   "y": 6971,
+   "w": 273,
+   "h": 23
+  },
+  {
+   "x": 56,
+   "y": 6996,
+   "w": 248,
+   "h": 23
+  },
+  {
+   "x": 99,
+   "y": 7020,
+   "w": 161,
+   "h": 23
+  },
+  {
+   "x": 32,
+   "y": 7045,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7066,
+   "w": 132,
+   "h": 21
+  },
+  {
+   "x": 164,
+   "y": 7066,
+   "w": 163,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7088,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7110,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7132,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7153,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7175,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7197,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7219,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7240,
+   "w": 26,
+   "h": 21
+  },
+  {
+   "x": 58,
+   "y": 7240,
+   "w": 171,
+   "h": 21
+  },
+  {
+   "x": 229,
+   "y": 7240,
+   "w": 99,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7262,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7284,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7306,
+   "w": 295,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7327,
+   "w": 235,
+   "h": 21
+  },
+  {
+   "x": 268,
+   "y": 7327,
+   "w": 60,
+   "h": 21
+  },
+  {
+   "x": 32,
+   "y": 7349,
+   "w": 175,
+   "h": 21
+  },
+  {
+   "x": 207,
+   "y": 7349,
+   "w": 7,
+   "h": 21
+  },
+  {
+   "x": 214,
+   "y": 7349,
+   "w": 101,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 7459,
+   "w": 102,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 7486,
+   "w": 315,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 7505,
+   "w": 198,
+   "h": 18
+  },
+  {
+   "x": 32,
+   "y": 7554,
+   "w": 182,
+   "h": 18
+  },
+  {
+   "x": 214,
+   "y": 7554,
+   "w": 7,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 7653,
+   "w": 118,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 7680,
+   "w": 231,
+   "h": 18
+  },
+  {
+   "x": 115,
+   "y": 7728,
+   "w": 162,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 7828,
+   "w": 174,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 7911,
+   "w": 104,
+   "h": 18
+  },
+  {
+   "x": 16,
+   "y": 8020,
+   "w": 152,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8077,
+   "w": 117,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8134,
+   "w": 112,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8191,
+   "w": 90,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8234,
+   "w": 90,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8268,
+   "w": 183,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8301,
+   "w": 176,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8335,
+   "w": 35,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8369,
+   "w": 162,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8403,
+   "w": 165,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 8466,
+   "w": 152,
+   "h": 21
+  },
+  {
+   "x": 74,
+   "y": 8557,
+   "w": 91,
+   "h": 18
+  },
+  {
+   "x": 74,
+   "y": 8576,
+   "w": 60,
+   "h": 18
+  },
+  {
+   "x": 75,
+   "y": 8714,
+   "w": 209,
+   "h": 18
+  },
+  {
+   "x": 38,
+   "y": 8741,
+   "w": 284,
+   "h": 18
+  },
+  {
+   "x": 66,
+   "y": 8954,
+   "w": 229,
+   "h": 16
+  },
+  {
+   "x": 54,
+   "y": 9010,
+   "w": 5,
+   "h": 13
+  },
+  {
+   "x": 59,
+   "y": 9013,
+   "w": 247,
+   "h": 16
+  },
+  {
+   "x": 82,
+   "y": 9029,
+   "w": 197,
+   "h": 16
+  },
+  {
+   "x": 65,
+   "y": 9045,
+   "w": 230,
+   "h": 16
+  },
+  {
+   "x": 78,
+   "y": 9078,
+   "w": 7,
+   "h": 13
+  },
+  {
+   "x": 85,
+   "y": 9081,
+   "w": 197,
+   "h": 16
+  },
+  {
+   "x": 73,
+   "y": 9097,
+   "w": 214,
+   "h": 16
+  },
+  {
+   "x": 64,
+   "y": 9114,
+   "w": 232,
+   "h": 16
+  },
+  {
+   "x": 85,
+   "y": 9130,
+   "w": 190,
+   "h": 16
+  },
+  {
+   "x": 81,
+   "y": 9146,
+   "w": 199,
+   "h": 16
+  },
+  {
+   "x": 57,
+   "y": 9163,
+   "w": 246,
+   "h": 16
+  },
+  {
+   "x": 61,
+   "y": 9179,
+   "w": 238,
+   "h": 16
+  },
+  {
+   "x": 94,
+   "y": 9195,
+   "w": 171,
+   "h": 16
+  },
+  {
+   "x": 55,
+   "y": 9212,
+   "w": 249,
+   "h": 16
+  },
+  {
+   "x": 80,
+   "y": 9228,
+   "w": 201,
+   "h": 16
+  },
+  {
+   "x": 64,
+   "y": 9244,
+   "w": 232,
+   "h": 16
+  },
+  {
+   "x": 63,
+   "y": 9261,
+   "w": 235,
+   "h": 16
+  },
+  {
+   "x": 55,
+   "y": 9277,
+   "w": 249,
+   "h": 16
+  },
+  {
+   "x": 74,
+   "y": 9293,
+   "w": 212,
+   "h": 16
+  },
+  {
+   "x": 76,
+   "y": 9309,
+   "w": 209,
+   "h": 16
+  },
+  {
+   "x": 75,
+   "y": 9326,
+   "w": 210,
+   "h": 16
+  },
+  {
+   "x": 66,
+   "y": 9342,
+   "w": 228,
+   "h": 16
+  },
+  {
+   "x": 90,
+   "y": 9358,
+   "w": 180,
+   "h": 16
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.rail__track",
+   "path": "div.rail__track > div.tile > div.tile__aux > p",
+   "text": "veloursleder",
+   "cutMin": 44,
+   "cutMax": 50
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.rail__track",
+   "path": "section.rail > div.rail__track > div.tile > a.tile__image",
+   "text": "zermatt premium shearling veloursleder - main image",
+   "cutMin": 226,
+   "cutMax": 226
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.rail__track",
+   "path": "div.rail__track > div.tile > h3.tile__title > a",
+   "text": "zermatt premium shearling",
+   "cutMin": 218,
+   "cutMax": 218
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.rail__track",
+   "path": "div.rail__track > div.tile > h3.tile__title > a",
+   "text": "zermatt premium shearling",
+   "cutMin": 83,
+   "cutMax": 160
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.rail__track",
+   "path": "div.rail__track > div.tile > div.tile__price > span.price__now",
+   "text": "180,00 €",
+   "cutMin": 21,
+   "cutMax": 21
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.rail__track",
+   "path": "div.rail__track > div.tile > div.tile__badges > span.badge",
+   "text": "member exclusive",
+   "cutMin": 72,
+   "cutMax": 72
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.spot__track",
+   "path": "div.spot__track > div.spot__list > div.spot__slide > a.pcard",
+   "text": "birmingham mocnaturleder geöltroast350,00 €",
+   "cutMin": 108,
+   "cutMax": 108
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.spot__track",
+   "path": "div.spot__slide > a.pcard > div.pcard__details > div.pcard__headline",
+   "text": "birmingham moc",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.spot__track",
+   "path": "div.spot__slide > a.pcard > div.pcard__details > div.pcard__sub",
+   "text": "naturleder geölt",
+   "cutMin": 6,
+   "cutMax": 6
+  }
+ ],
+ "tier": "chrome"
+}

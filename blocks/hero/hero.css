@@ -1,37 +1,143 @@
-.hero-container .hero-wrapper {
-  max-width: unset;
+/* hero — source .component-hero; values: stardust/prototypes/de-proposed.css (hero, heading) */
+
+/* section styles carried by this block until C-final moves them into styles.css
+   (stardust/rollout/foundation-requests.md): bleed + group sections run edge to edge */
+main > .section.bleed > div,
+main > .section.group > div {
   padding: 0;
 }
 
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
+  display: flex;
+  flex-direction: column;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
-}
-
-.hero picture {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
-}
-
-.hero img {
-  object-fit: cover;
+.hero .hero-media {
+  display: block;
   width: 100%;
-  height: 100%;
 }
 
-@media (width >= 900px) {
+.hero .hero-media picture {
+  display: block;
+}
+
+.hero .hero-media img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.hero .hero-media.has-mobile .hero-pic {
+  display: none;
+}
+
+.hero .hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 16px;
+  color: var(--color-text);
+}
+
+.hero .heading-over {
+  display: inline-block;
+  font-size: 16px;
+  line-height: 19.2px;
+  letter-spacing: 0.2em;
+}
+
+.hero .heading-title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36.8px;
+  letter-spacing: -0.02em;
+}
+
+.hero .heading-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+
+.hero .heading-over + .heading-title {
+  margin-top: 10px;
+}
+
+.hero .heading-text {
+  margin-top: 24px;
+  font-size: 20px;
+  line-height: 27.2px;
+  letter-spacing: var(--ls);
+}
+
+.hero .hero-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hero .hero-ctas a.button:any-link {
+  width: 100%;
+  border-color: var(--color-text);
+  color: var(--color-text);
+}
+
+.hero .hero-ctas a.button:any-link:hover {
+  background: var(--color-text);
+  color: #fff;
+}
+
+@media (width >= 768px) {
   .hero {
-    padding: 40px 32px;
+    flex-direction: row;
+  }
+
+  .hero .hero-media img {
+    height: 450px;
+  }
+
+  .hero.tall .hero-media img {
+    height: 613px;
+  }
+
+  .hero .hero-media.has-mobile .hero-pic {
+    display: block;
+  }
+
+  .hero .hero-media .hero-pic-mobile {
+    display: none;
+  }
+
+  .hero .hero-content {
+    position: absolute;
+    left: 32px;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 50%;
+    padding: 32px;
+    color: #fff;
+  }
+
+  .hero .heading-title {
+    font-size: 40px;
+    line-height: 46px;
+  }
+
+  .hero .hero-ctas {
+    flex-flow: row wrap;
+  }
+
+  .hero .hero-ctas a.button:any-link {
+    width: auto;
+    border-color: #fff;
+    color: #fff;
+  }
+
+  .hero .hero-ctas a.button:any-link:hover {
+    background: #fff;
+    color: var(--color-text);
   }
 }
