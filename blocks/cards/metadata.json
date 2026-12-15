@@ -1,0 +1,16 @@
+{
+  "variantName": "cards",
+  "baseBlock": "cards",
+  "canonicalModel": "cards",
+  "visualCharacteristics": "Grid of image cards (distribution grid), each with a linked image, optional title and text, and an outline button or text-link CTA, optionally under a section heading. The mcol option keeps two columns on phones.",
+  "contentPattern": "Optional head row without image: h2 section title. One row per card: picture | optional h3 title, optional text paragraph, CTA paragraph with <strong><a> (button) or <em><a> (text link). A single flattened cell holding several cards is split on pictures.",
+  "options": [
+    {
+      "class": "mcol",
+      "label": "Two columns on mobile"
+    }
+  ],
+  "usage": "Category and collection teaser grids on the home page.",
+  "reuseGuidance": "Use for grids of image teasers with a CTA each; add mcol for small category tiles that should stay two-up on phones.",
+  "memberVariantIds": []
+}

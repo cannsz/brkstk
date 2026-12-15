@@ -1,0 +1,16 @@
+{
+  "variantName": "product-rail",
+  "baseBlock": "carousel",
+  "canonicalModel": "product-rail",
+  "visualCharacteristics": "Horizontal scrolling rail of product tiles (image, name, material/colour, price with optional sale price and badges, wish-list heart) with a title and prev/next arrows. The spot option shows a large campaign image beside a product slider with a discover-all link.",
+  "contentPattern": "Head rows without product images: h2 rail title (spot: plus a desktop | mobile picture row and an <em><a> discover-all link). One row per product: picture | <h3><a>name</a></h3> (spot: <p><a>name</a></p>), detail paragraphs, price paragraph (<strong> current, optional <del> old, optional <em> saving) | optional badge <ul>.",
+  "options": [
+    {
+      "class": "spot",
+      "label": "Spot (image + product slider)"
+    }
+  ],
+  "usage": "Product recommendation rails and image + product slider sections on the home page. Products are a static snapshot linking to the commerce platform.",
+  "reuseGuidance": "Use for any row of product tiles; use spot when a campaign image sits beside the products.",
+  "memberVariantIds": []
+}

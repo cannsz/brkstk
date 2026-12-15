@@ -1,0 +1,38 @@
+{
+  "producer": "excat-replica-adapter",
+  "source": {
+    "tool": "stardust",
+    "version": "0.56.4",
+    "flow": "replica",
+    "mode": "rollout"
+  },
+  "originUrl": "https://www.birkenstock.com",
+  "previewBase": "https://main--ed40dc10--aemcoder.aem.page/de",
+  "convertedAt": "2026-12-15T14:19:00.706Z",
+  "counts": {
+    "pages": 2,
+    "templates": 1,
+    "blockVariants": 4
+  },
+  "templateNames": {
+    "de": {
+      "name": "home",
+      "description": "Home page: campaign heroes, product rails, category card grids and SEO text."
+    }
+  },
+  "screenshots": {
+    "capturedAt": "2026-12-15T14:19:13.528Z",
+    "pages": [
+      {
+        "slug": "www_birkenstock_com_de--be7592ea",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261215--brkstk--cannsz.aem.page/"
+      }
+    ],
+    "variants": {
+      "total": 0,
+      "cropped": 0
+    }
+  }
+}

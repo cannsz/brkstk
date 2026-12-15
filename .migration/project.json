@@ -1,0 +1,10 @@
+{
+  "sites": {
+    "brkstk": {
+      "previewOrg": "cannsz",
+      "previewSite": "brkstk",
+      "contentHostUrl": "https://content.da.live/cannsz/brkstk/"
+    }
+  },
+  "type": "da"
+}
